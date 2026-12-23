@@ -1,0 +1,158 @@
+#moments{scroll-margin-top:20px;margin:36px 0 44px;color:var(--ink);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:27px 0 16px}
+#moments .momTop{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#moments h2{font:normal clamp(28px,3vw,43px)/1.1 var(--serif);letter-spacing:-.035em;margin:9px 0 0}
+#moments h3{font:normal 26px/1.17 var(--serif);letter-spacing:-.025em;margin:12px 0 8px}
+#moments a{font-size:14px;color:var(--teal);font-weight:650;text-underline-offset:4px}
+#moments p{font:15px/1.53 var(--sans);margin:8px 0 13px}
+#moments .momIntro{font:17px/1.5 var(--serif);max-width:890px;color:var(--mid);margin:14px 0 20px}
+.momGrid,.momLab{display:grid;grid-template-columns:1.09fr 1fr;gap:32px}
+.momSetup,.momPanel,.momLab>div{min-width:0}
+.momSetup{padding-block:4px}
+.momFields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#moments label{display:block;font:600 13px/1.35 var(--sans);color:var(--mid);min-width:0}
+#moments input,#moments select,#moments textarea{display:block;padding:9px 10px;background:#fffefa;border:1px solid #a7c1b8;color:var(--ink);width:100%;max-width:100%;height:42px;border-radius:5px;margin:5px 0 0;font:15px/1.35 var(--code)}
+#moments textarea{min-height:74px;resize:vertical;height:auto}
+#moments button,#moments select,#moments summary{cursor:pointer}
+#moments .momPanel{background:var(--dark);border-radius:13px;padding:clamp(22px,3vw,37px);color:#effcf6;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+#moments .momPanel .label{color:var(--mint)}
+#momentVerdict{font:normal clamp(29px,3.1vw,44px)/1.07 var(--serif);letter-spacing:-.03em;margin:13px 0 21px}
+#momentMetrics{display:grid;grid-template-columns:1fr 1fr;gap:0 15px;font-size:12px;line-height:1.3;color:#cce3db}
+#momentMetrics>div{min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:9px;border-top:1px solid #35645e;padding:13px 0 18px}
+#momentMetrics strong{font:normal clamp(19px,2.1vw,29px)/1.1 var(--serif);color:var(--mint);letter-spacing:-.03em}
+#moments sup{font-size:.72em;line-height:0}
+#momentReason{border-top:1px solid #35645e;padding-top:17px;line-height:1.56;font-size:14px;color:#e2f3eb}
+#momentReason b{display:block;font-weight:550;color:var(--mint);margin-top:10px}
+#moments .momVal{font-variant-numeric:tabular-nums;white-space:nowrap}
+#moments .momCol{display:grid;grid-template-columns:12% 47% 41%;text-align:left;align-items:center;width:100%;margin:0;padding:8px 9px;border:0;border-radius:0;border-bottom:1px solid var(--rule);font:14px/1.26 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);background:none}
+#moments .momCol span:nth-child(2){text-align:center}
+#moments .momCol span:last-child{text-align:right}
+#moments div.momCol{color:var(--mid);font:600 12px/1.3 var(--sans);padding-top:18px}
+#moments button.momCol:hover{background:#edf3ec}
+#moments button.momCol[aria-pressed=true]{background:#d9f3e4;font-weight:700;color:#084b43}
+#moments .momActions{display:flex;gap:7px;flex-wrap:wrap;margin:11px 0 5px}
+#momentLate .momFields+label{display:block;margin-top:12px}
+#momentLate hr{border:none;border-top:1px solid #aacbbb;margin:22px 0 18px}
+#momentSift label{display:block}
+#momentSift input{display:block;width:100%;box-sizing:border-box}
+#momentSift .momSiftTotal{margin:12px 0}
+#momentSiftResult{overflow-wrap:anywhere}
+#momentSift .momActions,#momentCross .momActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#momentCross label{display:block;margin-top:13px}
+#momentCross input{display:block;width:100%;box-sizing:border-box}
+#momentSift textarea,#momentCross textarea,#momentJoint textarea{width:100%;margin:7px 0 10px;display:block;padding:9px;border:1px solid #aacbbb;border-radius:5px;font:15px/1.4 monospace;resize:vertical;box-sizing:border-box}
+#moments .momLab button,#moments .momActions button{border:1px solid var(--teal);border-radius:24px;background:transparent;color:var(--deep);padding:8px 12px;font:600 13px var(--sans)}
+#moments .momLab button:hover,#moments .momActions button:hover{background:var(--teal);color:white}
+#moments .momWhy summary{padding:4px 0;color:var(--teal);font:650 14px/1.4 var(--sans)}
+#moments .momExact{overflow-wrap:anywhere;font-variant-numeric:tabular-nums;color:var(--deep)}
+#moments #momentWidth,#moments .momFoot{font-size:13px;color:var(--mid)}
+#moments #momentProblem{color:#8c2c19}
+.momMore{border-top:1px solid var(--rule);padding:0 2px;margin:16px 0 0}
+.momMore summary{padding:16px 0 9px;font:600 16px/1.3 var(--sans)}
+#moments .momMore p{max-width:880px}
+#moments #momentOutput{color:var(--deep);font-weight:530}
+.momLab{margin-top:18px;padding:23px 26px;background:#e9f1e9;border-radius:10px}
+#moments .momFoot{margin-bottom:0}
+.momMath{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:52px;row-gap:10px;font:italic 23px/1.46 var(--serif);background:#eef4ed;border-radius:9px;margin:9px 0 22px;padding:12px 7px 15px}
+.momMath sub,.momMath sup{font-size:.68em;line-height:0;font-style:normal}
+.momFrac{display:inline-grid;vertical-align:middle;text-align:center}
+.momFrac span:first-child{border-bottom:1px solid currentColor;padding:1px 7px 5px}
+.momStep{white-space:nowrap}
+#momentReason b{max-width:42ch}
+#momentOutput{font-variant-numeric:tabular-nums}
+@media(max-width:840px){.momGrid,.momLab{grid-template-columns:1fr;gap:14px}#moments .momPanel{padding:25px}#momentMetrics strong{font-size:24px}.momLab{padding:21px}}
+@media(max-width:510px){#moments .momCol{padding-inline:4px;font-size:12px}#moments div.momCol{font-size:11px}.momFields{gap:10px 7px}#moments label{font-size:12px}#moments input,#moments select{font-size:14px;padding-inline:6px}#momentMetrics strong{font-size:18px}#moments .momPanel{padding:18px}#moments .momActions button{font-size:12px;padding:8px 10px}.momMath{font-size:clamp(14px,4.55vw,19px)}}
+
+.momAdapt{padding:12px 0 20px;margin:16px 0 0;border-top:1px solid var(--rule)}
+.momAdapt .momMath{font-size:clamp(16px,2vw,20px);column-gap:26px;margin:13px 0}
+#moments #momentAdaptDemo{background:var(--teal);color:white;padding:10px 15px;border:0;border-radius:20px;font-size:14px}
+#moments #momentAdaptDemo:hover{background:var(--dark)}
+#moments #momentAdaptNote,#moments #momentDemoNote{background:#fff4dd;border-left:3px solid #b06e30;padding:10px 13px}
+#momentOutput br{display:block;margin-bottom:8px}
+#momentExamples table{border-collapse:collapse;width:min(100%,515px);font:14px/1.35 var(--sans);font-variant-numeric:tabular-nums}
+#momentExamples th,#momentExamples td{font-size:inherit;white-space:normal;border-bottom:1px solid var(--rule);text-align:right;padding:7px 9px}
+#momentExamples th{color:var(--deep);background:#edf3ec}
+#momentExamples :is(th,td):first-child{text-align:left}
+#moments #momentCollisionNote{background:#fff4dd;border-left:3px solid #b06e30;padding:10px 13px}
+@media(max-width:510px){#moments #momentExamples :is(th,td){font-size:12px;padding:6px 3px}}
+.momScreen{border:1px solid #bdcfc4;border-radius:12px;margin:22px 0;background:#f6f8f2;padding:clamp(19px,2.4vw,30px);overflow-wrap:anywhere;scroll-margin-top:20px}
+.momScreenGrid,.momCircle{display:grid;grid-template-columns:1fr 1.04fr;gap:clamp(20px,3.6vw,45px);margin-top:18px}
+#moments .momScreenGrid>div,#moments .momCircle>div{min-width:0}
+#moments .momScreen .momFields{margin-bottom:12px}
+.momLedger{background:#e3efe5;border-radius:10px;padding:16px 20px;font-variant-numeric:tabular-nums;align-self:start}
+#moments #momentScreenCount{color:var(--teal);border-bottom:1px solid #b4cfc5;display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;flex-wrap:wrap;gap:4px}
+#momentScreenCount strong{font:normal 29px/1.22 var(--serif)}
+#momentScreenCount small{font-size:14px;font-weight:650}
+.momLedger table{width:100%;border-collapse:collapse;table-layout:fixed}
+.momLedger :is(th,td){padding:8px 0 7px 5px;border-bottom:1px solid #c8dacd;text-align:right;font:14px/1.25 var(--sans)}
+.momLedger th{font-weight:600;color:var(--mid)}
+.momLedger :is(th,td):first-child{text-align:left;width:18%;padding-left:0}
+.momLedger tr:last-child td{font-weight:650;color:var(--teal)}
+.momLedger summary,.momNoise summary{font-weight:620;color:var(--deep);font-size:14px}
+#moments .momLedger details p{font-size:14px}
+.momNoise,.momProofs{margin-top:12px}
+.momCircle{border-top:1px solid #becfc6;padding-top:21px;align-items:center}
+#moments #momentScreenGoal{border-left:3px solid #097366;background:#e4efe4;padding:10px 13px}
+#moments .momScreen .momFoot{font-size:14px;line-height:1.5;color:var(--mid)}
+@media(max-width:840px){.momScreenGrid,.momCircle{grid-template-columns:1fr;gap:9px}.momLedger{padding:14px}.momLedger :is(th,td){font-size:13px}}
+#turnProfile{display:flex;gap:5px;flex-wrap:wrap;margin-block:14px 12px;font-variant-numeric:tabular-nums}
+#moments #turnProfile button,#moments #turnTable button{border:1px solid transparent;font:600 14px/1.2 var(--sans);border-radius:5px;color:#354941;background:#e8ece5;padding:7px;min-width:34px}
+#moments #turnProfile .cost{background:#f6e3bd;color:#764111}
+#moments #turnProfile .good{background:#07665d;color:white}
+#moments #turnProfile .false{background:#974130;color:white}
+#moments #turnProfile button:hover,#moments #turnTable button:hover{border-color:var(--ink)}
+#turnProfile div{flex-basis:100%;color:var(--mid);font:13px/1.4 var(--sans);margin-top:4px}
+#turnProfile .skip{padding:5px}
+#turnProfile b:nth-of-type(1){color:#07665d}
+#turnProfile b:nth-of-type(2){color:#865121}
+#turnProfile b:nth-of-type(3){color:#974130}
+#turnPoint{align-self:end;color:var(--teal);font:600 14px/1.45 var(--sans);padding:5px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#turnPoint strong{font:normal 28px/1.2 var(--serif)}
+#turnTable{max-height:354px;overflow:auto}
+#turnTable table th{position:sticky;top:0;background:#e3efe5;z-index:1}
+#moments #turnTable th:nth-child(2){width:24%}
+#moments #turnTable th:first-child,#moments #turnTable td:first-child{width:24%}
+#turnTable td{padding:4px 3px}
+#turnTable tr:last-child td{font-weight:400;color:var(--ink)}
+#turnTable tr[aria-current] td{color:var(--teal);font-weight:bold}
+#moments #turnTable button{padding:4px 6px;min-width:36px;color:var(--teal);background:white;border:1px solid #bad2c7}
+#moments #turnTable [aria-current] button{background:#086861;color:white}
+#moments #momentTurns .momCircle{align-items:start;padding-top:24px}
+#turnVerdict{border-left:3px solid #09695d;background:#e3efe5;padding:12px}
+.turnHead{color:var(--teal);font:600 15px/1.35 var(--sans);margin-bottom:8px}
+#turnPlan{display:flex;flex-wrap:wrap;gap:6px 17px;align-items:center;color:var(--teal);font-size:14px}
+#turnPlan b{font:normal 28px/1.25 var(--serif);margin-right:2px}
+#moments #turnPlan p{margin-block:0}
+#moments #momentTurns details{border-top:1px solid #bdcfc4;padding-top:14px}
+#moments .turnProbe{align-items:end}
+@media(max-width:510px){#turnPoint{gap:2px}#turnPoint strong{font-size:24px}#moments #turnTable td{font-size:13px}#moments .turnProbe{grid-template-columns:1fr 1fr}}
+#momentQuartic .qtMain,#momentFixed .fxMain{border-bottom:1px solid #b4cfc5;display:grid;gap:4px;color:var(--teal);padding-bottom:11px}
+#quarticLimit,#fixedLimit{font:normal clamp(26px,3.3vw,40px)/1.25 var(--serif);letter-spacing:-.02em;overflow-wrap:anywhere}
+#quarticLabel,#fixedLabel{font:600 15px/1.35 var(--sans)}
+#fixedLab{display:block}
+#momentQuartic #quarticBudget,#momentFixed #fixedSource{border-top:1px solid #b4cfc5;padding-top:12px;margin-bottom:0}
+#momentQuartic details,#momentFixed details{border-top:1px solid #bdcfc4;padding-top:16px;margin-top:18px}
+#momentQuartic summary,#momentFixed summary{cursor:pointer;color:var(--teal);font:600 15px/1.4 var(--sans)}
+#momentFixed .momLedger{min-width:0}
+#momentFixed #fixedMode{max-width:100%;width:100%}
+@media(max-width:540px){#momentQuartic .momFields,#momentFixed .momFields{grid-template-columns:1fr}}
+#momentQuartic .qtRule:not([hidden]){display:flex;align-items:center;justify-content:center;gap:clamp(16px,2vw,32px);margin:16px 0 23px;padding:19px clamp(10px,2vw,27px);border:1px solid #cad9cb;border-radius:9px;color:var(--ink);background:#fffefa;font:normal clamp(16px,1.55vw,21px)/1.4 var(--serif)}
+#momentQuartic .qtSum{display:grid;text-align:center;line-height:1;flex:none}
+#momentQuartic .qtSum span{font-size:2.2em}
+#momentQuartic .qtSum small{line-height:1.2;font-size:.75em;margin-top:4px}
+#momentQuartic .qtCases{padding:3px 0 3px clamp(10px,1.6vw,24px);border-left:2px solid #528377;border-radius:13px 0 0 13px;display:grid;grid-template-columns:fit-content(35%) 1fr;gap:.65em 1em;align-items:center;min-width:0;line-height:1.42}
+#momentQuartic .qtCases>span:nth-child(odd){text-align:right;color:var(--teal);font-variant-numeric:tabular-nums}
+#momentQuartic .qtFraction{display:inline-grid;vertical-align:middle;text-align:center;font-size:.93em;line-height:1.22;max-width:100%}
+#momentQuartic .qtFraction span:first-child{border-bottom:1px solid;padding-bottom:2px}
+#momentQuartic .qtFraction span+span{padding-top:2px}
+#momentQuartic .qtAsk{color:var(--teal);font-size:1.32em;white-space:nowrap}
+#momentQuartic #quarticCompare{color:var(--teal);line-height:1.45}
+#momentQuartic .momLedger{min-width:0}
+#momentQuartic .momVal{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:680px){
+  #momentQuartic .qtRule:not([hidden]){display:grid;grid-template-columns:1fr;gap:12px;padding:14px}
+  #momentQuartic .qtSum{display:flex;justify-content:center;align-items:center;gap:10px}
+  #momentQuartic .qtSum span{font-size:1.65em}
+  #momentQuartic .qtSum small{font-size:.87em;margin-top:0}
+  #momentQuartic .qtCases{font-size:15px;gap:12px 10px;padding-left:9px}
+  #momentQuartic .qtAsk{text-align:center}
+}

@@ -1,0 +1,69 @@
+# Appending each menu retains all previous screens. The last four entries
+# are asymmetric, so the gain on each argument is visible separately.
+[[method]]
+name = "Trial by 2,3"
+source = "SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2,3]
+
+[[method]]
+name = "Also 5"
+source = "SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [5]
+
+[[method]]
+name = "Also 7"
+source = "SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [7]
+
+[[method]]
+name = "Also 11"
+source = "SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [11]
+
+[[method]]
+name = "Base 2 on qr-2"
+source = "SieveFusion.same_test"
+module = "SieveFusion"
+entry = "SieveFusion.fermat"
+kind = "screen"
+side = "left"
+args = [2]
+
+[[method]]
+name = "Base 2 on r"
+source = "SieveFusion.same_test"
+module = "SieveFusion"
+entry = "SieveFusion.fermat"
+kind = "screen"
+side = "right"
+args = [2]
+
+[[method]]
+name = "Base 3 on qr-2"
+source = "SieveFusion.same_test"
+module = "SieveFusion"
+entry = "SieveFusion.fermat"
+kind = "screen"
+side = "left"
+args = [3]
+
+[[method]]
+name = "Base 3 on r"
+source = "SieveFusion.same_test"
+module = "SieveFusion"
+entry = "SieveFusion.fermat"
+kind = "screen"
+side = "right"
+args = [3]

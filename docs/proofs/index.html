@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Find and inspect the 2,034 Lean theorems cited in Brian Mingus’s A Calculator for Twin-Prime Bounds. Open the paper and the source appendix at the relevant pages.">
+  <title>Proof index · A Calculator for Twin-Prime Bounds</title>
+  <link rel="icon" href="../icon.svg">
+  <link rel="stylesheet" href="index.css">
+  <script src="data.js" defer></script>
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Project" class="wrap">
+      <a class="brand" href="../"><img src="../icon.svg" width="34" height="34" alt="">Twin primes</a>
+      <a href="../">Calculator</a>
+      <a href="PrimeWindows-Research.pdf">Paper</a>
+      <a href="PrimeWindows-Appendix.pdf">Appendix</a>
+      <a href="https://github.com/mingusb/twin-primes/tree/main/Lean">GitHub ↗</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <div class="kicker">A calculator for twin-prime bounds</div>
+        <h1>Proof index</h1>
+      </div>
+      <div class="summary"><b>2,034 theorems</b> across 261 entries in the paper<br>Brian Mingus <span aria-hidden="true">·</span> Lean 4.38.0-rc2</div>
+    </div>
+    <div class="toolbar">
+      <label class="search">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+        <input type="search" id="query" aria-label="Search theorems, statements and sections" placeholder="Search proofs and statements" autocomplete="off" spellcheck="false">
+        <kbd>/</kbd>
+      </label>
+      <div class="examples" aria-label="Example theorems">
+        <span>Explore</span>
+        <a href="#Calculator.Measured.recovered">65 guaranteed</a>
+        <a href="#Calculator.Measured.direct">70 counted</a>
+        <a href="#PrimeWindows.Gap.explicit_million">3,509 gap sizes</a>
+      </div>
+    </div>
+    <noscript>To search, enable JavaScript. The <a href="https://github.com/mingusb/twin-primes/blob/main/paper/PROOFS.md">text index</a> also lists every theorem.</noscript>
+    <div class="workspace">
+      <section class="results" aria-label="Results">
+        <div class="row bar"><span id="total" role="status">Loading statements…</span><button id="reset" type="button" hidden>Clear search</button></div>
+        <div id="list" tabindex="0" aria-label="Theorems in paper order"></div>
+      </section>
+      <section id="reader" aria-label="Theorem" tabindex="-1" hidden>
+        <div class="row"><div id="locator" class="kicker"></div><button type="button" id="share" aria-label="Copy a direct link to the current theorem">Copy link</button></div>
+        <h2 id="title"></h2>
+        <div id="name"></div>
+        <div class="code"><pre id="statement"></pre></div>
+        <div class="links" id="links"></div>
+        <div id="extra"></div>
+        <details><summary>Axioms used</summary><div id="axioms"></div></details>
+      </section>
+      <section id="empty" hidden><h2>No matches</h2><p>Try a theorem name, a shorter phrase or a number such as 4096.</p></section>
+    </div>
+    <footer>
+      <span>Each statement requires its stated hypotheses. The twin prime conjecture remains open.</span>
+      <a href="https://github.com/mingusb/twin-primes/blob/main/Lean/README.md#check-the-export">Verify the proof export ↗</a>
+    </footer>
+  </main>
+</body>
+</html>

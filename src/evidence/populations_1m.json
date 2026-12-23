@@ -1,0 +1,6 @@
+{
+  "first_prime_cutoff": 1000000,
+  "twins": 8169,
+  "at_most_two_factors": 29949,
+  "r_fourth_le_q_cubed": 27690
+}

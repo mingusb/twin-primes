@@ -1,0 +1,6 @@
+actual,count,correct,tie,wrong,points_prime,points_close,points_wide,points_three,points_four
+prime,195,195,0,0,585,390,195,0,0
+close,7,7,0,0,14,25,14,7,11
+wide,222,220,2,0,130,348,758,536,536
+three,43,4,39,0,1,42,128,175,171
+four,1,1,0,0,0,2,3,4,6

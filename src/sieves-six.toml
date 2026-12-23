@@ -1,0 +1,49 @@
+[[method]]
+name = "Tests 2,3,5,7"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7]
+[[method]]
+name = "Tests 2,3,5,7,11"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7, 11]
+[[method]]
+name = "Tests 2,3,5,7,13"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7, 13]
+[[method]]
+name = "Tests 2,3,5,7,17"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7, 17]
+[[method]]
+name = "Tests 2,3,5,7,19"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7, 19]
+[[method]]
+name = "Tests 2,3,5,7,23"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7, 23]
+[[method]]
+name = "Tests 2,3,5,7,29"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2, 3, 5, 7, 29]

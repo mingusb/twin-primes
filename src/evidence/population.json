@@ -1,0 +1,191 @@
+{
+  "first_example": {
+    "2": 13,
+    "3": 4679
+  },
+  "u": 3,
+  "v": 4,
+  "windows": [
+    {
+      "X": 4096,
+      "exact_cutoff": 29948379136,
+      "first_rejection": {
+        "2": 185
+      },
+      "fourth_power_survivors": 107,
+      "pool": 292,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 107,
+      "survival_comparison": true,
+      "twin_starts": 107
+    },
+    {
+      "X": 8192,
+      "exact_cutoff": 40282095616,
+      "first_rejection": {
+        "2": 322,
+        "3": 1
+      },
+      "fourth_power_survivors": 177,
+      "pool": 500,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 177,
+      "survival_comparison": true,
+      "twin_starts": 177
+    },
+    {
+      "X": 16384,
+      "exact_cutoff": 53084160000,
+      "first_rejection": {
+        "2": 574,
+        "3": 3
+      },
+      "fourth_power_survivors": 290,
+      "pool": 867,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 290,
+      "survival_comparison": true,
+      "twin_starts": 290
+    },
+    {
+      "X": 32768,
+      "exact_cutoff": 68719476736,
+      "first_rejection": {
+        "2": 1011,
+        "3": 4
+      },
+      "fourth_power_survivors": 505,
+      "pool": 1520,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 505,
+      "survival_comparison": true,
+      "twin_starts": 505
+    },
+    {
+      "X": 65536,
+      "exact_cutoff": 87578116096,
+      "first_rejection": {
+        "2": 1884,
+        "3": 4
+      },
+      "fourth_power_survivors": 860,
+      "pool": 2748,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 860,
+      "survival_comparison": true,
+      "twin_starts": 860
+    },
+    {
+      "X": 131072,
+      "exact_cutoff": 110075314176,
+      "first_rejection": {
+        "2": 3329,
+        "3": 5
+      },
+      "fourth_power_survivors": 1526,
+      "pool": 4860,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 1526,
+      "survival_comparison": true,
+      "twin_starts": 1526
+    },
+    {
+      "X": 262144,
+      "exact_cutoff": 136651472896,
+      "first_rejection": {
+        "2": 6055,
+        "3": 5
+      },
+      "fourth_power_survivors": 2679,
+      "pool": 8739,
+      "shorter_cutoff": 16384,
+      "shorter_survivors": 2679,
+      "survival_comparison": true,
+      "twin_starts": 2679
+    },
+    {
+      "X": 524288,
+      "exact_cutoff": 167772160000,
+      "first_rejection": {
+        "2": 11112,
+        "3": 8
+      },
+      "fourth_power_survivors": 4750,
+      "pool": 15870,
+      "shorter_cutoff": 65536,
+      "shorter_survivors": 4750,
+      "survival_comparison": true,
+      "twin_starts": 4750
+    },
+    {
+      "X": 1048576,
+      "exact_cutoff": 203928109056,
+      "first_rejection": {
+        "2": 20336,
+        "3": 8
+      },
+      "fourth_power_survivors": 8535,
+      "pool": 28879,
+      "shorter_cutoff": 65536,
+      "shorter_survivors": 8535,
+      "survival_comparison": true,
+      "twin_starts": 8535
+    },
+    {
+      "X": 2097152,
+      "exact_cutoff": 245635219456,
+      "first_rejection": {
+        "2": 37433,
+        "3": 9
+      },
+      "fourth_power_survivors": 15500,
+      "pool": 52942,
+      "shorter_cutoff": 65536,
+      "shorter_survivors": 15500,
+      "survival_comparison": true,
+      "twin_starts": 15500
+    },
+    {
+      "X": 4194304,
+      "exact_cutoff": 293434556416,
+      "first_rejection": {
+        "2": 69104,
+        "3": 11
+      },
+      "fourth_power_survivors": 27995,
+      "pool": 97110,
+      "shorter_cutoff": 65536,
+      "shorter_survivors": 27995,
+      "survival_comparison": true,
+      "twin_starts": 27995
+    },
+    {
+      "X": 8388608,
+      "exact_cutoff": 347892350976,
+      "first_rejection": {
+        "2": 128548,
+        "3": 16
+      },
+      "fourth_power_survivors": 50638,
+      "pool": 179202,
+      "shorter_cutoff": 65536,
+      "shorter_survivors": 50638,
+      "survival_comparison": true,
+      "twin_starts": 50638
+    },
+    {
+      "X": 16777216,
+      "exact_cutoff": 409600000000,
+      "first_rejection": {
+        "2": 238769,
+        "3": 24
+      },
+      "fourth_power_survivors": 92246,
+      "pool": 331039,
+      "shorter_cutoff": 65536,
+      "shorter_survivors": 92246,
+      "survival_comparison": true,
+      "twin_starts": 92246
+    }
+  ]
+}

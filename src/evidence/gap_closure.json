@@ -1,0 +1,41 @@
+{
+  "source": "https://hexagonmath.org/pdf/2612.03065",
+  "sha256": "3b63319e1be55cb39dedd54f00bed8d746ea7407eb48270a195aec107638fcd8",
+  "ordinary": "0.954996331606237328",
+  "matrices": {
+    "pivots": [
+      98,
+      98,
+      98,
+      98
+    ],
+    "small_comparisons": 3
+  },
+  "low": [
+    "0.00140741907",
+    "0.00111962366",
+    "0.00139660189",
+    "0.06770427053",
+    "0.04002914143"
+  ],
+  "linear": "128.4417320594",
+  "quadratic": "8.492635000393",
+  "same": "26.014560600",
+  "changed": {
+    "m": [
+      "3.18058965589",
+      "1.11782267549",
+      "2.67845044729",
+      "28.14857374123",
+      "2.18820178237"
+    ],
+    "whole": "0.0000013627936603863",
+    "debit": "351.234705986893",
+    "num": "0.9553738169942951",
+    "den": "0.9553489291058853",
+    "score": "26.0510978257",
+    "pair": "24.5596084781"
+  },
+  "endpoint": "24.559608",
+  "inputs": "SY limiting measures, grid table, numerical error estimates, progression and trace lemmas. The endpoint requirement assumes eventual absence of gaps through 154."
+}

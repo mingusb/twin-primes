@@ -1,0 +1,630 @@
+{
+  "description": "Arithmetic conditional on the stated analytic estimates",
+  "common_cost_upper": "0.138832789",
+  "common_gain_lower": "0.050658547",
+  "switch_factor_upper": "3.246034",
+  "calculations": [
+    {
+      "cuts": [
+        12313,
+        16300,
+        20000,
+        24589,
+        27500,
+        100000
+      ],
+      "cut_denominator": 100000,
+      "line_upper_units_1e12": [
+        4566360133825,
+        3552942822497,
+        -2126837778509,
+        -816831351703,
+        -384272512455,
+        772013407029,
+        470957481418,
+        612525429661
+      ],
+      "line_sum_upper": "15.275431125",
+      "signed_upper": "15.363605368",
+      "volume_upper": "0.188897323",
+      "candidate": "3.195355",
+      "volume_units": 100000000000000000000,
+      "positive_volume_patterns": 47,
+      "patterns": [
+        {
+          "bands": "AADE",
+          "correction": 1,
+          "volume_lower": 967844841764901336,
+          "volume_upper": 967844841771565201
+        },
+        {
+          "bands": "ABCE",
+          "correction": 1,
+          "volume_lower": 2611415705897601288,
+          "volume_upper": 2611415705909685454
+        },
+        {
+          "bands": "ABDE",
+          "correction": 1,
+          "volume_lower": 1543149628650688840,
+          "volume_upper": 1543149628655996036
+        },
+        {
+          "bands": "ACCE",
+          "correction": 1,
+          "volume_lower": 1451253249462902488,
+          "volume_upper": 1451253249465625657
+        },
+        {
+          "bands": "ACDE",
+          "correction": 1,
+          "volume_lower": 1731048439986601602,
+          "volume_upper": 1731048439988673274
+        },
+        {
+          "bands": "ADDE",
+          "correction": 1,
+          "volume_lower": 521468294441581978,
+          "volume_upper": 521468294441945638
+        },
+        {
+          "bands": "BBBE",
+          "correction": 1,
+          "volume_lower": 312451501342084018,
+          "volume_upper": 312451501343863184
+        },
+        {
+          "bands": "BBCE",
+          "correction": 2,
+          "volume_lower": 1041162440976035947,
+          "volume_upper": 1041162440978573334
+        },
+        {
+          "bands": "BBDE",
+          "correction": 1,
+          "volume_lower": 620500061651080737,
+          "volume_upper": 620500061651844255
+        },
+        {
+          "bands": "BCCE",
+          "correction": 2,
+          "volume_lower": 1168304321200024079,
+          "volume_upper": 1168304321201120291
+        },
+        {
+          "bands": "BCDE",
+          "correction": 1,
+          "volume_lower": 1408291658227932979,
+          "volume_upper": 1408291658228478082
+        },
+        {
+          "bands": "BDDD",
+          "correction": 1,
+          "volume_lower": 11550288486777069,
+          "volume_upper": 11550288486831888
+        },
+        {
+          "bands": "CCCD",
+          "correction": 2,
+          "volume_lower": 1453720325881641,
+          "volume_upper": 1453720326255131
+        },
+        {
+          "bands": "CCCE",
+          "correction": 1,
+          "volume_lower": 441106838512266927,
+          "volume_upper": 441106838512366876
+        },
+        {
+          "bands": "CCDD",
+          "correction": 1,
+          "volume_lower": 74130946513657406,
+          "volume_upper": 74130946513825098
+        },
+        {
+          "bands": "AAADD",
+          "correction": 2,
+          "volume_lower": 2996093398190448,
+          "volume_upper": 2996093398276799
+        },
+        {
+          "bands": "AAADE",
+          "correction": 1,
+          "volume_lower": 125941398409548761,
+          "volume_upper": 125941398409591291
+        },
+        {
+          "bands": "AABCD",
+          "correction": 1,
+          "volume_lower": 34980498353585834,
+          "volume_upper": 34980498354121745
+        },
+        {
+          "bands": "AABDD",
+          "correction": 2,
+          "volume_lower": 70586671138159111,
+          "volume_upper": 70586671138190738
+        },
+        {
+          "bands": "AABDE",
+          "correction": 1,
+          "volume_lower": 153659892695861410,
+          "volume_upper": 153659892695871350
+        },
+        {
+          "bands": "AACCD",
+          "correction": 1,
+          "volume_lower": 126655749821031292,
+          "volume_upper": 126655749821082783
+        },
+        {
+          "bands": "AACDD",
+          "correction": 2,
+          "volume_lower": 47567744401761186,
+          "volume_upper": 47567744401763489
+        },
+        {
+          "bands": "AACDE",
+          "correction": 1,
+          "volume_lower": 9846012533859714,
+          "volume_upper": 9846012533859915
+        },
+        {
+          "bands": "AADDD",
+          "correction": 3,
+          "volume_lower": 93909453928276,
+          "volume_upper": 93909453928278
+        },
+        {
+          "bands": "ABBCC",
+          "correction": 2,
+          "volume_lower": 30520791191536662,
+          "volume_upper": 30520791191828863
+        },
+        {
+          "bands": "ABBCD",
+          "correction": 2,
+          "volume_lower": 183521633260753230,
+          "volume_upper": 183521633260845175
+        },
+        {
+          "bands": "ABBCE",
+          "correction": 1,
+          "volume_lower": 201159381135461994,
+          "volume_upper": 201159381135472746
+        },
+        {
+          "bands": "ABBDD",
+          "correction": 2,
+          "volume_lower": 37934209702620269,
+          "volume_upper": 37934209702621999
+        },
+        {
+          "bands": "ABBDE",
+          "correction": 1,
+          "volume_lower": 6460910997550110,
+          "volume_upper": 6460910997550287
+        },
+        {
+          "bands": "ABCCC",
+          "correction": 3,
+          "volume_lower": 109334730930791511,
+          "volume_upper": 109334730930828198
+        },
+        {
+          "bands": "ABCCD",
+          "correction": 3,
+          "volume_lower": 124916273837571892,
+          "volume_upper": 124916273837578963
+        },
+        {
+          "bands": "ABCCE",
+          "correction": 2,
+          "volume_lower": 17482674796444297,
+          "volume_upper": 17482674796444824
+        },
+        {
+          "bands": "ABCDD",
+          "correction": 3,
+          "volume_lower": 1815761341268740,
+          "volume_upper": 1815761341268821
+        },
+        {
+          "bands": "ACCCC",
+          "correction": 3,
+          "volume_lower": 17287707173763172,
+          "volume_upper": 17287707173764309
+        },
+        {
+          "bands": "ACCCD",
+          "correction": 3,
+          "volume_lower": 2242500561171981,
+          "volume_upper": 2242500561172033
+        },
+        {
+          "bands": "ACCCE",
+          "correction": 2,
+          "volume_lower": 31036965356,
+          "volume_upper": 31036965357
+        },
+        {
+          "bands": "BBBBC",
+          "correction": 3,
+          "volume_lower": 2448109029537930,
+          "volume_upper": 2448109029579306
+        },
+        {
+          "bands": "BBBBD",
+          "correction": 2,
+          "volume_lower": 10875475303537003,
+          "volume_upper": 10875475303544409
+        },
+        {
+          "bands": "BBBBE",
+          "correction": 1,
+          "volume_lower": 13224687863777454,
+          "volume_upper": 13224687863779149
+        },
+        {
+          "bands": "BBBCC",
+          "correction": 5,
+          "volume_lower": 39761168031061782,
+          "volume_upper": 39761168031074675
+        },
+        {
+          "bands": "BBBCD",
+          "correction": 4,
+          "volume_lower": 33111211700450815,
+          "volume_upper": 33111211700454119
+        },
+        {
+          "bands": "BBBCE",
+          "correction": 3,
+          "volume_lower": 4055879853276649,
+          "volume_upper": 4055879853276966
+        },
+        {
+          "bands": "BBBDD",
+          "correction": 3,
+          "volume_lower": 163697459138924,
+          "volume_upper": 163697459138930
+        },
+        {
+          "bands": "BBCCC",
+          "correction": 6,
+          "volume_lower": 27246086543883524,
+          "volume_upper": 27246086543884576
+        },
+        {
+          "bands": "BBCCD",
+          "correction": 5,
+          "volume_lower": 2154080327143113,
+          "volume_upper": 2154080327143215
+        },
+        {
+          "bands": "BCCCC",
+          "correction": 6,
+          "volume_lower": 1034376242162383,
+          "volume_upper": 1034376242162395
+        },
+        {
+          "bands": "CCCCC",
+          "correction": 5,
+          "volume_lower": 0,
+          "volume_upper": 0
+        },
+        {
+          "bands": "AAAADD",
+          "correction": 1,
+          "volume_lower": 1073343066137,
+          "volume_upper": 1073343066138
+        }
+      ]
+    },
+    {
+      "cuts": [
+        12313,
+        16300,
+        20000,
+        26096,
+        27434,
+        100000
+      ],
+      "cut_denominator": 100000,
+      "line_upper_units_1e12": [
+        4566360133825,
+        3552942822497,
+        -2126837778509,
+        -1036811483768,
+        -157623362402,
+        772013407029,
+        621048025010,
+        612525429661
+      ],
+      "line_sum_upper": "15.212210555",
+      "signed_upper": "15.300384798",
+      "volume_upper": "0.199605018",
+      "candidate": "3.189662",
+      "volume_units": 100000000000000000000,
+      "positive_volume_patterns": 45,
+      "patterns": [
+        {
+          "bands": "AADE",
+          "correction": 1,
+          "volume_lower": 439583035299694714,
+          "volume_upper": 439583035305377619
+        },
+        {
+          "bands": "ABCE",
+          "correction": 1,
+          "volume_lower": 3418311514051923210,
+          "volume_upper": 3418311514063173423
+        },
+        {
+          "bands": "ABDE",
+          "correction": 1,
+          "volume_lower": 701929456360501658,
+          "volume_upper": 701929456364819216
+        },
+        {
+          "bands": "ACCE",
+          "correction": 1,
+          "volume_lower": 2496216160931009795,
+          "volume_upper": 2496216160933578889
+        },
+        {
+          "bands": "ACDE",
+          "correction": 1,
+          "volume_lower": 1036928202595754019,
+          "volume_upper": 1036928202597267769
+        },
+        {
+          "bands": "ADDE",
+          "correction": 1,
+          "volume_lower": 108839830078147239,
+          "volume_upper": 108839830078264915
+        },
+        {
+          "bands": "BBBE",
+          "correction": 1,
+          "volume_lower": 312451501341999911,
+          "volume_upper": 312451501343945461
+        },
+        {
+          "bands": "BBCE",
+          "correction": 2,
+          "volume_lower": 1365055559429099021,
+          "volume_upper": 1365055559431730302
+        },
+        {
+          "bands": "BBDE",
+          "correction": 1,
+          "volume_lower": 282754857733969553,
+          "volume_upper": 282754857734682408
+        },
+        {
+          "bands": "BCCE",
+          "correction": 2,
+          "volume_lower": 2017730163424729197,
+          "volume_upper": 2017730163425725252
+        },
+        {
+          "bands": "BCDD",
+          "correction": 2,
+          "volume_lower": 1976418360255239,
+          "volume_upper": 1976418360813584
+        },
+        {
+          "bands": "BCDE",
+          "correction": 1,
+          "volume_lower": 843719646599651827,
+          "volume_upper": 843719646600009262
+        },
+        {
+          "bands": "BDDD",
+          "correction": 1,
+          "volume_lower": 7033580131700461,
+          "volume_upper": 7033580131708576
+        },
+        {
+          "bands": "CCCC",
+          "correction": 3,
+          "volume_lower": 15014566292592491,
+          "volume_upper": 15014566292793387
+        },
+        {
+          "bands": "CCCD",
+          "correction": 2,
+          "volume_lower": 73847977428935924,
+          "volume_upper": 73847977429175038
+        },
+        {
+          "bands": "CCCE",
+          "correction": 1,
+          "volume_lower": 879927637692395516,
+          "volume_upper": 879927637692462846
+        },
+        {
+          "bands": "CCDD",
+          "correction": 1,
+          "volume_lower": 64635234189680459,
+          "volume_upper": 64635234189728684
+        },
+        {
+          "bands": "AAADD",
+          "correction": 2,
+          "volume_lower": 1754632222746614,
+          "volume_upper": 1754632222777640
+        },
+        {
+          "bands": "AAADE",
+          "correction": 1,
+          "volume_lower": 56016101876905938,
+          "volume_upper": 56016101876927539
+        },
+        {
+          "bands": "AABCD",
+          "correction": 1,
+          "volume_lower": 61767173550988704,
+          "volume_upper": 61767173551344994
+        },
+        {
+          "bands": "AABDD",
+          "correction": 2,
+          "volume_lower": 18897844365834849,
+          "volume_upper": 18897844365844588
+        },
+        {
+          "bands": "AABDE",
+          "correction": 1,
+          "volume_lower": 51850521957572681,
+          "volume_upper": 51850521957576926
+        },
+        {
+          "bands": "AACCD",
+          "correction": 1,
+          "volume_lower": 85019534967603301,
+          "volume_upper": 85019534967632727
+        },
+        {
+          "bands": "AACDD",
+          "correction": 2,
+          "volume_lower": 3331932801243139,
+          "volume_upper": 3331932801243324
+        },
+        {
+          "bands": "AACDE",
+          "correction": 1,
+          "volume_lower": 994421341284061,
+          "volume_upper": 994421341284076
+        },
+        {
+          "bands": "ABBCC",
+          "correction": 2,
+          "volume_lower": 131443325106945622,
+          "volume_upper": 131443325107182730
+        },
+        {
+          "bands": "ABBCD",
+          "correction": 2,
+          "volume_lower": 112802366815783075,
+          "volume_upper": 112802366815819661
+        },
+        {
+          "bands": "ABBCE",
+          "correction": 1,
+          "volume_lower": 212546307886762445,
+          "volume_upper": 212546307886774297
+        },
+        {
+          "bands": "ABBDD",
+          "correction": 2,
+          "volume_lower": 2325047226055561,
+          "volume_upper": 2325047226055764
+        },
+        {
+          "bands": "ABBDE",
+          "correction": 1,
+          "volume_lower": 479785506301637,
+          "volume_upper": 479785506301653
+        },
+        {
+          "bands": "ABCCC",
+          "correction": 3,
+          "volume_lower": 195476643889747028,
+          "volume_upper": 195476643889778873
+        },
+        {
+          "bands": "ABCCD",
+          "correction": 3,
+          "volume_lower": 39392505855064908,
+          "volume_upper": 39392505855067230
+        },
+        {
+          "bands": "ABCCE",
+          "correction": 2,
+          "volume_lower": 18680291161269253,
+          "volume_upper": 18680291161269955
+        },
+        {
+          "bands": "ACCCC",
+          "correction": 3,
+          "volume_lower": 19371159159013112,
+          "volume_upper": 19371159159014207
+        },
+        {
+          "bands": "ACCCD",
+          "correction": 3,
+          "volume_lower": 158975738308481,
+          "volume_upper": 158975738308490
+        },
+        {
+          "bands": "ACCCE",
+          "correction": 2,
+          "volume_lower": 103874578958,
+          "volume_upper": 103874578959
+        },
+        {
+          "bands": "BBBBC",
+          "correction": 3,
+          "volume_lower": 7039322956501806,
+          "volume_upper": 7039322956540547
+        },
+        {
+          "bands": "BBBBD",
+          "correction": 2,
+          "volume_lower": 5969758646621589,
+          "volume_upper": 5969758646625082
+        },
+        {
+          "bands": "BBBBE",
+          "correction": 1,
+          "volume_lower": 13539190593732905,
+          "volume_upper": 13539190593733322
+        },
+        {
+          "bands": "BBBCC",
+          "correction": 5,
+          "volume_lower": 62451398429532064,
+          "volume_upper": 62451398429543035
+        },
+        {
+          "bands": "BBBCD",
+          "correction": 4,
+          "volume_lower": 10283342386276615,
+          "volume_upper": 10283342386277746
+        },
+        {
+          "bands": "BBBCE",
+          "correction": 3,
+          "volume_lower": 4357216228121664,
+          "volume_upper": 4357216228121735
+        },
+        {
+          "bands": "BBCCC",
+          "correction": 6,
+          "volume_lower": 29298633737564854,
+          "volume_upper": 29298633737565809
+        },
+        {
+          "bands": "BBCCD",
+          "correction": 5,
+          "volume_lower": 101533133461880,
+          "volume_upper": 101533133461885
+        },
+        {
+          "bands": "BCCCC",
+          "correction": 6,
+          "volume_lower": 1034376242162383,
+          "volume_upper": 1034376242162395
+        },
+        {
+          "bands": "CCCCC",
+          "correction": 5,
+          "volume_lower": 0,
+          "volume_upper": 0
+        }
+      ]
+    }
+  ]
+}

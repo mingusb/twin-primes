@@ -1,0 +1,70 @@
+{
+ "coverage": "arXiv latest versions as indexed Dec 20, 2026. Categories overlap.",
+ "monthly_2025": {
+  "n": 3732,
+  "unique": 3732,
+  "missing": 0,
+  "counts": {
+   "2025-12": 348,
+   "2025-11": 289,
+   "2025-10": 387,
+   "2025-09": 351,
+   "2025-08": 337,
+   "2025-07": 309,
+   "2025-06": 265,
+   "2025-05": 305,
+   "2025-04": 312,
+   "2025-03": 303,
+   "2025-02": 277,
+   "2025-01": 249
+  },
+  "last_updated_year": {
+   "2025": 2657,
+   "2026": 1069,
+   "2024": 6
+  }
+ },
+ "latest_2025": {
+  "total": 4533,
+  "mathNT": 4109,
+  "mathGM": 409,
+  "revised": 2342,
+  "revisedNT": 2188,
+  "revisedGM": 149
+ },
+ "first_submitted_2025": {
+  "total": 4116,
+  "mathNT": 3718,
+  "mathGM": 386,
+  "revised": 1925,
+  "revisedNT": 1797,
+  "revisedGM": 126
+ },
+ "id25_updated_2026": {
+  "total": 1134,
+  "mathNT": 1069,
+  "mathGM": 63,
+  "revised": 1134,
+  "revisedNT": 1069,
+  "revisedGM": 63
+ },
+ "latest_2025_old_id": {
+  "total": 1539,
+  "mathNT": 1449,
+  "mathGM": 85,
+  "revised": 1539,
+  "revisedNT": 1449,
+  "revisedGM": 85
+ },
+ "latest_december_2025": {
+  "total": 422,
+  "mathNT": 373,
+  "mathGM": 47,
+  "revised": 207,
+  "revisedNT": 182,
+  "revisedGM": 24
+ },
+ "selected": 60,
+ "full_texts": 42,
+ "unmatched": []
+}

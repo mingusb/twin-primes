@@ -1,0 +1,3 @@
+source,role,count,min,max,sha256
+https://t5k.org/lists/small/10000.txt,prime-base parameters only,10000,2,104729,8846d43675c892a84927271235704dfc850003686180891602ff69a668c324eb
+https://oeis.org/A001567/b001567.txt,independent composite challenges only,101629,341,999986341201,c190db43de620d035cdc7c771772ba295b7222f615434bde43829f39d09c667c

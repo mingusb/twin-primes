@@ -1,0 +1,13 @@
+cited|Progressions|Excess.dyadic|PrimeWindows.Gap.Excess.dyadic|propext,Classical.choice,Quot.sound
+cited|Progressions|same_wheel|PrimeWindows.Gap.same_wheel|propext,Classical.choice,Quot.sound
+cited|Sieve50|fromBV|PrimeWindows.Gap.fromBV|propext,Classical.choice,Quot.sound
+cited|Certified|positive50|PrimeWindows.Gap.positive50|propext,Classical.choice,Quot.sound
+cited|Certified|hits50|PrimeWindows.Gap.hits50|propext,Classical.choice,Quot.sound
+cited|Certified|all_lengths|PrimeWindows.Gap.all_lengths|propext,Classical.choice,Quot.sound
+cited|Certified|three_classes|PrimeWindows.Gap.three_classes|propext,Classical.choice,Quot.sound
+cited|Certified|paired_floor|PrimeWindows.Gap.paired_floor|propext,Classical.choice,Quot.sound
+cited|Certified|after_million|PrimeWindows.Gap.after_million|propext,Classical.choice,Quot.sound
+cited|Certified|explicit_million|PrimeWindows.Gap.explicit_million|propext,Classical.choice,Quot.sound
+cited|SixGrid|after|PrimeWindows.Gap.SixGrid.after|propext,Classical.choice,Quot.sound
+cited|SixGrid|least|PrimeWindows.Gap.SixGrid.least|propext,Classical.choice,Quot.sound
+cited|SixGrid|sharp|PrimeWindows.Gap.SixGrid.sharp|propext,Classical.choice,Quot.sound

@@ -1,0 +1,20 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=7in,paperheight=10in,hmargin=.48in,vmargin=.62in,headheight=14pt,headsep=12pt,footskip=23pt]{geometry}
+\usepackage{amsmath}
+\usepackage{fontspec,xcolor,minted2,fancyhdr,booktabs}
+\usepackage[hidelinks]{hyperref}
+\directlua{luaotfload.add_fallback("mathbackup",{"file:FreeSerif.ttf:mode=harf;"})}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{DejaVu Sans Mono}[RawFeature={fallback=mathbackup},Scale=0.95]
+\hypersetup{pdftitle={Automating Research on the Twin Prime Conjecture — Lean source},pdfauthor={Brian Mingus}}
+\definecolor{navy}{HTML}{18395D}
+\definecolor{grayline}{HTML}{68778A}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{navy}Automating Research on the Twin Prime Conjecture}
+\fancyhead[R]{\sffamily\small\color{navy}Lean source}
+\fancyfoot[L]{\sffamily\footnotesize Brian Mingus\quad\textperiodcentered\quad Cognatory, LLC}
+\fancyfoot[R]{\sffamily\footnotesize\href{https://proof.invalid/Directory}{Proof index}\quad\textperiodcentered\quad\thepage}
+\renewcommand{\theFancyVerbLine}{\sffamily\fontsize{6.5}{7}\selectfont\color{grayline}\arabic{FancyVerbLine}}
+\newcommand{\codesize}{\fontsize{7.45}{8.9}\selectfont}
+\setminted{style=friendly,linenos,numbersep=7pt,xleftmargin=17pt,fontsize=\codesize,breaklines,breakanywhere,breaksymbolleft={},firstnumber=1,tabsize=2}

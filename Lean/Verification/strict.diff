@@ -1,0 +1,7 @@
+StartMass	VALUE	PrimeWindows.Gap.Frequency.earned
+ClassInput	VALUE	PrimeWindows.Gap.Frequency.Selective.common_grants
+StartJoint	VALUE	PrimeWindows.Gap.Frequency.joint
+CancelLevel	VALUE	Calculator.Added.choice
+Strip.Primes	VALUE	Strip.relative_error
+SwitchEstimate	VALUE	GapTwo.Switch.estimate
+StartMass	VALUE	PrimeWindows.Gap.Frequency.Common

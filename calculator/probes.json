@@ -1,0 +1,129 @@
+[
+  {
+    "source": "E3",
+    "destination": "E2",
+    "settings": {
+      "overlap": 0
+    },
+    "before": "2076011637642748296898273594209/1000000000000000000000000000000",
+    "after": "207625440528388408388485172593/100000000000000000000000000000"
+  },
+  {
+    "source": "E7",
+    "destination": "E8",
+    "settings": {
+      "list": 180
+    },
+    "before": "5596",
+    "after": "5596"
+  },
+  {
+    "source": "E16",
+    "destination": "E18",
+    "settings": {
+      "scoreChange": -10
+    },
+    "before": "40756549265503/40757850000000",
+    "after": "11644743314971/11645100000000"
+  },
+  {
+    "source": "E17",
+    "destination": "I10",
+    "settings": {
+      "weightChange": -10
+    },
+    "before": "2455973/100000",
+    "after": "1277327/50000"
+  },
+  {
+    "source": "E20",
+    "destination": "I14",
+    "settings": {
+      "ceilingShift": -300
+    },
+    "before": "10",
+    "after": "9"
+  },
+  {
+    "source": "E21",
+    "destination": "E22",
+    "settings": {
+      "credits": 0
+    },
+    "before": "353237808272697/1000000000000000",
+    "after": "348975915502403/1000000000000000"
+  },
+  {
+    "source": "E21",
+    "destination": "E23",
+    "settings": {
+      "credit3": 0
+    },
+    "before": "49081157687/6250000000000",
+    "after": "266490724241/50000000000000"
+  },
+  {
+    "source": "E22",
+    "destination": "I14",
+    "settings": {
+      "credits": 0,
+      "credit3": 0
+    },
+    "before": "10",
+    "after": "10"
+  },
+  {
+    "source": "I2",
+    "destination": "I4",
+    "settings": {
+      "bulk": 7
+    },
+    "before": "14286",
+    "after": "14287"
+  },
+  {
+    "source": "I19",
+    "destination": "I7",
+    "settings": {
+      "k": 2
+    },
+    "before": "591463116",
+    "after": "1182850956"
+  },
+  {
+    "source": "I19",
+    "destination": "I8",
+    "settings": {
+      "k": 2
+    },
+    "before": "591387840",
+    "after": "1182775680"
+  },
+  {
+    "source": "I20",
+    "destination": "I13",
+    "settings": {
+      "stages": 0
+    },
+    "before": "380250",
+    "after": "683017385"
+  },
+  {
+    "source": "I10",
+    "destination": "I12",
+    "settings": {
+      "weightChange": 10
+    },
+    "before": "42330481/188921",
+    "after": "550296253/2357292"
+  },
+  {
+    "source": "I10",
+    "destination": "I21",
+    "settings": {
+      "weightChange": 10
+    },
+    "before": "1227855427/50000000",
+    "after": "1178517579/50000000"
+  }
+]

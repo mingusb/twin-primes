@@ -1,0 +1,46 @@
+{
+  "source": "https://hexagonmath.org/pdf/2612.03065",
+  "sha256": "3b63319e1be55cb39dedd54f00bed8d746ea7407eb48270a195aec107638fcd8",
+  "cells": 458,
+  "bounds_per_profile": 16,
+  "profiles": 13,
+  "low_groups": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    92
+  ],
+  "ceilings": [
+    140741907,
+    111962366,
+    139660189
+  ],
+  "units": "millionths",
+  "lower_cuts": [
+    "0.00140741907",
+    "0.00111962366",
+    "0.00139660189",
+    "0.13437747217",
+    "0.08531716730"
+  ],
+  "prices": {
+    "linear_charge": "128.5241784084",
+    "quadratic_charge": "8.492635000393",
+    "debit": "350.685576149416",
+    "score_margin": "17.589827307",
+    "mass_margin": "16.582468017"
+  },
+  "conditions": "GapLowTransfer accepts evidence for each integral and the sieve loss comparison. The weighted pair upper bound is missing."
+}

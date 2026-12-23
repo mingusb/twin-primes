@@ -1,0 +1,7 @@
+[[method]]
+name = "Direct test of all four divisors"
+source = "SieveExchange.counted and SieveKit.divisor"
+kind = "divisors"
+module = "SieveExchange"
+entry = "SieveExchange.counted"
+args = [2,3,5,7]

@@ -1,0 +1,6 @@
+actual,count,correct,tie,wrong,conflicts,true_type_excluded,raw_correct,raw_ties,points_prime,points_close,points_wide,points_three,points_four
+prime,48427,48427,0,0,0,0,48427,0,242135,96854,48427,0,0
+close,989,989,0,0,0,0,989,0,1978,4976,3956,2967,2998
+wide,63517,63517,0,0,0,0,63511,6,31708,222201,858802,317715,285877
+three,18369,18369,0,0,0,0,18365,1,11,55096,107918,417893,388023
+four,755,755,0,0,0,0,752,0,0,2276,3800,16602,20354

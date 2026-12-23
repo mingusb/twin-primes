@@ -1,0 +1,224 @@
+{
+  "status": "conditional",
+  "scope": "Each input takes either its baseline or its proposed value. A successful subset reaches or exceeds the combined projection in the desired direction. The test checks calculator arithmetic, not mathematical realizability.",
+  "visited": 512,
+  "assumptions": {
+    "width": 1,
+    "tail": -50,
+    "list": 167,
+    "scoreChange": 60,
+    "weightChange": -60,
+    "ceilingShift": -300,
+    "bulk": 14,
+    "errors": 1,
+    "debit": 1
+  },
+  "projections": 15,
+  "overlaps": [
+    "E7",
+    "E16",
+    "E17",
+    "E20",
+    "E8",
+    "E18",
+    "E2"
+  ],
+  "additional": [
+    "E4",
+    "I2",
+    "I18",
+    "E3",
+    "I4",
+    "I10",
+    "I14",
+    "I21"
+  ],
+  "results": [
+    {
+      "id": "E4",
+      "original": "31534917360486711413763/1000000000000000000000000000000",
+      "projected": "31534917360486711413763/100000000000000000000000000000000",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "width"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "E7",
+      "original": "181",
+      "projected": "167",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "list"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "E16",
+      "original": "124265538150000/4776744924841",
+      "projected": "154265538150000/4776744924841",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "scoreChange"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "E17",
+      "original": "2488801252000000/95534895006331",
+      "projected": "3688801252000000/95534295006331",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "scoreChange",
+          "weightChange"
+        ]
+      ],
+      "successfulSubsets": 128
+    },
+    {
+      "id": "E20",
+      "original": "1592606785891887141/500000000000000000",
+      "projected": "1577606785891887141/500000000000000000",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "ceilingShift"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "I2",
+      "original": "6",
+      "projected": "14",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "bulk"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "I18",
+      "original": "100",
+      "projected": "1",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "errors",
+          "debit"
+        ]
+      ],
+      "successfulSubsets": 128
+    },
+    {
+      "id": "E3",
+      "original": "1841558960942748296898273594209/1000000000000000000000000000000",
+      "projected": "184155892972318011001642929458363/100000000000000000000000000000000",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "width"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "E8",
+      "original": "5596",
+      "projected": "6024",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "list"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "E18",
+      "original": "40756549265503/40757850000000",
+      "projected": "582231932059/582255000000",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "scoreChange"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "I4",
+      "original": "14286",
+      "projected": "14294",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "bulk"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "I10",
+      "original": "2455973/100000",
+      "projected": "18200723/500000",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "scoreChange",
+          "weightChange"
+        ]
+      ],
+      "successfulSubsets": 128
+    },
+    {
+      "id": "I14",
+      "original": "10",
+      "projected": "9",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "ceilingShift"
+        ]
+      ],
+      "successfulSubsets": 256
+    },
+    {
+      "id": "E2",
+      "original": "2076011637642748296898273594209/1000000000000000000000000000000",
+      "projected": "207596160642318011001642929458363/100000000000000000000000000000000",
+      "betterWhen": "smaller",
+      "minimal": [
+        [
+          "width",
+          "tail"
+        ]
+      ],
+      "successfulSubsets": 128
+    },
+    {
+      "id": "I21",
+      "original": "1227855427/50000000",
+      "projected": "3639819217/100000000",
+      "betterWhen": "larger",
+      "minimal": [
+        [
+          "scoreChange",
+          "weightChange"
+        ]
+      ],
+      "successfulSubsets": 128
+    }
+  ],
+  "provedFloor": "0"
+}

@@ -1,0 +1,183 @@
+{
+  "Calculator.Measured.sharp": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "GapTwo.Lift.least": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "GapTwo.Screen.Stride.middle": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "GapTwo.Ladder.rows_grow": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "Calculator.Selection.sample_check": {
+    "original": [
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Gap.Extract.Modular.Triad.folded": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Gap.Extract.Modular.Triad.rounded_bins": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.UnionPrice.row12": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.UnionPrice.row13": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.UnionPrice.row14": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.Switch.counted": {
+    "original": [
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.Cancel.counted": {
+    "original": [
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.SinglePrice.row12": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.SinglePrice.row13": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Regions.SinglePrice.row14": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Brun.Pole.Gu.Wheel.Grid.every": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "PrimeWindows.Brun.Pole.Gu.Wheel.periodic": {
+    "original": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+module
+public import GapGuardClear
+
+@[expose] public section
+
+
+/-! On a single residue class we can use either the rough-mark
+sieve or the previous minimum of the combinatorial and spacing bounds. -/
+namespace PrimeWindows.Gap.Flanks
+open Guard Finset Classical Bare Progression Bands Benchmark ShiftTransfer ShiftTest SieveKit
+noncomputable section
+
+def qstep : ℕ := 14640915779490
+def room (x : ℕ) := (x-1)/qstep + 1
+
+theorem qstep_good (p : ℕ) (pr : Nat.Prime p) (hi : 156 < p) : ¬ p ∣ qstep := by
+  rw [qstep, ←Right.bigM,JointCRT.modulus]
+  have c : p.Coprime (∏ r ∈ Right.mods, r) := Nat.coprime_prod_right_iff.mpr (by
+    intro r m
+    have l := Right.low r m
+    exact (Nat.coprime_primes pr (Right.pr r m)).mpr (by omega))
+  exact pr.coprime_iff_not_dvd.mp c
+
+variable {H S : Finset ℕ} {z : Trial H} {Z R M x a : ℕ} {p : Policy} {δ ε : ℝ}
+
+theorem same_class (sub : S ⊆ band x) (modulo : ∀ n ∈ S, n%qstep = a)
+    (ne : S.Nonempty) :
+    ∃ b f, (∀ i ∈ S, i = b+qstep*f i) ∧ (S.image f) ⊆ range (room x) := by
+  let b := S.min' ne
+  let f (i : ℕ) := i/qstep - b/qstep
+  have low : b ∈ S := min'_mem _ ne
+  have split (i : ℕ) (hi : i ∈ S) : i = b+qstep*f i := by
+    have h : b ≤ i := min'_le _ _ hi
+    have r := Nat.mod_add_div i qstep
+    have s := Nat.mod_add_div b qstep
+    rw [modulo i hi] at r
+    rw [modulo b low] at s
+    unfold f
+    rw [Nat.mul_sub]
+    omega
+  refine ⟨b,f,split,?_⟩
+  intro y m
+  obtain ⟨i,hi,rfl⟩ := mem_image.mp m
+  have h := (inside.mp (sub hi)).2
+  have t := (inside.mp (sub low)).1
+  have k := split i hi
+  have bound : f i * qstep ≤ x-1 := by rw [mul_comm]; omega
+  exact mem_range.mpr (Nat.lt_succ_of_le ((Nat.le_div_iff_mul_le
+    (by decide : 0 < qstep)).mpr bound))
+
+theorem mark_cap (fit : Fit H) (sub : S ⊆ band x)
+    (modulo : ∀ n ∈ S, n%qstep = a) (hz : 1 < Z)
+    (cut : Z^280 ≤ M) (ok : ∀ n ∈ S, Clear H Z n) :
+    (S.card:ℝ) ≤ cost34 (room x) Z M := by
+  rcases S.eq_empty_or_nonempty with h|h
+  · rw [h,card_empty,Nat.cast_zero,cost34]; positivity
+  obtain ⟨b,f,split,lim⟩ := same_class sub modulo h
+  have co (i) (m : i ∈ S.image f) : Clear H Z (b+qstep*i) := by
+    obtain ⟨n,hn,rfl⟩ := mem_image.mp m
+    rw [←split n hn]
+    exact ok n hn
+  have bound := marked_count fit hz cut qstep_good lim co
+  have inj : Set.InjOn f S := by
+    intro i hi j hj e
+    exact (split i hi).trans ((congrArg (fun n => b+qstep*n) e).trans (split j hj).symm)
+  rwa [card_image_of_injOn inj] at bound
+
+
+#print axioms mark_cap
+end
+end PrimeWindows.Gap.Flanks

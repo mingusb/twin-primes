@@ -1,0 +1,172 @@
+{
+  "challenges": [
+    {
+      "broken_perfect_rules": 3135,
+      "case": "initial",
+      "columns": 256,
+      "perfect_rules": 3135
+    },
+    {
+      "broken_perfect_rules": 3153,
+      "case": "initial",
+      "columns": 257,
+      "perfect_rules": 3153
+    },
+    {
+      "broken_perfect_rules": 3562,
+      "case": "initial",
+      "columns": 280,
+      "perfect_rules": 3580
+    },
+    {
+      "broken_perfect_rules": 3135,
+      "case": "expanded",
+      "columns": 256,
+      "perfect_rules": 3135
+    },
+    {
+      "broken_perfect_rules": 3153,
+      "case": "expanded",
+      "columns": 257,
+      "perfect_rules": 3153
+    },
+    {
+      "broken_perfect_rules": 3580,
+      "case": "expanded",
+      "columns": 280,
+      "perfect_rules": 3580
+    }
+  ],
+  "fit_X": 10000000,
+  "frozen_rules_sha256": "6760ab643120ffe8e700480a009d1963797f63961f812101a58b35fe6c1b87af",
+  "stages": [
+    {
+      "added_pairs": 32640,
+      "columns": 256,
+      "new_perfect": 3135,
+      "new_while_both_err_alone": 141,
+      "pairs": 32640,
+      "perfect_all": 3135,
+      "perfect_training": 4021
+    },
+    {
+      "added_pairs": 256,
+      "added_test": "fermat20",
+      "columns": 257,
+      "complementary": [
+        {
+          "single_errors_fp_fn": [
+            1,
+            0
+          ],
+          "test": "euler[4]"
+        },
+        {
+          "single_errors_fp_fn": [
+            1,
+            0
+          ],
+          "test": "euler[10]"
+        },
+        {
+          "single_errors_fp_fn": [
+            1,
+            0
+          ],
+          "test": "euler[13]"
+        },
+        {
+          "single_errors_fp_fn": [
+            1,
+            0
+          ],
+          "test": "lucas[1]"
+        },
+        {
+          "single_errors_fp_fn": [
+            1,
+            0
+          ],
+          "test": "lucas[4]"
+        },
+        {
+          "single_errors_fp_fn": [
+            1,
+            0
+          ],
+          "test": "lucas[6]"
+        }
+      ],
+      "new_perfect": 18,
+      "new_while_both_err_alone": 6,
+      "pairs": 32896,
+      "perfect_all": 3153,
+      "perfect_training": 4039,
+      "single_errors_fp_fn": [
+        109,
+        0
+      ]
+    },
+    {
+      "added_pairs": 6164,
+      "columns": 280,
+      "new_perfect": 427,
+      "new_while_both_err_alone": 151,
+      "pairs": 39060,
+      "perfect_all": 3580,
+      "perfect_training": 4474
+    }
+  ],
+  "transfer": [
+    {
+      "X": 10000000,
+      "error_free_through_window": [
+        4021,
+        4039,
+        4474
+      ]
+    },
+    {
+      "X": 20000000,
+      "error_free_through_window": [
+        3794,
+        3812,
+        4243
+      ]
+    },
+    {
+      "X": 40000000,
+      "error_free_through_window": [
+        3135,
+        3153,
+        3580
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "X": 10000000,
+      "columns_sha256": "f85fe3aee058689448d94c376d29ad1dc5d533520f39bb8d91ef60150b1a55b3",
+      "composite": 83630,
+      "labels_sha256": "1d28f8d61a3f04268a8e28dd2f309bb815399e020991740e976fb414a6a3fb93",
+      "primes": 48427,
+      "rows": 132057
+    },
+    {
+      "X": 20000000,
+      "columns_sha256": "04509073f5e087d87a2536625a8ea8187026020592ba4cfbff496f600045ca0a",
+      "composite": 147054,
+      "labels_sha256": "b2f9cc98cdf1d88a734fda16c3aa2d7bbbcc99b4da0664399c3a9e2747eead30",
+      "primes": 89346,
+      "rows": 236400
+    },
+    {
+      "X": 40000000,
+      "columns_sha256": "ff8bd0155c3ba15aa81f5887794e4dcca50c81bc1af45f38b42cf6a8fe13f14e",
+      "composite": 276778,
+      "labels_sha256": "87bb5c33410e0763140ffe9e38fd7e304c3c198a200be54fd2ecb5a4c1c12f0f",
+      "primes": 164697,
+      "rows": 441475
+    }
+  ]
+}

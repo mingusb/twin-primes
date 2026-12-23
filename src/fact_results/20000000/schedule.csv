@@ -1,0 +1,543 @@
+fact,test,arguments,outcome,excluded,prime,close,wide,three,four
+cutoff,strict,,yes,wide three four,1,1,0,0,0
+cutoff,strict,,no,prime close,0,0,1,1,1
+base2,fermat,2,yes,,1,0,0,0,0
+base2,fermat,2,no,prime,0,1,1,1,1
+square,square,,yes,prime wide three,0,1,0,0,1
+square,square,,no,,0,0,0,0,0
+small_divisor,small,,yes,prime close,0,0,1,1,1
+small_divisor,small,,no,three four,1,1,1,0,0
+first_remainder,cofactor,1 2,yes,,0,0,1,0,0
+first_remainder,cofactor,1 2,no,prime close wide,0,0,0,1,1
+second_remainder,cofactor,2 2,yes,,0,0,0,1,0
+second_remainder,cofactor,2 2,no,prime close wide three,0,0,0,0,1
+cube,cube,,yes,prime close wide four,0,0,0,1,0
+cube,cube,,no,,0,0,0,0,0
+"first_extra[1,3]",cofactor,1 3,yes,,0,0,1,0,0
+"first_extra[1,3]",cofactor,1 3,no,prime close wide,0,0,0,1,1
+"first_extra[1,4]",cofactor,1 4,yes,,0,0,1,0,0
+"first_extra[1,4]",cofactor,1 4,no,prime close wide,0,0,0,1,1
+"first_extra[1,5]",cofactor,1 5,yes,,0,0,1,0,0
+"first_extra[1,5]",cofactor,1 5,no,prime close wide,0,0,0,1,1
+"first_extra[1,6]",cofactor,1 6,yes,,0,0,1,0,0
+"first_extra[1,6]",cofactor,1 6,no,prime close wide,0,0,0,1,1
+"first_extra[1,7]",cofactor,1 7,yes,,0,0,1,0,0
+"first_extra[1,7]",cofactor,1 7,no,prime close wide,0,0,0,1,1
+"first_extra[1,8]",cofactor,1 8,yes,,0,0,1,0,0
+"first_extra[1,8]",cofactor,1 8,no,prime close wide,0,0,0,1,1
+"first_extra[1,9]",cofactor,1 9,yes,,0,0,1,0,0
+"first_extra[1,9]",cofactor,1 9,no,prime close wide,0,0,0,1,1
+"first_extra[1,10]",cofactor,1 10,yes,,0,0,1,0,0
+"first_extra[1,10]",cofactor,1 10,no,prime close wide,0,0,0,1,1
+"first_extra[1,11]",cofactor,1 11,yes,,0,0,1,0,0
+"first_extra[1,11]",cofactor,1 11,no,prime close wide,0,0,0,1,1
+"first_extra[1,12]",cofactor,1 12,yes,,0,0,1,0,0
+"first_extra[1,12]",cofactor,1 12,no,prime close wide,0,0,0,1,1
+"first_extra[1,13]",cofactor,1 13,yes,,0,0,1,0,0
+"first_extra[1,13]",cofactor,1 13,no,prime close wide,0,0,0,1,1
+second_split,cofactor_small,,yes,prime close wide,0,0,0,1,1
+second_split,cofactor_small,,no,prime close four,0,0,1,1,0
+"strong0[0,2]",strong,0 2,yes,,1,0,0,0,0
+"strong0[0,2]",strong,0 2,no,prime,0,1,1,1,1
+"strong0[0,3]",strong,0 3,yes,,1,0,0,0,0
+"strong0[0,3]",strong,0 3,no,prime,0,1,1,1,1
+"strong1[1,2]",strong,1 2,yes,,0,0,1,0,0
+"strong1[1,2]",strong,1 2,no,prime close wide,0,0,0,1,1
+"strong1[1,3]",strong,1 3,yes,,0,0,1,0,0
+"strong1[1,3]",strong,1 3,no,prime close wide,0,0,0,1,1
+"strong1[1,4]",strong,1 4,yes,,0,0,1,0,0
+"strong1[1,4]",strong,1 4,no,prime close wide,0,0,0,1,1
+"strong1[1,5]",strong,1 5,yes,,0,0,1,0,0
+"strong1[1,5]",strong,1 5,no,prime close wide,0,0,0,1,1
+"strong2[2,2]",strong,2 2,yes,,0,0,0,1,0
+"strong2[2,2]",strong,2 2,no,prime close wide three,0,0,0,0,1
+"strong2[2,3]",strong,2 3,yes,,0,0,0,1,0
+"strong2[2,3]",strong,2 3,no,prime close wide three,0,0,0,0,1
+"strong2[2,4]",strong,2 4,yes,,0,0,0,1,0
+"strong2[2,4]",strong,2 4,no,prime close wide three,0,0,0,0,1
+"strong2[2,5]",strong,2 5,yes,,0,0,0,1,0
+"strong2[2,5]",strong,2 5,no,prime close wide three,0,0,0,0,1
+trial[29],divisor,29,yes,prime close,0,0,1,1,1
+trial[29],divisor,29,no,,0,0,0,0,0
+trial[31],divisor,31,yes,prime close,0,0,1,1,1
+trial[31],divisor,31,no,,0,0,0,0,0
+trial[37],divisor,37,yes,prime close,0,0,1,1,1
+trial[37],divisor,37,no,,0,0,0,0,0
+trial[41],divisor,41,yes,prime close,0,0,1,1,1
+trial[41],divisor,41,no,,0,0,0,0,0
+trial[43],divisor,43,yes,prime close,0,0,1,1,1
+trial[43],divisor,43,no,,0,0,0,0,0
+trial[47],divisor,47,yes,prime close,0,0,1,1,1
+trial[47],divisor,47,no,,0,0,0,0,0
+trial[53],divisor,53,yes,prime close,0,0,1,1,1
+trial[53],divisor,53,no,,0,0,0,0,0
+trial[59],divisor,59,yes,prime close,0,0,1,1,1
+trial[59],divisor,59,no,,0,0,0,0,0
+trial[61],divisor,61,yes,prime close,0,0,1,1,1
+trial[61],divisor,61,no,,0,0,0,0,0
+trial[67],divisor,67,yes,prime close,0,0,1,1,1
+trial[67],divisor,67,no,,0,0,0,0,0
+trial[71],divisor,71,yes,prime close,0,0,1,1,1
+trial[71],divisor,71,no,,0,0,0,0,0
+trial[73],divisor,73,yes,prime close,0,0,1,1,1
+trial[73],divisor,73,no,,0,0,0,0,0
+trial[79],divisor,79,yes,prime close,0,0,1,1,1
+trial[79],divisor,79,no,,0,0,0,0,0
+trial[83],divisor,83,yes,prime close,0,0,1,1,1
+trial[83],divisor,83,no,,0,0,0,0,0
+trial[89],divisor,89,yes,prime close,0,0,1,1,1
+trial[89],divisor,89,no,,0,0,0,0,0
+trial[97],divisor,97,yes,prime close,0,0,1,1,1
+trial[97],divisor,97,no,,0,0,0,0,0
+trial[101],divisor,101,yes,prime close,0,0,1,1,1
+trial[101],divisor,101,no,,0,0,0,0,0
+trial[103],divisor,103,yes,prime close,0,0,1,1,1
+trial[103],divisor,103,no,,0,0,0,0,0
+trial[107],divisor,107,yes,prime close,0,0,1,1,1
+trial[107],divisor,107,no,,0,0,0,0,0
+trial[109],divisor,109,yes,prime close,0,0,1,1,1
+trial[109],divisor,109,no,,0,0,0,0,0
+trial[113],divisor,113,yes,prime close,0,0,1,1,1
+trial[113],divisor,113,no,,0,0,0,0,0
+trial[127],divisor,127,yes,prime close,0,0,1,1,1
+trial[127],divisor,127,no,,0,0,0,0,0
+trial[131],divisor,131,yes,prime close,0,0,1,1,1
+trial[131],divisor,131,no,,0,0,0,0,0
+trial[137],divisor,137,yes,prime close,0,0,1,1,1
+trial[137],divisor,137,no,,0,0,0,0,0
+trial[139],divisor,139,yes,prime close,0,0,1,1,1
+trial[139],divisor,139,no,,0,0,0,0,0
+trial[149],divisor,149,yes,prime close,0,0,1,1,1
+trial[149],divisor,149,no,,0,0,0,0,0
+trial[151],divisor,151,yes,prime close,0,0,1,1,1
+trial[151],divisor,151,no,,0,0,0,0,0
+trial[157],divisor,157,yes,prime close,0,0,1,1,1
+trial[157],divisor,157,no,,0,0,0,0,0
+trial[163],divisor,163,yes,prime close,0,0,1,1,1
+trial[163],divisor,163,no,,0,0,0,0,0
+trial[167],divisor,167,yes,prime close,0,0,1,1,1
+trial[167],divisor,167,no,,0,0,0,0,0
+trial[173],divisor,173,yes,prime close,0,0,1,1,1
+trial[173],divisor,173,no,,0,0,0,0,0
+trial[179],divisor,179,yes,prime close,0,0,1,1,1
+trial[179],divisor,179,no,,0,0,0,0,0
+trial[181],divisor,181,yes,prime close,0,0,1,1,1
+trial[181],divisor,181,no,,0,0,0,0,0
+trial[191],divisor,191,yes,prime close,0,0,1,1,1
+trial[191],divisor,191,no,,0,0,0,0,0
+trial[193],divisor,193,yes,prime close,0,0,1,1,1
+trial[193],divisor,193,no,,0,0,0,0,0
+trial[197],divisor,197,yes,prime close,0,0,1,1,1
+trial[197],divisor,197,no,,0,0,0,0,0
+trial[199],divisor,199,yes,prime close,0,0,1,1,1
+trial[199],divisor,199,no,,0,0,0,0,0
+trial[211],divisor,211,yes,prime close,0,0,1,1,1
+trial[211],divisor,211,no,,0,0,0,0,0
+trial[223],divisor,223,yes,prime close,0,0,1,1,1
+trial[223],divisor,223,no,,0,0,0,0,0
+trial[227],divisor,227,yes,prime close,0,0,1,1,1
+trial[227],divisor,227,no,,0,0,0,0,0
+trial[229],divisor,229,yes,prime close,0,0,1,1,1
+trial[229],divisor,229,no,,0,0,0,0,0
+trial[233],divisor,233,yes,prime close,0,0,1,1,1
+trial[233],divisor,233,no,,0,0,0,0,0
+trial[239],divisor,239,yes,prime close,0,0,1,1,1
+trial[239],divisor,239,no,,0,0,0,0,0
+trial[241],divisor,241,yes,prime close,0,0,1,1,1
+trial[241],divisor,241,no,,0,0,0,0,0
+trial[251],divisor,251,yes,prime close,0,0,1,1,1
+trial[251],divisor,251,no,,0,0,0,0,0
+trial[257],divisor,257,yes,prime close,0,0,1,1,1
+trial[257],divisor,257,no,,0,0,0,0,0
+trial[263],divisor,263,yes,prime close,0,0,1,1,1
+trial[263],divisor,263,no,,0,0,0,0,0
+trial[269],divisor,269,yes,prime close,0,0,1,1,1
+trial[269],divisor,269,no,,0,0,0,0,0
+repeated[29],repeat,29,yes,prime close wide,0,0,0,1,1
+repeated[29],repeat,29,no,,0,0,0,0,0
+repeated[31],repeat,31,yes,prime close wide,0,0,0,1,1
+repeated[31],repeat,31,no,,0,0,0,0,0
+repeated[37],repeat,37,yes,prime close wide,0,0,0,1,1
+repeated[37],repeat,37,no,,0,0,0,0,0
+repeated[41],repeat,41,yes,prime close wide,0,0,0,1,1
+repeated[41],repeat,41,no,,0,0,0,0,0
+repeated[43],repeat,43,yes,prime close wide,0,0,0,1,1
+repeated[43],repeat,43,no,,0,0,0,0,0
+repeated[47],repeat,47,yes,prime close wide,0,0,0,1,1
+repeated[47],repeat,47,no,,0,0,0,0,0
+repeated[53],repeat,53,yes,prime close wide,0,0,0,1,1
+repeated[53],repeat,53,no,,0,0,0,0,0
+repeated[59],repeat,59,yes,prime close wide,0,0,0,1,1
+repeated[59],repeat,59,no,,0,0,0,0,0
+repeated[61],repeat,61,yes,prime close wide,0,0,0,1,1
+repeated[61],repeat,61,no,,0,0,0,0,0
+repeated[67],repeat,67,yes,prime close wide,0,0,0,1,1
+repeated[67],repeat,67,no,,0,0,0,0,0
+repeated[71],repeat,71,yes,prime close wide,0,0,0,1,1
+repeated[71],repeat,71,no,,0,0,0,0,0
+repeated[73],repeat,73,yes,prime close wide,0,0,0,1,1
+repeated[73],repeat,73,no,,0,0,0,0,0
+repeated[79],repeat,79,yes,prime close wide,0,0,0,1,1
+repeated[79],repeat,79,no,,0,0,0,0,0
+repeated[83],repeat,83,yes,prime close wide,0,0,0,1,1
+repeated[83],repeat,83,no,,0,0,0,0,0
+repeated[89],repeat,89,yes,prime close wide,0,0,0,1,1
+repeated[89],repeat,89,no,,0,0,0,0,0
+repeated[97],repeat,97,yes,prime close wide,0,0,0,1,1
+repeated[97],repeat,97,no,,0,0,0,0,0
+repeated[101],repeat,101,yes,prime close wide,0,0,0,1,1
+repeated[101],repeat,101,no,,0,0,0,0,0
+repeated[103],repeat,103,yes,prime close wide,0,0,0,1,1
+repeated[103],repeat,103,no,,0,0,0,0,0
+repeated[107],repeat,107,yes,prime close wide,0,0,0,1,1
+repeated[107],repeat,107,no,,0,0,0,0,0
+repeated[109],repeat,109,yes,prime close wide,0,0,0,1,1
+repeated[109],repeat,109,no,,0,0,0,0,0
+repeated[113],repeat,113,yes,prime close wide,0,0,0,1,1
+repeated[113],repeat,113,no,,0,0,0,0,0
+repeated[127],repeat,127,yes,prime close wide,0,0,0,1,1
+repeated[127],repeat,127,no,,0,0,0,0,0
+repeated[131],repeat,131,yes,prime close wide,0,0,0,1,1
+repeated[131],repeat,131,no,,0,0,0,0,0
+repeated[137],repeat,137,yes,prime close wide,0,0,0,1,1
+repeated[137],repeat,137,no,,0,0,0,0,0
+repeated[139],repeat,139,yes,prime close wide,0,0,0,1,1
+repeated[139],repeat,139,no,,0,0,0,0,0
+repeated[149],repeat,149,yes,prime close wide,0,0,0,1,1
+repeated[149],repeat,149,no,,0,0,0,0,0
+repeated[151],repeat,151,yes,prime close wide,0,0,0,1,1
+repeated[151],repeat,151,no,,0,0,0,0,0
+repeated[157],repeat,157,yes,prime close wide,0,0,0,1,1
+repeated[157],repeat,157,no,,0,0,0,0,0
+repeated[163],repeat,163,yes,prime close wide,0,0,0,1,1
+repeated[163],repeat,163,no,,0,0,0,0,0
+repeated[167],repeat,167,yes,prime close wide,0,0,0,1,1
+repeated[167],repeat,167,no,,0,0,0,0,0
+repeated[173],repeat,173,yes,prime close wide,0,0,0,1,1
+repeated[173],repeat,173,no,,0,0,0,0,0
+repeated[179],repeat,179,yes,prime close wide,0,0,0,1,1
+repeated[179],repeat,179,no,,0,0,0,0,0
+repeated[181],repeat,181,yes,prime close wide,0,0,0,1,1
+repeated[181],repeat,181,no,,0,0,0,0,0
+repeated[191],repeat,191,yes,prime close wide,0,0,0,1,1
+repeated[191],repeat,191,no,,0,0,0,0,0
+repeated[193],repeat,193,yes,prime close wide,0,0,0,1,1
+repeated[193],repeat,193,no,,0,0,0,0,0
+repeated[197],repeat,197,yes,prime close wide,0,0,0,1,1
+repeated[197],repeat,197,no,,0,0,0,0,0
+repeated[199],repeat,199,yes,prime close wide,0,0,0,1,1
+repeated[199],repeat,199,no,,0,0,0,0,0
+repeated[211],repeat,211,yes,prime close wide,0,0,0,1,1
+repeated[211],repeat,211,no,,0,0,0,0,0
+repeated[223],repeat,223,yes,prime close wide,0,0,0,1,1
+repeated[223],repeat,223,no,,0,0,0,0,0
+repeated[227],repeat,227,yes,prime close wide,0,0,0,1,1
+repeated[227],repeat,227,no,,0,0,0,0,0
+repeated[229],repeat,229,yes,prime close wide,0,0,0,1,1
+repeated[229],repeat,229,no,,0,0,0,0,0
+repeated[233],repeat,233,yes,prime close wide,0,0,0,1,1
+repeated[233],repeat,233,no,,0,0,0,0,0
+repeated[239],repeat,239,yes,prime close wide,0,0,0,1,1
+repeated[239],repeat,239,no,,0,0,0,0,0
+repeated[241],repeat,241,yes,prime close wide,0,0,0,1,1
+repeated[241],repeat,241,no,,0,0,0,0,0
+repeated[251],repeat,251,yes,prime close wide,0,0,0,1,1
+repeated[251],repeat,251,no,,0,0,0,0,0
+repeated[257],repeat,257,yes,prime close wide,0,0,0,1,1
+repeated[257],repeat,257,no,,0,0,0,0,0
+repeated[263],repeat,263,yes,prime close wide,0,0,0,1,1
+repeated[263],repeat,263,no,,0,0,0,0,0
+repeated[269],repeat,269,yes,prime close wide,0,0,0,1,1
+repeated[269],repeat,269,no,,0,0,0,0,0
+below_fourth_root[29],four_witness,29,yes,prime close,0,0,1,1,1
+below_fourth_root[29],four_witness,29,no,,0,0,0,0,0
+below_fourth_root[31],four_witness,31,yes,prime close,0,0,1,1,1
+below_fourth_root[31],four_witness,31,no,,0,0,0,0,0
+below_fourth_root[37],four_witness,37,yes,prime close,0,0,1,1,1
+below_fourth_root[37],four_witness,37,no,,0,0,0,0,0
+below_fourth_root[41],four_witness,41,yes,prime close,0,0,1,1,1
+below_fourth_root[41],four_witness,41,no,,0,0,0,0,0
+below_fourth_root[43],four_witness,43,yes,prime close,0,0,1,1,1
+below_fourth_root[43],four_witness,43,no,,0,0,0,0,0
+below_fourth_root[47],four_witness,47,yes,prime close,0,0,1,1,1
+below_fourth_root[47],four_witness,47,no,,0,0,0,0,0
+below_fourth_root[53],four_witness,53,yes,prime close,0,0,1,1,1
+below_fourth_root[53],four_witness,53,no,,0,0,0,0,0
+below_fourth_root[59],four_witness,59,yes,prime close,0,0,1,1,1
+below_fourth_root[59],four_witness,59,no,,0,0,0,0,0
+below_fourth_root[61],four_witness,61,yes,prime close,0,0,1,1,1
+below_fourth_root[61],four_witness,61,no,,0,0,0,0,0
+below_fourth_root[67],four_witness,67,yes,prime close,0,0,1,1,1
+below_fourth_root[67],four_witness,67,no,,0,0,0,0,0
+complementary_divisor[29],subdivisor,29,yes,prime close wide,0,0,0,1,1
+complementary_divisor[29],subdivisor,29,no,,0,0,0,0,0
+complementary_divisor[31],subdivisor,31,yes,prime close wide,0,0,0,1,1
+complementary_divisor[31],subdivisor,31,no,,0,0,0,0,0
+complementary_divisor[37],subdivisor,37,yes,prime close wide,0,0,0,1,1
+complementary_divisor[37],subdivisor,37,no,,0,0,0,0,0
+complementary_divisor[41],subdivisor,41,yes,prime close wide,0,0,0,1,1
+complementary_divisor[41],subdivisor,41,no,,0,0,0,0,0
+complementary_divisor[43],subdivisor,43,yes,prime close wide,0,0,0,1,1
+complementary_divisor[43],subdivisor,43,no,,0,0,0,0,0
+complementary_divisor[47],subdivisor,47,yes,prime close wide,0,0,0,1,1
+complementary_divisor[47],subdivisor,47,no,,0,0,0,0,0
+complementary_divisor[53],subdivisor,53,yes,prime close wide,0,0,0,1,1
+complementary_divisor[53],subdivisor,53,no,,0,0,0,0,0
+complementary_divisor[59],subdivisor,59,yes,prime close wide,0,0,0,1,1
+complementary_divisor[59],subdivisor,59,no,,0,0,0,0,0
+complementary_divisor[61],subdivisor,61,yes,prime close wide,0,0,0,1,1
+complementary_divisor[61],subdivisor,61,no,,0,0,0,0,0
+complementary_divisor[67],subdivisor,67,yes,prime close wide,0,0,0,1,1
+complementary_divisor[67],subdivisor,67,no,,0,0,0,0,0
+complementary_divisor[71],subdivisor,71,yes,prime close wide,0,0,0,1,1
+complementary_divisor[71],subdivisor,71,no,,0,0,0,0,0
+complementary_divisor[73],subdivisor,73,yes,prime close wide,0,0,0,1,1
+complementary_divisor[73],subdivisor,73,no,,0,0,0,0,0
+complementary_divisor[79],subdivisor,79,yes,prime close wide,0,0,0,1,1
+complementary_divisor[79],subdivisor,79,no,,0,0,0,0,0
+complementary_divisor[83],subdivisor,83,yes,prime close wide,0,0,0,1,1
+complementary_divisor[83],subdivisor,83,no,,0,0,0,0,0
+complementary_divisor[89],subdivisor,89,yes,prime close wide,0,0,0,1,1
+complementary_divisor[89],subdivisor,89,no,,0,0,0,0,0
+complementary_divisor[97],subdivisor,97,yes,prime close wide,0,0,0,1,1
+complementary_divisor[97],subdivisor,97,no,,0,0,0,0,0
+complementary_divisor[101],subdivisor,101,yes,prime close wide,0,0,0,1,1
+complementary_divisor[101],subdivisor,101,no,,0,0,0,0,0
+complementary_divisor[103],subdivisor,103,yes,prime close wide,0,0,0,1,1
+complementary_divisor[103],subdivisor,103,no,,0,0,0,0,0
+complementary_divisor[107],subdivisor,107,yes,prime close wide,0,0,0,1,1
+complementary_divisor[107],subdivisor,107,no,,0,0,0,0,0
+complementary_divisor[109],subdivisor,109,yes,prime close wide,0,0,0,1,1
+complementary_divisor[109],subdivisor,109,no,,0,0,0,0,0
+complementary_divisor[113],subdivisor,113,yes,prime close wide,0,0,0,1,1
+complementary_divisor[113],subdivisor,113,no,,0,0,0,0,0
+complementary_divisor[127],subdivisor,127,yes,prime close wide,0,0,0,1,1
+complementary_divisor[127],subdivisor,127,no,,0,0,0,0,0
+complementary_divisor[131],subdivisor,131,yes,prime close wide,0,0,0,1,1
+complementary_divisor[131],subdivisor,131,no,,0,0,0,0,0
+complementary_divisor[137],subdivisor,137,yes,prime close wide,0,0,0,1,1
+complementary_divisor[137],subdivisor,137,no,,0,0,0,0,0
+complementary_divisor[139],subdivisor,139,yes,prime close wide,0,0,0,1,1
+complementary_divisor[139],subdivisor,139,no,,0,0,0,0,0
+complementary_divisor[149],subdivisor,149,yes,prime close wide,0,0,0,1,1
+complementary_divisor[149],subdivisor,149,no,,0,0,0,0,0
+complementary_divisor[151],subdivisor,151,yes,prime close wide,0,0,0,1,1
+complementary_divisor[151],subdivisor,151,no,,0,0,0,0,0
+complementary_divisor[157],subdivisor,157,yes,prime close wide,0,0,0,1,1
+complementary_divisor[157],subdivisor,157,no,,0,0,0,0,0
+complementary_divisor[163],subdivisor,163,yes,prime close wide,0,0,0,1,1
+complementary_divisor[163],subdivisor,163,no,,0,0,0,0,0
+complementary_divisor[167],subdivisor,167,yes,prime close wide,0,0,0,1,1
+complementary_divisor[167],subdivisor,167,no,,0,0,0,0,0
+complementary_divisor[173],subdivisor,173,yes,prime close wide,0,0,0,1,1
+complementary_divisor[173],subdivisor,173,no,,0,0,0,0,0
+complementary_divisor[179],subdivisor,179,yes,prime close wide,0,0,0,1,1
+complementary_divisor[179],subdivisor,179,no,,0,0,0,0,0
+complementary_divisor[181],subdivisor,181,yes,prime close wide,0,0,0,1,1
+complementary_divisor[181],subdivisor,181,no,,0,0,0,0,0
+complementary_divisor[191],subdivisor,191,yes,prime close wide,0,0,0,1,1
+complementary_divisor[191],subdivisor,191,no,,0,0,0,0,0
+complementary_divisor[193],subdivisor,193,yes,prime close wide,0,0,0,1,1
+complementary_divisor[193],subdivisor,193,no,,0,0,0,0,0
+complementary_divisor[197],subdivisor,197,yes,prime close wide,0,0,0,1,1
+complementary_divisor[197],subdivisor,197,no,,0,0,0,0,0
+complementary_divisor[199],subdivisor,199,yes,prime close wide,0,0,0,1,1
+complementary_divisor[199],subdivisor,199,no,,0,0,0,0,0
+complementary_divisor[211],subdivisor,211,yes,prime close wide,0,0,0,1,1
+complementary_divisor[211],subdivisor,211,no,,0,0,0,0,0
+complementary_divisor[223],subdivisor,223,yes,prime close wide,0,0,0,1,1
+complementary_divisor[223],subdivisor,223,no,,0,0,0,0,0
+complementary_divisor[227],subdivisor,227,yes,prime close wide,0,0,0,1,1
+complementary_divisor[227],subdivisor,227,no,,0,0,0,0,0
+complementary_divisor[229],subdivisor,229,yes,prime close wide,0,0,0,1,1
+complementary_divisor[229],subdivisor,229,no,,0,0,0,0,0
+complementary_divisor[233],subdivisor,233,yes,prime close wide,0,0,0,1,1
+complementary_divisor[233],subdivisor,233,no,,0,0,0,0,0
+complementary_divisor[239],subdivisor,239,yes,prime close wide,0,0,0,1,1
+complementary_divisor[239],subdivisor,239,no,,0,0,0,0,0
+complementary_divisor[241],subdivisor,241,yes,prime close wide,0,0,0,1,1
+complementary_divisor[241],subdivisor,241,no,,0,0,0,0,0
+complementary_divisor[251],subdivisor,251,yes,prime close wide,0,0,0,1,1
+complementary_divisor[251],subdivisor,251,no,,0,0,0,0,0
+complementary_divisor[257],subdivisor,257,yes,prime close wide,0,0,0,1,1
+complementary_divisor[257],subdivisor,257,no,,0,0,0,0,0
+complementary_divisor[263],subdivisor,263,yes,prime close wide,0,0,0,1,1
+complementary_divisor[263],subdivisor,263,no,,0,0,0,0,0
+complementary_divisor[269],subdivisor,269,yes,prime close wide,0,0,0,1,1
+complementary_divisor[269],subdivisor,269,no,,0,0,0,0,0
+cube_divisor[29],triple_divisor,29,yes,prime close wide three,0,0,0,0,1
+cube_divisor[29],triple_divisor,29,no,,0,0,0,0,0
+cube_divisor[31],triple_divisor,31,yes,prime close wide three,0,0,0,0,1
+cube_divisor[31],triple_divisor,31,no,,0,0,0,0,0
+cube_divisor[37],triple_divisor,37,yes,prime close wide three,0,0,0,0,1
+cube_divisor[37],triple_divisor,37,no,,0,0,0,0,0
+cube_divisor[41],triple_divisor,41,yes,prime close wide three,0,0,0,0,1
+cube_divisor[41],triple_divisor,41,no,,0,0,0,0,0
+cube_divisor[43],triple_divisor,43,yes,prime close wide three,0,0,0,0,1
+cube_divisor[43],triple_divisor,43,no,,0,0,0,0,0
+cube_divisor[47],triple_divisor,47,yes,prime close wide three,0,0,0,0,1
+cube_divisor[47],triple_divisor,47,no,,0,0,0,0,0
+cube_divisor[53],triple_divisor,53,yes,prime close wide three,0,0,0,0,1
+cube_divisor[53],triple_divisor,53,no,,0,0,0,0,0
+cube_divisor[59],triple_divisor,59,yes,prime close wide three,0,0,0,0,1
+cube_divisor[59],triple_divisor,59,no,,0,0,0,0,0
+cube_divisor[61],triple_divisor,61,yes,prime close wide three,0,0,0,0,1
+cube_divisor[61],triple_divisor,61,no,,0,0,0,0,0
+cube_divisor[67],triple_divisor,67,yes,prime close wide three,0,0,0,0,1
+cube_divisor[67],triple_divisor,67,no,,0,0,0,0,0
+cube_divisor[71],triple_divisor,71,yes,prime close wide three,0,0,0,0,1
+cube_divisor[71],triple_divisor,71,no,,0,0,0,0,0
+cube_divisor[73],triple_divisor,73,yes,prime close wide three,0,0,0,0,1
+cube_divisor[73],triple_divisor,73,no,,0,0,0,0,0
+cube_divisor[79],triple_divisor,79,yes,prime close wide three,0,0,0,0,1
+cube_divisor[79],triple_divisor,79,no,,0,0,0,0,0
+cube_divisor[83],triple_divisor,83,yes,prime close wide three,0,0,0,0,1
+cube_divisor[83],triple_divisor,83,no,,0,0,0,0,0
+fermat_more[3],fermat,3,yes,,1,0,0,0,0
+fermat_more[3],fermat,3,no,prime,0,1,1,1,1
+fermat_more[4],fermat,4,yes,,1,0,0,0,0
+fermat_more[4],fermat,4,no,prime,0,1,1,1,1
+fermat_more[5],fermat,5,yes,,1,0,0,0,0
+fermat_more[5],fermat,5,no,prime,0,1,1,1,1
+fermat_more[6],fermat,6,yes,,1,0,0,0,0
+fermat_more[6],fermat,6,no,prime,0,1,1,1,1
+fermat_more[7],fermat,7,yes,,1,0,0,0,0
+fermat_more[7],fermat,7,no,prime,0,1,1,1,1
+fermat_more[8],fermat,8,yes,,1,0,0,0,0
+fermat_more[8],fermat,8,no,prime,0,1,1,1,1
+fermat_more[9],fermat,9,yes,,1,0,0,0,0
+fermat_more[9],fermat,9,no,prime,0,1,1,1,1
+fermat_more[10],fermat,10,yes,,1,0,0,0,0
+fermat_more[10],fermat,10,no,prime,0,1,1,1,1
+fermat_more[11],fermat,11,yes,,1,0,0,0,0
+fermat_more[11],fermat,11,no,prime,0,1,1,1,1
+fermat_more[12],fermat,12,yes,,1,0,0,0,0
+fermat_more[12],fermat,12,no,prime,0,1,1,1,1
+fermat_more[13],fermat,13,yes,,1,0,0,0,0
+fermat_more[13],fermat,13,no,prime,0,1,1,1,1
+fermat_more[14],fermat,14,yes,,1,0,0,0,0
+fermat_more[14],fermat,14,no,prime,0,1,1,1,1
+fermat_more[15],fermat,15,yes,,1,0,0,0,0
+fermat_more[15],fermat,15,no,prime,0,1,1,1,1
+fermat_more[16],fermat,16,yes,,1,0,0,0,0
+fermat_more[16],fermat,16,no,prime,0,1,1,1,1
+fermat_more[17],fermat,17,yes,,1,0,0,0,0
+fermat_more[17],fermat,17,no,prime,0,1,1,1,1
+fermat_more[18],fermat,18,yes,,1,0,0,0,0
+fermat_more[18],fermat,18,no,prime,0,1,1,1,1
+fermat_more[19],fermat,19,yes,,1,0,0,0,0
+fermat_more[19],fermat,19,no,prime,0,1,1,1,1
+euler[2],euler,2,yes,,1,0,0,0,0
+euler[2],euler,2,no,prime,0,1,0,0,0
+euler[3],euler,3,yes,,1,0,0,0,0
+euler[3],euler,3,no,prime,0,1,0,0,0
+euler[4],euler,4,yes,,1,0,0,0,0
+euler[4],euler,4,no,prime,0,1,0,0,0
+euler[5],euler,5,yes,,1,0,0,0,0
+euler[5],euler,5,no,prime,0,1,0,0,0
+euler[6],euler,6,yes,,1,0,0,0,0
+euler[6],euler,6,no,prime,0,1,0,0,0
+euler[7],euler,7,yes,,1,0,0,0,0
+euler[7],euler,7,no,prime,0,1,0,0,0
+euler[8],euler,8,yes,,1,0,0,0,0
+euler[8],euler,8,no,prime,0,1,0,0,0
+euler[9],euler,9,yes,,1,0,0,0,0
+euler[9],euler,9,no,prime,0,1,0,0,0
+euler[10],euler,10,yes,,1,0,0,0,0
+euler[10],euler,10,no,prime,0,1,0,0,0
+euler[11],euler,11,yes,,1,0,0,0,0
+euler[11],euler,11,no,prime,0,1,0,0,0
+euler[12],euler,12,yes,,1,0,0,0,0
+euler[12],euler,12,no,prime,0,1,0,0,0
+euler[13],euler,13,yes,,1,0,0,0,0
+euler[13],euler,13,no,prime,0,1,0,0,0
+lucas[1],lucas,1,yes,,1,0,0,0,0
+lucas[1],lucas,1,no,prime,0,1,0,0,0
+lucas[2],lucas,2,yes,,1,0,0,0,0
+lucas[2],lucas,2,no,prime,0,1,0,0,0
+lucas[3],lucas,3,yes,,1,0,0,0,0
+lucas[3],lucas,3,no,prime,0,1,0,0,0
+lucas[4],lucas,4,yes,,1,0,0,0,0
+lucas[4],lucas,4,no,prime,0,1,0,0,0
+lucas[5],lucas,5,yes,,1,0,0,0,0
+lucas[5],lucas,5,no,prime,0,1,0,0,0
+lucas[6],lucas,6,yes,,1,0,0,0,0
+lucas[6],lucas,6,no,prime,0,1,0,0,0
+"second_extra[2,3]",cofactor,2 3,yes,,0,0,0,1,0
+"second_extra[2,3]",cofactor,2 3,no,prime close wide three,0,0,0,0,1
+"second_extra[2,4]",cofactor,2 4,yes,,0,0,0,1,0
+"second_extra[2,4]",cofactor,2 4,no,prime close wide three,0,0,0,0,1
+"second_extra[2,5]",cofactor,2 5,yes,,0,0,0,1,0
+"second_extra[2,5]",cofactor,2 5,no,prime close wide three,0,0,0,0,1
+"second_extra[2,6]",cofactor,2 6,yes,,0,0,0,1,0
+"second_extra[2,6]",cofactor,2 6,no,prime close wide three,0,0,0,0,1
+"second_extra[2,7]",cofactor,2 7,yes,,0,0,0,1,0
+"second_extra[2,7]",cofactor,2 7,no,prime close wide three,0,0,0,0,1
+"second_extra[2,8]",cofactor,2 8,yes,,0,0,0,1,0
+"second_extra[2,8]",cofactor,2 8,no,prime close wide three,0,0,0,0,1
+"second_extra[2,9]",cofactor,2 9,yes,,0,0,0,1,0
+"second_extra[2,9]",cofactor,2 9,no,prime close wide three,0,0,0,0,1
+"second_extra[2,10]",cofactor,2 10,yes,,0,0,0,1,0
+"second_extra[2,10]",cofactor,2 10,no,prime close wide three,0,0,0,0,1
+"second_extra[2,11]",cofactor,2 11,yes,,0,0,0,1,0
+"second_extra[2,11]",cofactor,2 11,no,prime close wide three,0,0,0,0,1
+"second_extra[2,12]",cofactor,2 12,yes,,0,0,0,1,0
+"second_extra[2,12]",cofactor,2 12,no,prime close wide three,0,0,0,0,1
+"second_extra[2,13]",cofactor,2 13,yes,,0,0,0,1,0
+"second_extra[2,13]",cofactor,2 13,no,prime close wide three,0,0,0,0,1
+"second_extra[2,14]",cofactor,2 14,yes,,0,0,0,1,0
+"second_extra[2,14]",cofactor,2 14,no,prime close wide three,0,0,0,0,1
+"second_extra[2,15]",cofactor,2 15,yes,,0,0,0,1,0
+"second_extra[2,15]",cofactor,2 15,no,prime close wide three,0,0,0,0,1
+"second_extra[2,16]",cofactor,2 16,yes,,0,0,0,1,0
+"second_extra[2,16]",cofactor,2 16,no,prime close wide three,0,0,0,0,1
+"second_extra[2,17]",cofactor,2 17,yes,,0,0,0,1,0
+"second_extra[2,17]",cofactor,2 17,no,prime close wide three,0,0,0,0,1
+"second_extra[2,18]",cofactor,2 18,yes,,0,0,0,1,0
+"second_extra[2,18]",cofactor,2 18,no,prime close wide three,0,0,0,0,1
+"second_extra[2,19]",cofactor,2 19,yes,,0,0,0,1,0
+"second_extra[2,19]",cofactor,2 19,no,prime close wide three,0,0,0,0,1
+"second_extra[2,20]",cofactor,2 20,yes,,0,0,0,1,0
+"second_extra[2,20]",cofactor,2 20,no,prime close wide three,0,0,0,0,1
+"second_extra[2,21]",cofactor,2 21,yes,,0,0,0,1,0
+"second_extra[2,21]",cofactor,2 21,no,prime close wide three,0,0,0,0,1
+"second_extra[2,22]",cofactor,2 22,yes,,0,0,0,1,0
+"second_extra[2,22]",cofactor,2 22,no,prime close wide three,0,0,0,0,1
+"second_extra[2,23]",cofactor,2 23,yes,,0,0,0,1,0
+"second_extra[2,23]",cofactor,2 23,no,prime close wide three,0,0,0,0,1
+"second_extra[2,24]",cofactor,2 24,yes,,0,0,0,1,0
+"second_extra[2,24]",cofactor,2 24,no,prime close wide three,0,0,0,0,1
+"second_extra[2,25]",cofactor,2 25,yes,,0,0,0,1,0
+"second_extra[2,25]",cofactor,2 25,no,prime close wide three,0,0,0,0,1
+"second_extra[2,26]",cofactor,2 26,yes,,0,0,0,1,0
+"second_extra[2,26]",cofactor,2 26,no,prime close wide three,0,0,0,0,1
+proof_fermat_23,fermat,23,yes,,0,0,0,0,0
+proof_fermat_23,fermat,23,no,prime,0,0,0,0,0
+proof_fermat_29,fermat,29,yes,,0,0,0,0,0
+proof_fermat_29,fermat,29,no,prime,0,0,0,0,0
+proof_fermat_31,fermat,31,yes,,0,0,0,0,0
+proof_fermat_31,fermat,31,no,prime,0,0,0,0,0
+proof_fermat_37,fermat,37,yes,,0,0,0,0,0
+proof_fermat_37,fermat,37,no,prime,0,0,0,0,0
+proof_fermat_41,fermat,41,yes,,0,0,0,0,0
+proof_fermat_41,fermat,41,no,prime,0,0,0,0,0
+proof_fermat_43,fermat,43,yes,,0,0,0,0,0
+proof_fermat_43,fermat,43,no,prime,0,0,0,0,0
+proof_fermat_47,fermat,47,yes,,0,0,0,0,0
+proof_fermat_47,fermat,47,no,prime,0,0,0,0,0
+proof_fermat_53,fermat,53,yes,,0,0,0,0,0
+proof_fermat_53,fermat,53,no,prime,0,0,0,0,0
+proof_fermat_59,fermat,59,yes,,0,0,0,0,0
+proof_fermat_59,fermat,59,no,prime,0,0,0,0,0
+proof_fermat_61,fermat,61,yes,,0,0,0,0,0
+proof_fermat_61,fermat,61,no,prime,0,0,0,0,0
+proof_fermat_67,fermat,67,yes,,0,0,0,0,0
+proof_fermat_67,fermat,67,no,prime,0,0,0,0,0
+proof_fermat_71,fermat,71,yes,,0,0,0,0,0
+proof_fermat_71,fermat,71,no,prime,0,0,0,0,0
+proof_fermat_73,fermat,73,yes,,0,0,0,0,0
+proof_fermat_73,fermat,73,no,prime,0,0,0,0,0
+proof_fermat_79,fermat,79,yes,,0,0,0,0,0
+proof_fermat_79,fermat,79,no,prime,0,0,0,0,0
+proof_fermat_83,fermat,83,yes,,0,0,0,0,0
+proof_fermat_83,fermat,83,no,prime,0,0,0,0,0

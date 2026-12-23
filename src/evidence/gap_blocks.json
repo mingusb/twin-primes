@@ -1,0 +1,52 @@
+{
+  "scope": "Each fixed cutoff and prime, every sufficiently late relative interval",
+  "assumptions": [
+    "LocalScores",
+    "no recurring gap through 154"
+  ],
+  "prime": 73,
+  "patterns": 17,
+  "comparison": "Additional starts needed outside one class versus diameter 208",
+  "rows": [
+    {
+      "diameter": 208,
+      "required_sizes": 6,
+      "starts_mod_p": 71,
+      "minimum_starts": 76,
+      "outside_one_class": 75,
+      "larger_width_must_cost_less_than": null,
+      "best_from_profile": 6,
+      "seed_diameter": 208
+    },
+    {
+      "diameter": 364,
+      "required_sizes": 7,
+      "starts_mod_p": 71,
+      "minimum_starts": 77,
+      "outside_one_class": 76,
+      "larger_width_must_cost_less_than": 1,
+      "best_from_profile": 7,
+      "seed_diameter": 208
+    },
+    {
+      "diameter": 1000,
+      "required_sizes": 11,
+      "starts_mod_p": 71,
+      "minimum_starts": 81,
+      "outside_one_class": 80,
+      "larger_width_must_cost_less_than": 5,
+      "best_from_profile": 11,
+      "seed_diameter": 208
+    },
+    {
+      "diameter": 1000000,
+      "required_sizes": 6414,
+      "starts_mod_p": 71,
+      "minimum_starts": 6484,
+      "outside_one_class": 6483,
+      "larger_width_must_cost_less_than": 6408,
+      "best_from_profile": 6414,
+      "seed_diameter": 208
+    }
+  ]
+}

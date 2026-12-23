@@ -1,0 +1,14 @@
+# Three declarations, 10,002 observations. The last line of test parameters
+# is supplied by the verified PrimePages file. Use separate.py for bulk runs.
+[cut]
+test="strict"
+exclude_no=["prime"]
+
+[not_a_square]
+test="square"
+exclude_yes=["prime"]
+
+[fermat]
+test="fermat"
+args=["primepages:2..104729"]
+exclude_no=["prime"]

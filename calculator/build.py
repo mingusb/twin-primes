@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Build the offline calculator. Lean exports expressions, not proof terms."""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+from triangle_prices import run as triangle_prices
+from triple_sweep import run as triple_sweep
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / 'src'
+HERE = ROOT / 'calculator'
+SITE = ROOT / 'docs'
+
+
+def digest(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def read(p):
+    return json.loads(p.read_text())
+
+
+def build(a):
+    paper = read(ROOT/'paper/benchmarks.json')
+    legacy = read(SRC/'evidence/page_one.json')
+    tex = (ROOT/'paper/main.tex').read_text()
+    audit = read(SRC/'evidence/replay.json')
+    assert digest(SRC/'sources.sha256') == audit['manifest_sha256']
+    for record in (SRC/'sources.sha256').read_text().splitlines():
+        h, fname = record.split(None, 1)
+        assert digest(SRC/fname) == h, fname
+    if a.lean:
+        subprocess.run(['lake','env','bash','../calculator/replay.sh','export'],cwd=SRC,check=True)
+    forms = {**read(HERE/'formulas.json'), **read(HERE/'live.json')}
+    rows = {}
+    for line in (HERE/'rows.txt').read_text().splitlines():
+        tag, name, value, about = line.split('|')
+        assert tag not in rows
+        rows[tag] = dict(id=tag,title=name,value=value,about=about)
+    refs = dict(re.findall(r'\\lit\{(\d+)\}\{([^}]+)\}',tex))
+    assert set(rows) == {v['id'] for v in paper['coverage']}
+    for item in paper['coverage']:
+        r = rows[item['id']]
+        for path in item['proofs']:
+            assert (ROOT/(path+'.lean')).is_file(), path
+        r.update({k:item[k] for k in ('proof','links','calculation','status','proofs','change')})
+        r['reference'] = [refs[i] for i in re.findall(r'\\refid\{(\d+)\}',item['label'])]
+    if '18' in refs and '25606' in refs['18']:
+        rows['E28']['reference'].append(refs['18'])
+    assert all(b in rows and a != b for a,r in rows.items() for _,b in r['links'])
+    prime_rows = []
+    h = json.loads(re.search(r'def h34 .*?:=\s*(\[[\d,\s]+\])\.toFinset',
+                 (SRC/'Gap156.lean').read_text())[1])
+    assert len(set(h)) == 34
+    base = 14640915779490
+    q, count = base, 1
+    wheel = (SRC/'GapWheel34.lean').read_text()
+    for p in range(37,157):
+        if base%p == 0 or any(p%i == 0 for i in range(2,p)):
+            continue
+        kept = p-len({z%p for z in h})
+        q, count = q*p,count*kept
+        assert f'WheelCap h34 Z {q} {count} := by' in wheel
+        prime_rows.append([p,kept,str(q),str(count)])
+    assert len(prime_rows)==24 and q//(count*base)==1150392
+    # Search every stored 34-point witness, including superseded constructions.
+    # The browser also rechecks the marks, admissibility and factor cutoffs.
+    shapes = [{'source': 'Gap156.h34', 'marks': h}]
+    for source in ('GapFriable31', 'GapFortyOne', 'GapFriable47', 'GapSixWidth'):
+        for name, values in re.findall(
+                r'def (set\d+|tight\d+|sixPattern)\s*:\s*Finset ℕ\s*:=\s*(\[[\d,\s]+\])\.toFinset',
+                (SRC/(source+'.lean')).read_text()):
+            scale = 6 if name == 'sixPattern' else 1
+            points = [v*scale for v in json.loads(values)]
+            assert len(set(points)) == 34
+            shapes.append(dict(source=source+'.'+name, marks=points))
+    assert len(shapes) >= 11
+    # Read theorem conclusions, retaining the older numbers as references.
+    def bound(source, pattern):
+        return re.search(pattern, (HERE/source).read_text())[1]
+    cert = {
+        'saving': bound('PairPrice.lean', r'theorem integral : ([0-9.]+) ≤ PairBand.saving'),
+        'E20': bound('SwitchBoth.lean', r'def base20 : ℝ := ([0-9.]+)'),
+        'E21': bound('SwitchPool.lean', r'LargePool ([0-9.]+) :='),
+        'E22': bound('SwitchPool.lean', r'SmallPool ([0-9.]+) ∧'),
+        'E23': bound('SwitchPool.lean', r'Supply 3372 5000 ([0-9.]+) :='),
+    }
+    cert['upperJoint'] = bound('SharedWindow.lean', r'def upperRate : ℝ := ([0-9.]+)')
+    cert['keptJoint'] = bound('SwitchPool.lean', r'SmallPool ([0-9.]+) ∧')
+    cert['narrowJoint'] = bound('SwitchPool.lean', r'Supply 3372 5000 ([0-9.]+) :=')
+    positions = read(HERE/'digits.json')
+    assert list(map(len, positions['reported'])) == [31,33,35]
+    assert list(map(int,positions['mass'])) == [int(y)-int(x) for x,y in zip(positions['reported'],positions['reported'][1:])]
+    payload = dict(positions=positions,rows=rows,refinements=cert,shapes=shapes,pricing=triangle_prices(),tripleSweep=triple_sweep(),wheel=prime_rows,marks=h,expressions=forms,
+        verified={k:audit[k] for k in ['modules','theorems','manifest_sha256']},
+        exportHash=digest(HERE/'LiveExport.lean'),paperHash=digest(ROOT/'paper/benchmarks.json'),
+        brun=legacy['reciprocal'],partners=legacy['joint_update'],
+        score=legacy['scores']['omitted_coordinate'])
+    text = '// Generated by calculator/build.py. No network or Lean runtime required.\n'
+    text += 'globalThis.TWIN_DATA = ' + json.dumps(payload,ensure_ascii=False,separators=(',',':'))+';\n'
+    if a.check:
+        if text != (SITE/'data.js').read_text():
+            raise SystemExit('The generated data have changed. Refresh the Lean export and rebuild.')
+    else:
+        SITE.mkdir(exist_ok=True)
+        (SITE/'data.js').write_text(text)
+    print(f"{len(rows)} rows, {len(forms)} formulas, {len(prime_rows)} wheel prefixes")
+
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise SystemExit("Python assertions required")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--lean',action='store_true',help='regenerate expressions using the local Lean environment')
+    parser.add_argument('--check',action='store_true',help='reject stale site data')
+    build(parser.parse_args())

@@ -1,0 +1,25 @@
+{
+  "source": "https://hexagonmath.org/pdf/2612.03065",
+  "sha256": "3b63319e1be55cb39dedd54f00bed8d746ea7407eb48270a195aec107638fcd8",
+  "changed_pivots": [
+    98,
+    98
+  ],
+  "full_coefficients": [
+    "152394351/25000000000000",
+    "-42611807/2000000000000",
+    "74128383/5000000000000"
+  ],
+  "full_upper": "0.00000191949550815399233",
+  "discarded_coefficients": [
+    "4771119679817067/100000000000000",
+    "6347128479430591/100000000000000",
+    "4778367129657263/100000000000000"
+  ],
+  "discarded_upper": "0.00035425188672378680142",
+  "denominator_upper": "0.9553605439134819407938",
+  "numerator_lower": "0.9553704483678709904108",
+  "excess_ppm_lower": "10.367242453",
+  "old_excess_ppm_lower": "10.292347164",
+  "comparison": "from the specified analytic bounds, with a different weight on 156-gaps"
+}

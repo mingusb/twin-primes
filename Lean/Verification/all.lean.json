@@ -1,0 +1,10 @@
+{
+  "status": 0,
+  "elapsed": 4048.29,
+  "sha256_binary": "10a6230de9ef1cc961d1e73f10c481d5d176f1f81e5a110d48e3189938f41d01",
+  "cmd": [
+    "leanchecker-paranoid",
+    "--from-export",
+    "all.ndjson"
+  ]
+}

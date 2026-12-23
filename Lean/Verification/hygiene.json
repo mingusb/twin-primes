@@ -1,0 +1,48 @@
+{
+  "bytes": 1384956556,
+  "differences": 8,
+  "fields": [
+    {
+      "export_name_index": 474052,
+      "prefix": "h._@.Strip.Primes.3010567837._hygCtx._hyg",
+      "previous": 74,
+      "pruned": 73
+    },
+    {
+      "export_name_index": 474057,
+      "prefix": "left._@.Strip.Primes.3010567837._hygCtx._hyg",
+      "previous": 75,
+      "pruned": 74
+    },
+    {
+      "export_name_index": 474062,
+      "prefix": "right._@.Strip.Primes.3010567837._hygCtx._hyg",
+      "previous": 76,
+      "pruned": 75
+    },
+    {
+      "export_name_index": 499401,
+      "prefix": "h._@.SwitchEstimate.3512018196._hygCtx._hyg",
+      "previous": 85,
+      "pruned": 84
+    },
+    {
+      "export_name_index": 499407,
+      "prefix": "x._@.SwitchEstimate.3512018196._hygCtx._hyg",
+      "previous": 633,
+      "pruned": 632
+    },
+    {
+      "export_name_index": 626162,
+      "prefix": "h._@.CancelLevel.4230188835._hygCtx._hyg",
+      "previous": 88,
+      "pruned": 84
+    },
+    {
+      "export_name_index": 626167,
+      "prefix": "right._@.CancelLevel.4230188835._hygCtx._hyg",
+      "previous": 281,
+      "pruned": 277
+    }
+  ]
+}

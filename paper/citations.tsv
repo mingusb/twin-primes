@@ -1,0 +1,261 @@
+chain	The exact minimum over nested sets	Chain:iff_tests,exact_minimum,attained,monotone
+measured	The finite experiment with actual primes	Measured:measurements,direct,recovered,sharp
+zero	Why the summaries alone allow zero	Chain:no_separator,exact_minimum
+level	The level-dependent prime and triple estimates	LevelClaim:every_level TripleSeries:enclosed,explicit Joint:combined JointMatch:identical TripleMatch:exact_inputs
+window	From a positive margin to a prime pair	SignedWindow:from_band,implication
+prices	Changing the level changes the residual	LevelSweep:simultaneous LevelPrices:first_tick LevelOpt:best,endpoint_value
+scores	The best score over the allowed weights	SignedSweep:statement,every_weight,exact_search
+barrier	The obstruction for the specified aggregate estimate	SurvivorObstruction:main_cap,signed_close,obstruction
+sizes	Selecting 34, 38 and 50 admissible shifts	Selection:upper Selection38:select Selection50:select SingleBaseline:same_size
+overlap	Charging a triple overlap once	Overlap:funds,forbidden Selection50:select Weighted50:select
+selection	A set of 166 with no admissible 34-subset	Selection:size,sample_check,obstruction,range_of_cutoffs
+widths	Two minimum-diameter tests	GapNarrow:width34 GapSixWidth:narrowSix,least_six
+ford	Transferring a fixed number of shifts to gap counts	CountForms:fixed,scales,all_counts,million
+threeclasses	Three residue classes and the 50-shift bound	TriadCount:certificate,ford BenchSignals:three
+sieve50	Two prime hits in each eligible progression	AfterDyadic:Dyadic.tagged,Tagged.meets Progressions:Excess.dyadic,same_wheel Sieve50:fromBV Certified:positive50,hits50,all_lengths,three_classes,after_million,explicit_million
+mirror50	A second fixed position bounds duplicate representations	TriadBudget:balance,budget TriadMirror:mirror,refill TriadFibres:split_cover,choose_side TriadSwap:two_anchors TriadReject:reflect_y,reject TriadResult:all_cutoffs,refined
+paired50	Two translated copies force extra sizes in each residue class	PairedShifts:folded,early,force,shift77,shift385,shift455,shift715 PairedResidues:grid_bounds,distinct,occupied PairBudget:endpoints,crowded,no_cover,paired_bound,paired_million,rounded_bins,all_paired Certified:paired_floor
+collisions50	Coincident forbidden separations force four more shifts	PairedShifts:smaller_price,force_net,net77 PairBudget:by_bins,seed_mem,extra77,forced_more,new_bin,net_count,net_million
+sixgrid50	The shortest guaranteed multiple of six under the 50-shift rule	SixGrid:after,least,sharp
+surplus34	One weighted inequality for each pattern of 34 shifts	WindowSurplus:least,saving_nonneg,budget_identity,sufficient,tags,of_limits,results
+barrier50	The limit of an argument using only admissible differences	ResidueBarrier:all_large,tally,ceiling,no_transfer
+onemean	One progression per pattern	OneProgression:available,capture,corollary
+skipseven	Avoiding a specified residue	ResidueCover:greedy,restricted LastMax:pad
+lastmax	Maximum occupancy and the two bounds on gap frequencies	LastMax:vacancy,row_limit LastPrices:max_gap,min_gap
+lastpick	Two final choices force a counted difference	LastPick:fresh,add_one,pair
+lastslice	Signed differences of occupied classes	LastSlice:adjacent,alone
+sevenclasses	All final choices and the 34-shift bound	LastPrices:overlap LastDeficit:deficit,residual,two_slices LastCount:threshold,result LastRows:last_million,last_many BenchSignals:seven
+uniformclasses	Uniformity over the residue class	StartUniform:uniform_index
+published	Using a published mean as an input	PublishedGap:local_of_estimates,consequences OneProgression:corollary
+outer	Bounding the outer quadratic form	GapEndpointAll:large_price StartTrial:stronger0,stronger
+strip	A quantitative bound on the discarded strip	StripPrime:toll_interval StripWeight:scale_strip
+fulltable	Regularity on the full grid	FullLegal:legal,realize FullStep:hereditary FullInsert:insert_one,point_step FullWeights:regular FullCoordinates:coordinate,nodal FullProfile:outer_valid
+rough	Extracting starts free of small prime factors	StartClean:control_peak StartTransfer:survive StartRate:select,follows
+frequent	From a positive excess to repeated gaps	StartPairs:best_pair StartThreshold:from_net,from_primary,threshold FullThreshold:frequency,via_means,via_joint
+differences	Arbitrary prime pairs and smooth differences	DifferenceRows:arbitrary,five
+smooth	Consecutive prime differences and a frequency implication	DifferenceRows:consecutive,after_long,frequency EraseSource:six_rows
+projection	Losses in the projected score	PublishedScore:grid_terms,credit_bound,ordinary_bounds
+border	Quadratic comparisons on the boundary	GapBorder:zero_check,single_check,pair_check,compare
+conserved	Retaining part of the quadratic credit	PublishedScore:conserved,loss
+fiveintegrals	Five integral enclosures and their numerical consequences	GapGridCuts:coverage,bracket_ok,cover_band RenewalIntegral:all IntegralScores:five_integrals,original_targets,refined_targets
+density	The tilted density comparison	TiltDensity:dominates TiltConvolution:together
+omitted	Charging the omitted coordinate profiles	TiltColumn:profiles TiltProjection:charge TiltSixteen:charge16
+truncation	A separate truncation bound	Truncation:trunc,direct
+scoresfromdata	Converting score bounds to margins and loss	ScoreProof:scores_from_data,saved
+net	A single pooled excess test	StartMass:earned StartThreshold:from_net
+mixedterms	Mixed terms and the moment identity	RootCancel:cancel_limit RootTransfer:recover_moments
+bareproduct	A product comparison for the restricted profiles	RootTail:elementary_eu RootDisputes:disputes RootTickets:total_cost RootDecay:error_zero RootAutomatic:automatic
+triallimits	Remaining analytic inputs of the score test	RootScores:reduced_three TrialJoint:three
+retained	Two-hit mass after deletions	StartMass:earned StartJoint:joint StartThreshold:threshold
+pairbudget	A sufficient payment for an improved gap bound	LiveCap:Approx.full_pairs,Approx.cost_floor,solve_with_pairs
+shared	An exclusion budget with shared starts	GapSmoothBill:Witness.from_count LiveCap:Witness.updated_exclusion
+wheel	Wheel classes and separation of starts	GapWheel34:wheel151 GapSlotLimit:slot_limit,solve_budget
+trace	The price of preserving auxiliary inner products	GapTraceFloor:gram,projection,barrier GapTraceCost:price,ratios
+labels	Counting starts with specified labels	GapBlockRoster:class_count GapLabelFlow:Measured.copies GapLabelTotal:pooled GapLabelCopies:every_fixed
+dual	Dualizing the absolute discrepancy	ShiftMarks:dual,all_subfamilies,zhu_sum
+grid	The coefficient from four signed estimates	PairPrice:integral,ceiling,transfer Reprice:better,new_cap
+finitewitness	Strict improvement for a particular prime	ChenWitness:prime,product,strict
+signedcount	Sign and multiplicity of factor counts	ChenFactors:four_cost ChenRows:finite,decompose,all_three
+exactmass	A rational enclosure for the product mass	MassExact:exact_total,proved
+triplegrid	The three meshes for ordered triples	UnionTicks:row12,row13,row14 UnionGain:dense_cells,coefficients
+sixgrid	The cells for six prime factors	SwitchCells:counted FanGeometry:pairwise FanGain:audited,gain
+stepintegral	A lower sum for the switching credit	StepSum:saving StepEnvelope:gain
+paircharge	Extra pairs on the rectangle	PairBand:rectangle PairReceipt:pair_iff,paired PairCancellation:cancellation
+reprice	The additional saving required on the pair side	PairPool:original_goal,revised_goal
+jointprice	The cost and credit on the supply side	ChenThreshold:required,accept,recovery ChenRoute:route
+common	Charging the extra six-factor region separately	SwitchPool:live_pool ChenShared:li_saving,li_score,li_pool,shared
+supply	Removing the two excluded strips	SwitchPool:stronger_strips ChenShared:li_strips SharpRows:retained,tight
+paircolumn	The coefficient bound for an ordered pair	SwitchColumn:unique,ranked,unit_column
+shortprime	Locating the first prime in the switching range	SwitchOrders:locate_source,prepare,before_test
+packing	Packing the modulus into three groups	SwitchSplit:selected SwitchSystem:attach,fixed_branch,delayed_branch SwitchFlex:flexible,delayed
+residue	Separating the expected term and the discrepancy	SwitchKernel:separate,price,Testable.sizes SwitchPointwise:decomposition
+ledger	From a box budget to the combined bound	SwitchRough:majorant SwitchPointwise:pointwise SwitchBudget:uniform,from_budget
+combined	The joint conditional calculation for E20 and E21	SwitchBoth:price20,price21,together SwitchWindow:joint
+screen	A finite bound on accepted composites	ShiftTransfer:false_pairs PairSupply:from_two_and_three FactTwoBases:count23
+windowtest	Strict cutoffs and the ten-interval test	SwitchJoint:rates,room,joint,ticks,finite_ticks,ten,margin,reduced_joint,reduced_ticks,reduced_finite_ticks
+diagnostic	The elementary rejection test at three	Export:three_rejected,triple_floor,triple_test
+saturated	The divisor estimate for a varying base	SaturatedMass:half_price SaturatedProof:new_full
+fermat	The estimates for a fixed base and a growing range	FermatColumns:upper,both
+packed	Errors in disjoint intervals	GapDisjoint:one_charge,base_two_errors GapPacked:changed_packed,weighted_packed SixtyFour:errors64
+brun	The two finite endpoints	BrunConnect:paid_book BrunLedger:interval_bound BrunWidth:width_comparison
+decimal	A finite sum cannot equal the proposed decimal	BrunDecimal:no_decimal,positive_width
+increment	The reciprocal sum over the last two decades	BrunInputs:block_estimate,shifted,estimated_gains
+directcredit	The credit for overlap with the weighted series	DirectCredit:all_credits,tighter,tighter_upper,saving
+direct	The counts-only upper estimate	DirectTotal:endpointFull0,endpointFull1 DirectLedger:upper_receipt DirectTarget:direct_bound,count_only
+runninghigh	Charging one-sided discrepancies	BrunFlowHigh:upper_balance BrunHighTarget:from_counts,upper_target
+repair	The cost of incorrect block counts	BrunPadding:padded,corrected BrunPadPrice:supplement BrunFlowEntries:too_few,too_many
+runninglow	Position and count discrepancies together	BrunFlowTelescopes:telescope BrunFlowLow:invoice_low BrunTrade:signed,trade BrunJoint:joint,balanced,compensated
+rounding	Compensated addition of the starting sum	BrunRound:run_error BrunOperand:twin_operand BrunBuckets:stable,reading BrunRead:precise
+driftcuts	The six exact integer thresholds for the tests	CertifiedSignals:lower_display,upper_display,exact_display SignalEdges:lower_cuts,upper_cuts
+momentprice	Combining the errors in three cumulative position sums	BrunMomentPrice:combined_low,combined_high BrunDigitTargets:budget_lower,budget_upper
+digitcosts	Sufficient leading digits for each endpoint	BrunDigits:losses BrunDigitCosts:twelve,eleven,nine,mixed BrunDigitTargets:usual,four_levels,nine_enough BrunDigitOpt:low34,low30,high24,same_report
+digitmin	Minimum total precision for independent intervals	BrunDigitOrder:cheaper BrunDigitLimits:need34,need30,need24 BrunDigitOpt:minima
+exactpool	Signed subtotal before rounding	SwitchPool:exact_signed,price21_cut,pool_from_two
+clipfees	Least nonnegative charges	SwitchClipping:clipped,smaller,original_majorant SwitchClipBound:clean_cover SwitchChen:min_fee,comparison
+clipsamples	Examples with strictly smaller total costs	SwitchStrict:strict SwitchBothStrict:strict21 SwitchWitnesses:total20,total21
+clipprices	Two sufficient pairs of estimates	SwitchNet:input20,count_from_two SwitchClipBound:clipped_of_parts SwitchPool:fee_bound,live_pool
+cliprange	Common range for the least factor	SwitchRange:min_window,third,min_window21 SwitchPlan:same_range,access
+clipplan	Computed remainder and signed boxes	SwitchPlan:least,spans,screened,fee_cover
+allscales	Uniform error bound including small scales	SwitchFinite:small_boxes SwitchScale:reserve_scale,low_scale,high_scale,all_scales SwitchGlobal:normalized
+bothplans	Two alternative hypotheses for the four coefficients	SwitchSigned:all_prices,from_route,upper,lower SwitchJoint:detail,using_fees
+focusstart	Six required residue classes and the largest fiber	LastPeak:budget,identity,top
+focussteps	Successive lower bounds on the maximum	LastFocus:outside,middle,improve,focus
+focuspair	Bounding pairs of fibers at the maximizing shift	LastDouble:either,combined_slices
+focusend	Uniform count and sharper large-cutoff count	LastCount:alternatives,uniform,stronger LastRows:last_million,last_many BenchSignals:seven,reference,released_rounding
+avoid	Avoiding a prescribed list of differences	LastAccount:accounting NextCover:three_exits,extend NextPattern:thin,generate,million
+certify	Testing a proposed pattern against an input list	NextCertificate:meaning,certificate
+adaptive	What a successful reply contributes to the count	NextChain:accept,fresh_question,verified,progress,at_goal,obstruction
+selective	Retaining the classes with positive surplus	ClassSurplus:net_le,dominates,pay_useful,holds ClassChoose:max_value,selected
+portions	Combining two tests on a subset of classes	ClassChoose:lower,mass_share,frequent ClassInput:under_joint,under_either,obtain_pair,full_grants,common_grants ClassRows:by_portion,by_signal,capture,combined,via_mixture
+moving	Varying the pattern on the finite search space	NextLocal:mem_pool,nonempty,one,size,blocked,zero,obstruction NextAdaptive:adaptive,moves,by_moving,from_density
+rightsum	Price at the right endpoint of a block	RightTotal:rightTotalFull0,rightTotalFull1 RightFloor:passage RightCarry:lower_balance,abs_bound,accurate RightBound:paired,extra,numeric RightJoint:improve_only,without_positions
+rightex	How many additional twin pairs buy the original lower bound	RightThreshold:slope,iff_cost,exact_headroom RightJoint:common_margin
+scale	Pointwise coverage of each member of a twin pair	PoleScale:eta_bounds,half PoleSquare:base_square,chord,unit_price PoleSupport:pays,cover,from_weights
+component	Principal integral and weighted square sums	PoleExplicit:principal,principal_integral,analytic PoleZeros:local_bound,subtotal,total,zero_bound PoleCover:Columns.partial,Columns.pass,series
+unramped	Rational majorants for the two exponents	PoleRule:diff_qt PoleLaplace:integral,laplace PolePrice:compare,uncut,before_ramp
+rampprice	Credit for the first part of the integral	PoleTangent:lower,tangent,weighted PoleRamp:center,credit,tail_discounts,pole_bound
+polejoint	Revised error allowances for the combined bound	PoleTarget:allowance,liable,both_prices,old_margin,joint_price
+togetherprice	Selecting a factor and checking the three modulus inequalities	GroupGain:active,savings,direct GroupPacking:packing,packed,pick_one,selected
+togethercell	Summing disjoint tetrahedra inside ordered chambers	GroupDomain:disjoint GroupVolume:Fits.determinant,price_cell GroupHarmonic:four_mul,Fits.pays GroupAmount:Fits.lower GroupTree:safe,certify GroupTotal:separated,earned,size Group02101:valid02101 Group11101:valid11101 Group10201:valid10201 Group01201:valid01201 Group03001:valid03001 Group10111:valid10111 Group02011:valid02011 Group11011:valid11011 Group01111:valid01111
+togetherbound	Passing from the local prices to the two twin bounds	GroupDensity:saving,integrate,sum_prices GroupTransfer:expense,paid,both_rates GroupResult:group_discount,items,upper GroupBudget:only_initial,pool,limit,simple,undercount
+togetherSW	Passing the prime interval estimate to the product of two primes	ConvolutionResidue:pull,zero,ratio ConvolutionFrame:lawful,product,partition ConvolutionBound:grouped,sw
+togetherwindow	Effect of the grouped bound on the interval comparison	GroupWindow:linked,margin,reduced_joint,reduced_ticks,reduced_finite_ticks
+tensor	Conductor weight, nonnegativity and summability	ConductorSquare:tensor ConductorLocal:selected,wheel_twin ConductorAtoms:expand,close ConductorUniform:form_small ConductorLog:price_log ConductorSum:sums ConductorPrice:convergent
+payment	Loss inside the square at a twin prime	ConductorDecay:geom,rare,total_tail ConductorSeries:transfer ConductorMass:compare,square_limit ConductorCover:paid ConductorPass:cover_twins,from_sieve
+bothG	Bounds using the two scales of the same series	ConductorPrice:tail,brun_price ConductorHalf:half_scale,integ,half_bound ConductorZeros:complex_sum,explicit_price
+exits	First omitted branches and the two different cutoffs	BranchExit:first,sandwich BranchRefund:split_off,slack,high
+mask	Coprime correction for a nonnegative expansion	BranchMask:first_exits,later BranchRatio:Mask.ratio,Tree.coprime BranchLoss:count,Tree.penalty
+driftbranch	Uniform control on both supports and the original counts	BranchRough:dominate,few,lower_carrier BranchDrift:drift,uniform BranchLoad:bound,clipped_eq BranchSources:raw,charge_eq
+compiled	From selections of primes to one modulus	BranchCompile:Tree.sub,applied BranchDivisor:Tree.realize,residue_eq,mean_eq,point
+centred	Transfer of the centred error to both final bounds	BranchTransfer:bound_boxes,from_tree BranchResults:triples,pairs,joint BranchProgram:Sieve.clean,error_eq,no_boundary BranchJoint:both
+lockpeak	First and second largest class in the six-class cover	LockBudget:balance,spent,one_fee,sum_fee,deposit LockPeak:reverse_fee,peak28,peak69
+lockrates	Numeric lower bounds away from one residue	LockRates:ceiling,reserve,floors
+lockvoids	Two vacant positions force another size	LockVoids:missing,boxes,residual_pair LockAdjacent:aim,two_voids LockResult:marked LastCount:by_two_slots,result
+pertrial	Optimizing auxiliary data separately at every translate	ClassMenu:bank_cap,enter,pay_bank,credit,by_bank ClassMixture:per_class,portions,separate,all_separate
+bankfamily	Pattern selection after optimizing weights	ClassFeedback:ceiling_if_short,flexible_sizes,flexible_from_classes
+rightobserved	Twenty further blocks and the effect of count errors	RightSegments:inclusive,credits RightPrecision:segment,add_counts,add_moments,reserve_both RightObserved:run_length,run_sum,run_value,extra_bound,extended,moments,price_crossings,two_ends
+primeproduct	Normalization from the twin prime product	PrimeEuler:atom_min,cap,rising,normal_limit PrimeIdentity:reciprocal,small_wheel,product_limit
+primeinteger	Integer proof of the normalizing constant	PrimeNorm:prime,block224 PrimeCertified:advance_one,walk,forward,ratio_limit,twin_upper,normalization
+pricescaled	Discounted integral and proof of both endpoints	PrimeScale:rescale,tightened PrimeTotals:sharp_tail,liability,floor_only,both_inputs PrimeCertified:proof_tail,with_product
+wheelfactors	Removing primes one at a time	WheelWeights:public_bound,end_value WheelLimit:at_z WheelShift:erasure,shifted,advance WheelBudget:next_res,split_charge WheelUnion:extend,push,all_primes,single
+wheelmult	Bounding the total multiplier at every cutoff	WheelBill:part32 WheelFinite:mulUp,bill_cert,first_part WheelAllCutoffs:step_decay,decay,at_most WheelOutput:uniform_error,rate,scale_both
+wheelodd	Small and large arguments of the initial sum	WheelLogSeries:unitSum,remove_factor WheelOdd:corr_lb,corr_ub,odd_error WheelTiny:dev210,tiny WheelLarge:A_bounds,harmonic_est,far
+wheelgrid	Outward rounding and coverage of the 2000 intervals	WheelCells:every WheelFixed:fst_bound,mul_scale,div_scale WheelGridExp:exp_bounds,coords WheelGridSum:terminal,enclose,both_costs WheelGridWidth:enclosure,constant_test,root_test WheelMiddle:coverage,middle
+wheelsum	Summing the initial errors over integers coprime to 210	WheelSlope:slow,top WheelCap:coupon WheelSpacing:periodic,few,place WheelPotential:bill_step,later WheelUniform:initial_small,initial_large,uniform_start,weight_lower,weight_upper
+wheelbound	Combining the two unconditional weight estimates with the remaining inputs	BrunWithoutWeights:estimated,upper_no_moments,upper_on_drift,two_ends,clean_upper
+livetests	Sensitivity of the two endpoints and grouped product calculation	MeasuredSignals:individual,by_total,different_tail,with_totals,new_tail,grouped,concrete
+addedcharge	Two disjoint reasons for a deduction	CancelCharge:exclusive,saves,charge CancelMarked:absent,short,original
+addedcells	The additional six-factor sectors	CancelCells:counted CutChart:pairwise CancelIntegral:unique_site,audited,gain CancelLevel:separate_old,choice
+directgrid	Direct price on the ordered triple mesh	SingleTicks:row12,row13,row14 SingleLedger:options SingleFloor:dense_cells
+addedprices	Both prices and both exclusions	CancelPrice:by_cover,refund,admission,cap,enough CancelResult:joint,with_strips SingleConclusion:by_rows,lighter,all_three
+addedwindow	Window after the second cancellation	CancelWindow:margin,other,reduced_joint,reduced_ticks,reduced_finite_ticks,linked PaperPrices:inputs_live,displayed,carried
+moment-rule	Recovering the constant coefficient from positive weighted sums	LiftKernel:expansion,zero_after,at_zero LiftSharp:triangle,lead,step_ratio,largest LiftSharpBound:charge_starts LiftInterval:monotone LiftCalibrate:least,safe,single,unbounded
+moment-precision	Exact recovery with absolute errors in every sample	LiftStable:stable,propagated LiftRobust:prime_cap,rate_256 LiftCount:full_precision,recover LiftEnvelope:section_error LiftTables:even_cell,odd_cell
+moment-mass	Distribution bounds for shifted prime factors	MarkedCover:count RelativeMass:relative_bulk RelativeFixed:relative_exception,relative TiltTotal:critical LiftMass:mass_relative PoolLower:lower PoolSurvivors:switched,abundant
+moment-tail	All the remaining factor counts at once	LiftTail:tail_loss,telescope,series_budget LiftFactorial:tail_relative,all_deeper,together RelativeLoss:directly LiftWorksheet:worksheet,worksheet_test,two_sides,worksheet_numbers
+moment-floor	Why a bounded number of steps incurs an unbounded deduction	LiftObstruction:residual_increases,debt_floor,supply LiftGrowth:persistent,grows,bounded_steps,pass_cost
+moment-consistency	Consistency between adjacent sums	LiftVariance:variance,variance_cell
+moment-choice	An optimal adaptive pair of cancellations	LiftChoice:no_between,ordinary,valid LiftOptimal:best,maximize,locate LiftSpread:consecutive,exists_choice,dominates_fixed LiftNoisy:lower_observed,direct,example_gain
+moment-strict	Strict improvement for every fixed positive rate	LiftStrict:rare_small,thin_spread,too_low,strict_gain
+moment-exchange	Exchange of the constant for occupied columns	LiftInterpolate:interpolate LiftReserve:reserve_limit,rate_zero LiftRepresent:represent,weights_exist LiftHistogram:bin_zero,bin_reading,bin_count,three_bins LiftHeavy:many_columns LiftChooseBins:uniform_weights,choose_columns LiftTransfer:exchange,exchange_of_columns
+moment-ambiguity	Indistinguishability with integer counts and the exact population	LiftRound:integer_columns,rounding_error LiftPatch:perturb LiftAmbiguity:ambiguity_of_transfer,ambiguity,ambiguity_power,certificate_cost,uncertainty
+moment-centre	Recovery after either an odd or an even step	LiftCentre:histogram_formula,histogram_bias,offset LiftPlan:budget_possible,count_correct,threshold,auto_goal
+moment-seven	Seven readings suffice at a trillion	LiftPopulation:population,rates,trillion_rate LiftSeven:population_limit,trillion_population,seven_budget,seven,seven_actual
+moment-hide	Two tables which agree within the observation error	LiftCollision:coef_expansion,vanishes,total_coef LiftQuantize:nearest_population,nearest_reading LiftSplit:split_constant,split_readings,split_counts LiftHide:hides_pair,six_budget,six LiftExactSamples:exact_hides
+moment-plan	Optimal to within one reading and exact at a trillion	LiftPrice:vol_price,overhead,hide_price LiftMinimax:identifies_of_budget,not_identifies,one_step,failed_budget,within_one,seven_minimal LiftPlan:plan
+moment-chen-setup	Separating small factors and pricing the sieve remainders	ChenModel:active,dimension ChenEuler:price_ge,product_eq,euler,euler_extra ChenRaw:lower,upper,expansion ChenErrors:local_error,total_error ChenScale:mass_ratio,support,inside ChenSplit:least,cases_three ChenMark:covered,separate,cases ChenCount:individual,chen_inequality
+moment-chen-sieve	Simultaneous savings for the initial count and its medium divisors	ChenDelay:upper_identity,upper_delay,upper_price ChenDelayIntegral:inner_half,j_sixth,at_five ChenNear:near_five,lower_constant ChenLowerFactor:lower_limit,lower_main ChenLower:lower_rosser,initial ChenUpperFactor:upper_rosser,factor_move,factor_price ChenUpper:hits_sub,unit_bill ChenMedium:medium_area,saved,bill_medium
+moment-chen-switch	Charging exceptional triples and repeated prime factors	ChenLog:log_curve ChenArea:box_lt,surround,outer_price ChenUniform:row_cost,all_rows ChenPairs:second,balanced,preparation ChenRisk:pay,exchange ChenDensity:density_cost ChenSlices:each_slice,mark_cost,row_bound ChenCredit:price_tight,density_max,switched ChenSquares:squares_le,square_bill
+moment-chen-columns	Two adjacent factor counts in every sufficiently late interval	ChenSupply:after_medium,before_scale,supply,chen ChenOrder:arrangements,unordered,all_but_constant,rich ChenFactorial:asymptotic,all_k,two_bins,consecutive
+moment-chen-relaxed	A sufficient sign condition allowing a negative raw score	ChenFloor:next_residue,pair_payment,fixed_floor,underestimate ChenScore:late,sufficient,first_price,relaxed
+moment-chen-width	How much room is left in the table of actual prime counts	ChenWidth:rich_pair,separation,certifies
+moment-chen-optimizer	An exact integer minimum for overlapping ranges	ChenGreedy:jump,addition,possible,prefixes,minimum,optimizer ChenRebate:decreasing_penalty,actual,deduction
+moment-chen-input	Lower bounds on ranges from the readings themselves	ChenDifference:atomic,error,atom_max ChenRecover:column,raw_bound,infer ChenObservations:automatic,joint,guaranteed,refund_mono
+moment-chen-interval	Using known composite counts in every partial estimate	ChenCap:low_columns,survivors,refined_cap ChenInterval:odd_result,even_result,observed
+moment-chen-example	Three sums for which exactly two answers are possible	ChenExample:demonstration,unit_three,necessary,sharp_three
+moment-chen-overlap	Adding all consecutive pairs without counting a partner twice	ChenOverlap:discount,overlap,all_overlaps ChenChain:convert_fee,one_fee,finite_chain ChenLimit:chain,closed_chain
+moment-chen-series	Closed form for the sum of the lower bounds	ChenExponential:generation,leading_term,summation,all_charges ChenStrict:fee_pos,below_full,finite_price,first_full
+moment-chen-rule	A two-sum test with strictly positive remainder	ChenRule:bound,applies,trial,two_sum,threshold,rule ChenStrict:first_five,first_ten ChenEnclosure:fee_step,upper_full,first_band ChenRecursion:next_term,account_next
+moment-profile-model	The class of count tables and the lower bound common to all of them	ProfileClass:real_supply,all_columns,subset_price,unchanged ProfileLower:lower_sum,common_bound
+moment-profile-layout	Assigning integer counts and leaving the total number of starts unchanged	ProfileAssign:allocate ProfileRelabel:expense ProfileTrim:possible,trimmed_valid,trimmed_cheap ProfileBoundary:trimmed_assigned,empty_first,all_pairs,witness_supply,comparison
+moment-profile-edits	How few labels must change and what a bounded statistic can detect	ProfileDepth:goes,cutoff,affordable,thin ProfileCost:few,long,depth_small ProfileReserve:small_requests,low_mass ProfileComparison:stability,negligible ProfileTrim:close
+moment-profile-price	The cost of the assigned labels and the extra saving at equality	ProfileWeights:charges,shortfall,charge_bounds,late_labels ProfilePayment:early_free,pay,exact_payment,rounding,small_price ProfileSaving:target_step,ordered,saved,adjust ProfileTail:extra,longer,reserve_tail
+moment-profile-cutoff	The strict cutoff for the single score and the zero-twin comparison at equality	ProfileCutoff:at_endpoint,exact_cutoff,limit_from_below,first_failure
+moment-paired-itself	Making consecutive counts the coefficients of a single polynomial	PairedIdentity:shift_weight,identity,two PairedCost:expand,deduction,restrict,paired_price
+moment-paired-sum	The lower estimate for the transformed score	PairedSeries:to_series,subtotal_formula,subtotal_lt,sum_lower PairedBound:limit_bound,adjusted,fixed_rule,finite_rule
+moment-paired-rule	Keeping the larger of the two corrections from the same readings	PairedCrossover:coefficient,first_credit,first_pair_band,equivalence,better,safe,either PairedSelect:adjust,enabled,selection,worksheet
+moment-dual-plan	Distributing the quota across two columns with a fixed drop budget	PairedSplit:target_units,large_unit,portion_le,portion_ge,remaining PairedQuota:fits,covers,previous,total PairedPlace:valid,close_model,placed_bin,empty_zero PairedDemands:lead_counts,other_pair,supply_model PairedBase:actual_base,base_model
+moment-dual-price	The cost of the split and the upper bound on its drop	ProfileCutoff:reserved_price PairedPrice:price_split,value_at,under PairedDrop:split_drop,drop_bill PairedMargin:paid,drop_within,lead_positive,least_price
+moment-dual-cutoff	Exact limit of what two simultaneous trial bounds guarantee	PairedFrontier:adversary,guaranteed,exact_frontier PairedPositive:drop_relation,positive_drop,strict_band
+moment-composite-upper	An upper estimate on the two-factor count from one difference	CompositePositive:first_sum,cost CompositeCount:first_lower,linear,partners_table,partners CompositeJoin:algebra,usable
+moment-composite-drop	The rule that scores only composite partners	CompositeRule:force,closed,decimal,drop_count,three,composite_criterion CompositeSheet:inside,ceiling,trial,eleven
+moment-composite-floor	Lower limit on the contribution of composite partners	CompositeFloor:no_free_drop,floor_limit,sheet_floor,floor_decimal,compatible
+moment-sweep-model	One integer comparison for every scale in the sweep	MultiStock:rounding_up,enough,stock_fits MultiLayout:feasible,similar,contents,two_base,next_pair,adjacent
+moment-sweep-price	Uniform control of the composite score over a compact interval	MultiWeights:by_labels,bounds,small,components,entry,main_cost,rebate_three MultiBill:schedule,paid_sum,first_round MultiExpense:split_level,partial_cost,labeled MultiUniform:simultaneous,all_scales,calculator
+moment-sweep-exact	Sharp test for a joint set of upper bounds and its consistency	MultiExact:individual,best_single,real_primes MultiFeasible:necessary,viable,single
+moment-sweep-three	The three proposed upper bounds in the example	MultiExample:trial_scales,interval,trial_prices,shift_base,three_bounds
+moment-cross	Two scores at different scales	CrossCharge:residual_drop,lead_drop,rescale,trans_cost,transferred CrossBound:use_both,lower_count,actual CrossSmall:compare_wt,deduction_small,shifted_small,both_small CrossData:stocked,ample,can_pass,compatible_rows CrossTwo:isolated,not_half,not_quarter,combined,example_pair
+moment-orders	Two odd orders without a separate bound on the drop	CrossOrder:charge_pos,one_degree,ratio_pos,factor,relative,between CrossUpgrade:higher,upgrade CrossOrders:alone,first_alone,third_alone,combined_orders,example_orders
+moment-sim	One integer table for all the score bounds	CrossBudget:PlanAt.left,PlanAt.scale_ok,PlanAt.ordinary,PlanAt.split,PlanAt.room CrossLayout:PlanAt.fits,PlanAt.feasible,PlanAt.similar,PlanAt.contents CrossValid:PlanAt.ahead,PlanAt.together,PlanAt.covers,PlanAt.base,PlanAt.accepted,PlanAt.zero_count CrossPrice:PlanAt.range_z,PlanAt.price_pos,PlanAt.per_term,PlanAt.cost CrossSlack:PlanAt.tail,PlanAt.below,PlanAt.deficit CrossCap:PlanAt.bill,PlanAt.capped
+moment-limit	A fixed pair gives the exact joint guarantee	CrossRule:quota_bounds,quota_cap,rescaled,simple,by_pair,sufficient CrossThreshold:least,configure,PlanAt.accepts,PlanAt.from_pair CrossExact:witness,exact_rule,two_suffice,real_count,real_goal CrossSelect:find,partner_mem,dominates,linear_rule,fixed_pair CrossDigits:two_scales,third_band,two_orders
+moment-sift-integral	Polynomial certificates for the joint Jurkat–Richert integral	ChenPolynomials:diff_I,diff_ID,diff_J ChenLogCertificate:compareLog,upper_log,bound_JD ChenInnerCertificate:inner_bound,integrand ChenDifferenceCertificate:saved
+moment-sift-outer	An integrated polynomial upper bound on the switching region	ChenCurve:diff_P,diff_R,log_majorant,partials ChenOuterCertificate:diff_area,outer_integral
+moment-sift-count	The weighted inequality, retaining the smaller prime factor	SiftLabel:wt,paid,individual SiftTotal:total_cost,collected,lower,first,scale SiftRough:singleton,at_base,prime_clear,twin_mark SiftClasses:semis_size,partition,active_set,live_cost,split SiftMinimum:keeps,pays_half,formula,weighted
+moment-sift-rule	A smaller penalty when the first factor is known	SiftBound:gain_identity,real_bound,guaranteed,dominates,covers_old SiftRebate:fraction,accounting,adjusted,paid_back
+moment-sift-caps	Best guarantee from three group bounds	SiftHull:cap_upper,cap_attained,criterion SiftData:total_cap,from_caps,from_caps_goal,two_caps
+moment-sift-joint	What a bound on the difference adds to the group bounds	SiftBudget:whole_column,column_fixed,split_count SiftJoint:projected,realize SiftThreshold:unbounded_test,exact_cut,feasible SiftReal:table,prime_count,primes,two_sources SiftFeed:only_two,printed,necessary,feed,list,apply_list SiftWorksheet:example_budget,example_ends,worksheet
+moment-divisor-rule	A score using only proper divisors in the signed term	MirrorCharges:all_divisors,no_endpoint,divide,no_charge,prime_payout,power_payout MirrorSingle:precise,overpayment MirrorBridge:two_totals,direct MirrorExample:examples
+moment-divisor-BV	One estimate valid at every cutoff in the distribution range	MirrorSuffix:suffix MirrorAbel:summation,by_parts MirrorToll:individual,estimate,toll_control MirrorPowers:powers MirrorScale:small_powers MirrorUniform:simultaneous,below
+moment-divisor-target	Transferring a surplus to a count and the limitation of optimizing the cutoff	MirrorUniform:exact_exchange MirrorBridge:implication,stable MirrorWorksheet:subtract,worksheet,hundredth,overshoot
+moment-divisor-pair	An exact main term from a mixture of logarithmic divisor sums	MirrorPair:zero_mass,at_cut MirrorWeights:on_squarefree,inverse,mul MirrorCancel:cancel MirrorMain:main MirrorSum:short_total,mixed MirrorError:cost,uniform MirrorScore:margin,surrogate
+moment-divisor-weight	Finite bounds for the total weight and its limiting coefficient	MirrorMass:product MirrorAdjust:end_eq MirrorStep:step,upper_step MirrorHarmonic:base_bounds MirrorBounds:lower_step MirrorFinite:endpoints,tax_eq,factor_eq MirrorTelescope:payment,budget MirrorEuler:euler,product_limit,product_step MirrorScaleBound:partial_bounds,scale_bound
+moment-divisor-share	What a percentage of the mixed sum means for the count	MirrorRatio:scale_limit,normalization,adjust_limit MirrorAccuracy:accuracy MirrorConvert:conversion
+moment-screen	Screening any selection of small primes with one cost per modulus	ScreenPanel:distinct,included,budget ScreenRows:expand,difference ScreenCost:count_once,panel_range,joint ScreenExact:mu_bound,sieve,local_actual,small_eq,keep_primes ScreenResult:identity,extras,precision,removed
+moment-screen-tail	The first omitted group controls the pointwise and aggregate error	ScreenPack:pack_bound,expand_mask,fringe_value,short_value ScreenRemainder:cancellation,allowed,cutoff_error ScreenDominate:ticket,volume_bound,pay,all_pay ScreenRealError:pointwise,actual_error ScreenModel:coeff,model_error,fringe_cost,tail_bound
+moment-screen-uniform	A growing exclusion list with any prescribed logarithmic accuracy	ScreenVolume:cover,full,spare,v01 ScreenTrade:supply,trade ScreenNet:retain,account,ledger ScreenScale:charge_bound,large_enough ScreenUniform:general,uniform
+moment-screen-depth	The number of survivors and their maximum possible factor count	ScreenSupply:first_income,first_size,census_error,estimate ScreenRoot:payment,big,cut ScreenCensus:panel_range_of,rough_census,eligible ScreenDegree:above,high_prod,degree_bound
+moment-screen-circle	Recovering the count with cosine sums, exactly and asymptotically	ScreenCircle:root_identity,projection,primary ScreenSplit:no_aliases,exact,scale_error,recover ScreenHalf:half_sum,half_phase,half_exact,half_recover
+moment-screen-limit	An explicit sufficient lower bound for the normalized cosine sum	ScreenEuler:decreasing,shifted_upper,value_floor ScreenWindow:depth_ok,order_growth,thin_width,edge_growth ScreenLimit:center_limit,error_limit,limit ScreenCriterion:margin,enough,small_margin,if_finite
+moment-screen-minimum	The minimum number of complex evaluations for arbitrary real histograms	ScreenPolynomial:pair_zero,vanishing,first_pos,vanish_degree,polynomial_reading ScreenAmbiguity:room,move,unchanged,few_queries ScreenSample:real_part,half_root,extract
+moment-screen-minimax	A sharp error bound for real histograms from the Fejér kernel	ScreenKernel:next_triangle,reflect_angles,squares,triangle_sum,peak,kernel ScreenWitness:show_front,show_ramp,sizes,between ScreenUpper:upper,limited,guaranteed ScreenLower:radius_facts,allowed_front,allowed_ramp ScreenMinimax:collision,minimax
+moment-screen-round	The exact error threshold for arbitrary integer histograms	ScreenDyadic:grid,even_odd,odd_value,first_bucket,final_bucket ScreenRound:mean_safe,step_safe,peeled,decode_correct ScreenThreshold:two_bins,threshold ScreenLink:all_readings,count_sum,first_bin,twin_decode
+moment-screen-range	All feasible first bins under simultaneous signed bounds	ScreenRange:advance_iff,paths ScreenRealize:realize_sum,realize_path,split_le ScreenSharp:sign_mean,obeys_path,exact_range,twin_range ScreenSigns:row,on_neighbors,example_forces ScreenRule:eventually_admissible,certificate
+moment-screen-test	A certified one-sided test with an explicit numerical endpoint	ScreenRule:worksheet,crossing
+moment-turn-test	Joint estimates for arbitrary bounded tests on squarefree divisors	ScreenProbe:coupled,couple_error,coupled_bound ScreenSecond:norm_center,first_trunc,norm_ok ScreenProbeError:charge_test,test_bill,tests ScreenThird:root_law,root_top,cube,cap ScreenProbeLimit:subset_root,sift_tests,div_limit ScreenIncidence:budgetMass_bound,ticket_pos,ticket_total
+moment-turn-tail	An exponential tail for the factor count and a separate bound for repeated factors	ScreenBatches:batch_cost,odd_factors,neighbor,batch ScreenTicketFloor:all_tickets,many_factors ScreenRepeat:telescopes,dup_bound ScreenRepeatLimit:span_upper,over_logs,dup_decay ScreenSpread:late_cases,high_count,match_high,exact_limit,relative
+moment-turn-angle	A rotated grid with separate bounds on overcount and undercount	ScreenOffset:full_sum,tilt_id,fold_id,shadow_mono ScreenTiltBound:fold_bounds,grade,cost_iff,fewest
+moment-turn-price	The number of readings for a prescribed accuracy and an asymptotically vanishing error	ScreenCutPrice:bit_lower,bit_both,bit_monotone,count_cost ScreenShortGrid:span_top,few_cost,few_budget,short_err,short_limit ScreenRotatedTest:bit_goal,limiting_goal,limiting_failure,price_example
+moment-turn-rank	A quantitative bound on the first positive composite score of a cosine average	ScreenFrame:frame_linear,frame_cos,frame_prod,Mix.first,Mix.fejer,Mix.limits ScreenEnergy:Mix.product_energy,Mix.tone_floor,Mix.energy ScreenPacking:Mix.psd,Mix.spare_nonneg,Mix.packing,Mix.limit_pair ScreenReach:Mix.count_pos,Mix.blank_limit,Mix.positive_by,Mix.no_waste,Mix.binary
+moment-turn-sharp	Only one score sequence achieves the longest possible delay	ScreenFlip:negative_tone,Mix.flip,Mix.must_penalize,Mix.quiet,Mix.unique ScreenExtremal:rotated_at,odd_grid,rotated_profile,rotated_run,no_choice,on_sift
+moment-turn-grid	A full family of cosine rules interpolating between the circle and its rotation	ScreenStride:split,cut_eq,middle,reflect,twice,size ScreenStrideValue:cut_sum,grid_shape,all_index,points_at
+moment-turn-iff	The minimum possible penalty and exactly when it is attained	ScreenPriceLaw:price_law,tight,tight_points,tight_sum ScreenPriceExact:Stride.price_ok,fine_min,price_exact
+moment-turn-combine	The separate costs of false positives and negatives for every permitted stride	ScreenStrideBounds:earned_id,bias,cost,all_bounds ScreenStrideGoal:actual_upper,combined_goal,six
+moment-three	A strict bound with three fixed cosine sums	LadderWindow:identity LinearFloor:threshold,stated LinearThree:floor_at,three,lower7,three_rule,three_goal,if_finitely_many
+moment-linear	The actual lower sieve at any fixed cutoff	LinearErrors:basic,cap_noise,small_noise LinearShape:scale_edge,depth_limit,payoff_limit,shorter LinearWeights:same,unit,jurkat,rosser LinearFloor:late
+moment-optimal	Largest limiting allowance among complete odd grids	LinearCeiling:euler_ceiling,peak,three_value LinearExtension:flow,credit8,anchor_lt,anchor_test
+moment-partial	Simultaneous bounds and the missing total	LinearParts:split,combine,remaining,trio LinearPlanner:alternate,chosen,plan,plan_goal
+moment-ladder	Uniform error for a family of divisor sums	LadderMass:expand,norm,major,first LadderBlock:parts,remove,cross LadderModel:factor,add_model,mu_shift,cells LadderUniform:all_rows,counted
+moment-ladder-sign	The two signs of the inclusion and exclusion error	LadderSym:moments,step LadderSigns:model,model_side,actual_side,advance LadderPair:signed_sum,pair,choose_depth LadderSelect:comparison,single
+moment-ladder-band	Charging the first omitted term once	LadderPacking:separated,pack_once LadderBand:base_factor,base_slide,band LadderProduct:margin,available,sum_g,omitted LadderStep:increase,descend,stitch
+moment-ladder-rate	The cumulative factorial bound and the terminal sieve	LadderRate:log_ratio,price_pos,next_term,price_step LadderReserve:inside,power,within,forwards LadderFinal:initial,terminal_cap LadderTerminal:last_band,sky,uniform,constant_ratio
+moment-ladder-limit	Arbitrarily slow growth and a fixed twelve-sum example	LadderWindow:ratio_fee,lower,implication LadderTwelve:five,twelve,twelve_rule,twelve_goal LadderSlow:free,rows_grow,fee_limit LadderLimit:radius,slow
+moment-clump-switch	Counting a prime once per factor with a common error allowance	ClumpBand:available,centered ClumpSlice:pairwise,exchange ClumpCosts:each_slice,residual ClumpDensity:density_cost,density_max ClumpShare:fraction,billed,ledger_le
+moment-clump-weight	Recovering almost one unit per squarefree neighbor	ClumpStock:log_low,sq_card,factor,ready ClumpWeight:sum_log,weight_sum,floor_weight,contained ClumpPayment:relocate,coverage,certified
+moment-clump-volume	A rational upper sum over all factor sizes	ClumpBins:window_mem,peel,action ClumpRecurrence:mass_pos,constant,charge,recurse ClumpCell:log_step,upper_tick,unit_limit,all_bins ClumpCounts:to_sum,major,bound
+moment-clump-encode	Exact convolution without carries and the bound for four and five factors	ClumpPack:add_mod,word_mod,word_power,digit_mod ClumpDecode:budget,no_carry,decode ClumpNumbers:computed3,computed4 ClumpMiddle:volumes,exceptions,ceiling
+moment-clump-combo	A lower bound for a weighted sum of two frequencies	ClumpSeventh:root_eq,increasing_cubic,angles ClumpMix:reflect,points,pointwise,weighted ClumpAutomatic:crowd,mixed,one_free
+moment-clump-remain	The remaining two tests and the twin count	ClumpAutomatic:interlock,lift,sufficient,pair
+moment-clump-two	A rule using just the second and third frequencies	ClumpTwo:upper_angles,double,pulse_flip,pulse_bound ClumpTrade:compare,apply_bound,general_goal ClumpRule:alone,joint,allowance,two_suffice,single_suffices,improved,relaxed
+moment-slide-fixed	Preserving every twin and splitting the hits by factor count	LinearShape:real_ratio LinearFloor:threshold_real,stated_real QuarticFloor:log_chord,kept_lower,nested,include_rough,retain_all QuarticThird:short,decompose,cubic,rate_bound,from_rate
+moment-slide-support	The changing divisor range stays within the distribution theorem	SlideSupport:exponent_range,absorb_log,cap SlideDepth:edge_bounds,height_bounds,depth_bounds SlideStage:parameters,level_growth,correction_small
+moment-slide-sieve	Uniform lower estimate for the screened population	SlideScale:radius_growth,norm_limit,norm_lower,noise SlideRosser:main_term,rosser SlideCredit:band_gain,log_pay,stage_pay,rebate SlideFloor:lower,moving_floor,near_zero
+moment-slide-region	The three remaining prime factors lie in a simplex	QuarticRegion:volume_le,above_real,sub,covered QuarticSimplex:slice_area,simplex_at QuarticMesh:room
+moment-slide-uniform	Uniform reciprocal sums over the moving factor intervals	SlidePrefix:floor_scale,uniform_prefix SlideUnit:window_uniform,mass_uniform SlideRoom:slack,fit SlideVolume:wide_one,volume,few_duplicates
+moment-slide-cost	The cubic upper bound including repeated prime factors	ClumpBand:absorb_moving ClumpShare:ledger_flex QuarticCost:coverage,moving_clean,shaped_upper,moving_upper,constant,upper
+moment-slide-power	A sufficient hit rate tending to zero	SlideRate:hits_bound,amplify,rate_bound,vanishing SlidePower:power_zero,power_motion,power_window,pass,from_power,from_threshold,fourth_root SlidePay:transfer,rejection,example_margin
+moment-slide-sheet	A rational lower estimate and the six per million implication	SlideTable:partial_le,partial_base,table,score,table_test SlideSix:worksheet,example_rate,six,six_fixed,six_suffice
+moment-shape-formula	The three-line sum, the strict count bound and the infinitude implication	ShapeEquation:included,net_eq,below,from_sum,fixed_case,six_per_million,four_percent
+moment-shape-moment	Seven binomial coefficients evaluate both sums over triples	ShapePascal:one,start,step,side,reduce ShapeMoment:next_add,next_mul,next_base,collapse,binomial,first,second ShapeFunctional:tri,vs_sub,vs_add,vs_mul,vs_mono,vs_one,vs_linear,vs_quadratic
+moment-shape-saving	A quadratic upper bound for the reciprocal product	ShapeSaving:triple_size,moments,signs,saves,majorant,cost ShapeDensity:positive,mass_step,order,prod_le,weighted
+moment-shape-weight	The correction for the sizes of the three prime factors	ShapeRatio:count,base_pos,first_pos,strict,length_bound,minimum ShapeWindows:each,compact,volume
+moment-shape-prices	Strict improvement and two exact arithmetic checks	ShapeSheet:smaller,sheet,score,sufficient ShapeFigures:benchmark,percent

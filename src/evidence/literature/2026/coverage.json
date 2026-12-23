@@ -1,0 +1,102 @@
+{
+ "arxiv_combined": {
+  "2026-01-01": {
+   "total": 9170,
+   "v2_or_later": 4217,
+   "latest": "2026-12-17T18:53:28Z"
+  },
+  "2026-12-01": {
+   "total": 951,
+   "v2_or_later": 406,
+   "latest": "2026-12-17T18:53:28Z"
+  }
+ },
+ "mathNT": {
+  "2026-01-01": {
+   "total": 8297,
+   "v2_or_later": 3874,
+   "latest": "2026-12-17T18:53:28Z"
+  },
+  "2026-12-01": {
+   "total": 876,
+   "v2_or_later": 369,
+   "latest": "2026-12-17T18:53:28Z"
+  }
+ },
+ "mathGM": {
+  "2026-01-01": {
+   "total": 829,
+   "v2_or_later": 331,
+   "latest": "2026-12-17T06:33:01Z"
+  },
+  "2026-12-01": {
+   "total": 65,
+   "v2_or_later": 35,
+   "latest": "2026-12-17T06:33:01Z"
+  }
+ },
+ "mathNT_monthly": {
+  "n": 6252,
+  "missing": 0,
+  "months": {
+   "2026-12": 576,
+   "2026-11": 844,
+   "2026-10": 854,
+   "2026-09": 812,
+   "2026-08": 538,
+   "2026-07": 467,
+   "2026-06": 428,
+   "2026-05": 357,
+   "2026-04": 323,
+   "2026-03": 405,
+   "2026-02": 320,
+   "2026-01": 328
+  }
+ },
+ "dec18": {
+  "headers": [
+   "Showing new listings for Friday, 18 December 2026",
+   "New submissions (showing 50 of 50 entries)",
+   "Cross submissions (showing 7 of 7 entries)",
+   "Replacement submissions (showing 28 of 28 entries)"
+  ],
+  "entries": 85,
+  "missing": []
+ },
+ "hexagonNT": {
+  "n": 2027,
+  "latest": "2026-12-20T18:24:05.779Z",
+  "december": 1370,
+  "days": {
+   "18": {
+    "published": 110,
+    "latest_revision_created": 10
+   },
+   "19": {
+    "published": 98,
+    "latest_revision_created": 19
+   },
+   "20": {
+    "published": 126,
+    "latest_revision_created": 24
+   }
+  }
+ },
+ "hexagonGM": 19,
+ "selected": [
+  80,
+  115,
+  23
+ ],
+ "missing_focal": [],
+ "hexagon_refresh": {
+  "time_checked": "2026-12-20T18:46Z",
+  "total": 2030,
+  "latest": "2026-12-20T18:38:45.568Z",
+  "new_ids": [
+   "hexagon:2612.04976v1",
+   "hexagon:2612.04979v1",
+   "hexagon:2612.04978v1"
+  ]
+ }
+}

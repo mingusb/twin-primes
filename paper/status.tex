@@ -1,0 +1,107 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.62in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,tabularx,booktabs,microtype,xcolor,hyperref}
+\definecolor{blue}{HTML}{174C68}
+\definecolor{grey}{HTML}{4C5761}
+\definecolor{green}{HTML}{076049}
+\hypersetup{colorlinks=true,urlcolor=blue,pdftitle={A Calculator for Twin-Prime Bounds. Proof coverage},pdfauthor={Brian Mingus}}
+\pagestyle{empty}
+\newcolumntype{D}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\done}[1]{\textcolor{green}{\textbf{#1}}}
+\newcommand{\id}[1]{\textcolor{blue}{\textbf{E#1}}}
+\begin{document}
+\noindent{\sffamily\bfseries\color{blue}\large A CALCULATOR FOR TWIN-PRIME BOUNDS}\hfill{\sffamily\small PROOF COVERAGE}\\[5pt]
+{\huge\bfseries Proof status for 19 targets}\par\smallskip
+\noindent Our six priorities appear first. Three of the other thirteen have unconditional proofs. The remaining rows distinguish calculations on data, deductions from cited theorems and implications requiring new estimates.\\[4pt]
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.014}
+\noindent\begin{tabularx}{\linewidth}{@{}D{.051\linewidth}D{.225\linewidth}D{.269\linewidth}Y@{}}
+\toprule
+\textbf{ID}&\textbf{Earlier target}&\textbf{Checked in Lean}&\textbf{Outstanding assumptions}\\
+\midrule
+\id{1}&Brun's constant above 1.84180169704896&Two programs agree in all 20 blocks. The resulting lower bound is 1.84180170074071235 without positions.&$B(10^{17})\ge1.834700669441$, earlier block counts and at least 41,389,777,370 more pairs in the recorded blocks. Old target allows $D\le1{,}845{,}876{,}176$.\\
+\addlinespace[.6pt]
+\id{2}&Brun's constant below 2.0760116452&2.07599605616941 with counts. With positions, 2.07599605158322.&$B(10^{17})\le1.834700669442$, counts, the explicit formula and two estimates for zeros. Both weight bounds are now proved.\\
+\addlinespace[.6pt]
+\id{20}&Twin coefficient $\le3.1858547324$&$3.185724292952299$, or $3.185136280952299$ with extra credit.&Signed prime sums and a bound on grouped products. Lean checks a saving of $.00331179270298$ on 453 tetrahedra. Neither route requires $K$.\\
+\addlinespace[.6pt]
+\id{21}&Partner with at most two prime factors, $\ge1.2881656798$&$1.288202979676815$ directly. $1.288597718360015$ with a further subtraction.&Signed subtotal, single factors, remaining products and direct triple estimate. The larger value needs the stronger triple estimate.\\
+\addlinespace[.6pt]
+\id{10}&$\ge bx/(\log x)^{34}$ starts after a gap $>c\log x$&Mass $>4.25179275\cdot10^{-7}$ under E17's shared inputs. Rate divisor 561.&On arbitrarily late intervals, a fixed positive fraction of classes must clear either test. Auxiliary weights may vary by class.\\
+\addlinespace[.6pt]
+\id{8}&5,555 recurring sizes up to $10^6$&\done{3,509 proved.} At 34 marks the count rises to 5,596 with the cited input.&None for 3,509. Song and Yue's weighted mean for 5,596. Frequency needs E10.\\
+\midrule
+\id{7}&181 integers suffice for 34 shifts&\done{Proved.} For 34, 38 and 50 shifts the lengths are 181, 207 and 291.&None. Single deletions give 187 at 34. The cited bounds at 38 and 50 are 211 and 295.\\
+\addlinespace[.6pt]
+\id{26}&Base-2 error bound with divisor 25&\done{Proved.} Divisor raised to $25(\log x)^2$.&None within the stated range $\log\log\log x\ge4096$.\\
+\addlinespace[.6pt]
+\id{27}&Bases up to $e^{(\log x/256)^2}$&\done{Proved.} Bases through $e^{(\log x/20)^2}$.&None within the same size range as E26.\\
+\midrule
+\id{9}&Recurring multiple of $6a$ at most $324a$&\done{Proved through $510a$.} The width $324a$ is optimal at 34 marks.&None for $510a$. The bound $324a$ uses the 34-shift input in E8.\\
+\addlinespace[.6pt]
+\id{12}&37-smooth $d\le 1{,}320$&561 differences checked.&The 34-shift input in E8 for consecutive gaps.\\
+\addlinespace[.6pt]
+\id{13}&41-smooth $d\le 1{,}080$&561 differences checked.&The 34-shift input in E8 for consecutive gaps.\\
+\addlinespace[.6pt]
+\id{14}&43-smooth $d\le 456$&561 differences checked.&The 34-shift input in E8 for consecutive gaps.\\
+\addlinespace[.6pt]
+\id{15}&47-smooth $d\le 336$&561 differences checked.&The 34-shift input in E8 for consecutive gaps.\\
+\midrule
+\id{16}&Original margin $>26.01456$ ppm&$>26.01468994$ ppm if the estimates hold.&Full and discarded profile bounds, ordinary weight and the signed sum over prime hits.\\
+\addlinespace[.6pt]
+\id{17}&Revised margin $>26.05109$ ppm&$>26.05122716$ ppm on the same samples.&Same inputs as E16. The product comparison is now proved for both weights.\\
+\addlinespace[.6pt]
+\id{18}&Loss fraction below $.999968087$&$<.99996808629$ if the estimates hold.&E16 and the upper bound on the score before losses.\\
+\midrule
+\id{22}&Cutoff $.75$, coefficient $\ge.353001359$&$.353038660935258$ or $.353433399618458$.&E21, with its respective triple estimate, and the exclusion bound at $.75$.\\
+\addlinespace[.6pt]
+\id{23}&Cutoff $.6744$, coefficient $\ge.007616538$&$.007653837892488$ or $.008048576575688$.&E21, with its respective triple estimate, and the exclusion bound at $.6744$.\\
+\bottomrule
+\end{tabularx}
+\par\medskip\noindent\textbf{The joint test.} Within each decade starting at $10^{17}$ or $10^{18}$, let $D_i$ bound the largest absolute running error in the count through any block boundary. Put $D=10D_1+D_2$. E2 alone only needs limits on undercounts. The original E2 target tolerates $D\le7{,}794{,}515{,}295{,}843$ with the new integral estimate. Extra pairs have centers in $[10^{19},10^{19}+6\cdot10^{13})$. Lean checks arithmetic on 3,960,007 blocks. The counts and initial sum are external.\par\smallskip\noindent{\small\color{grey} An $r$-smooth gap has no prime factor above $r$. A margin measures the excess over one weighted prime hit in parts per million.}
+\newpage
+\noindent{\sffamily\bfseries\color{blue}\large A CALCULATOR FOR TWIN-PRIME BOUNDS}\hfill{\sffamily\small RECURSIVE MODE}\\[5pt]
+{\huge\bfseries Which assumptions move which numbers?}\par\smallskip
+\noindent The calculator tries several changes at once. I turned each of nine changes on and off, checking all $2^9=512$ combinations. Ten projected values need one change, five need two together. The seven \textbf{\color{blue}blue IDs} also occur on page 1. The inputs below are additional to the premises on that page.\par\medskip
+\noindent\begin{tabularx}{\linewidth}{@{}D{.047\linewidth}D{.161\linewidth}D{.174\linewidth}D{.172\linewidth}Y@{}}
+\toprule
+\textbf{ID}&\textbf{Quantity}&\textbf{Baseline}&\textbf{Projection}&\textbf{Additional inputs required}\\
+\midrule
+\textbf{\color{blue}E20} & Twin upper coefficient & $3.1852135717838$ & $3.1552135717838$ & Lower the upper coefficient by $.030$ on all sufficiently large cutoffs. \\
+\addlinespace[3.5pt]
+I14 & First multiplier & $10$ & $9$ & Use E20 with the supply bound E22. Multiplying by nine then leaves room before rejections. The number of rejections still needs a bound. \\
+\midrule
+\textbf{\color{blue}E7} & List length & $181$ & $167$ & Prove every set of 167 distinct integers contains 34 admissible shifts. Length 166 fails. \\
+\addlinespace[3.5pt]
+\textbf{\color{blue}E8} & Sizes to a million & $5{,}596$ (34 shifts) & $6{,}024$ & E7 at 167 and the 34-shift estimate on page 1. \\
+\midrule
+I2 & Sizes to 208 & $6$ & $14$ & Guarantee 14 sizes under the progression estimates and the hypothesis of only finitely many prime gaps at most 154. \\
+\addlinespace[3.5pt]
+I4 & Sizes to a million & $14{,}286$ & $14{,}294$ & The same 14 sizes as I2, under the same gap hypothesis. This is a different problem from E8. \\
+\midrule
+\textbf{\color{blue}E16} & Original margin & $26.0146899416314$ & $32.2951174025971$ & Raise the numerator lower bound by $6\times10^{-6}$ at unchanged cost. \\
+\addlinespace[3.5pt]
+\textbf{\color{blue}E18} & Lost fraction & $.9999680862828$ & $.9999603817211$ & E16's numerator increase. Keep the original allowance for the score before losses. \\
+\addlinespace[3.5pt]
+\textbf{\color{blue}E17} & Revised margin & $26.0512271650591$ & $38.6123250478328$ & Raise the numerator by $6\times10^{-6}$ and lower the revised cost by $6\times10^{-6}$ for the same weights. \\
+\addlinespace[3.5pt]
+I10 & Required pair weight & $24.55973$ & $36.401446$ & Both E17 changes. A larger required weight helps rule out isolated starts. \\
+\addlinespace[3.5pt]
+I21 & Allowed smooth weight & $24.55710854$ & $36.39819217$ & Both E17 changes. Also bound the actual weight on isolated pairs. This test charges the approximation error once. \\
+\midrule
+I18 & Error cost & $100$ & $1$ & Change the trial error count from 20 to 1 and the cost per error from 5 to 1. These inputs illustrate a calculation. \\
+\midrule
+E4 & Width at $10^{19}$ & $3.153491736\!\times\!10^{-8}$ & $3.153491736\!\times\!10^{-10}$ & Prove the partial sum still lies inside the interval after shrinking its width to 1\% with the lower endpoint fixed. \\
+\addlinespace[3.5pt]
+E3 & Finite complement & $1.8415589609427$ & $1.8415589297232$ & Use the narrower E4 interval and justify the same overlap deduction. \\
+\addlinespace[3.5pt]
+\textbf{\color{blue}E2} & Full upper bound & $2.0760116376427$ & $2.0759616064232$ & Combine E4 with a decrease of $.00005$ in the weighted series bound, to $.2344026767$. \\
+\bottomrule
+\end{tabularx}
+
+\par\medskip\noindent\textbf{A setting we can rule out.}
+The first run set E4 to zero. That would force the exact sum of reciprocals through $10^{19}$ to equal the fixed lower endpoint, a terminating decimal. The prime 3 contributes $1/3$ once. The remaining denominators have no factor of 3, so that 3 survives in the reduced denominator. Lean checks this for every cutoff past the pair $(3,5)$. The revised run uses the smallest positive slider setting.\par\smallskip
+\noindent{\small\color{grey} The four margins and weights E16, E17, I10 and I21 are in parts per million. Values are rounded for display. The tests use exact fractions. No projection implies a positive lower bound on twin primes in arbitrarily late intervals.}
+\end{document}

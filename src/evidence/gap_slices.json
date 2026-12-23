@@ -1,0 +1,37 @@
+{
+  "source": "https://hexagonmath.org/pdf/2612.03065",
+  "sha256": "3b63319e1be55cb39dedd54f00bed8d746ea7407eb48270a195aec107638fcd8",
+  "units": "millionths of the indicated normalization",
+  "premise": "Separate controls for low failures and grid-only failures on the same roots",
+  "low": [
+    "0.01392079908",
+    "0.01121541628",
+    "0.05012641373",
+    "0.26317547635",
+    "0.15876768854"
+  ],
+  "grid": [
+    "3.17918223682",
+    "1.11670305183",
+    "2.67705384540",
+    "28.08086947070",
+    "2.14817264094"
+  ],
+  "ceilings": [
+    "0.3529346110",
+    "0.2460527473",
+    "55.0937641493",
+    "9.0311467764"
+  ],
+  "variable_prices": {
+    "linear_charge": "129.4477965680",
+    "quadratic_charge": "8.627213628796",
+    "debit": "354.251886725598",
+    "score_margin": "12.749172797",
+    "mass_margin": "12.019079867"
+  },
+  "previous_allowance": "12.4261",
+  "score_allowance": "12.74917",
+  "pair_mass_allowance": "12.019079",
+  "missing": "An arbitrarily late upper bound on the cost of true consecutive endpoints minus the empty-start credit."
+}

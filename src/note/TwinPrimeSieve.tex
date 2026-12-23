@@ -1,0 +1,174 @@
+\RequirePackage{fix-cm}
+\documentclass[letterpaper]{article}
+\makeatletter\let\baseoutput\@outputpage\makeatother
+\usepackage{maa-monthly}
+\trimmarksfalse
+\makeatletter\let\@outputpage\baseoutput\makeatother
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,microtype}
+\usepackage[letterpaper,left=.76in,right=.76in,top=.68in,bottom=1.03in,footskip=31pt]{geometry}
+\usepackage[hidelinks,pdfencoding=auto]{hyperref}
+\input glyphtounicode
+\pdfgentounicode=1
+\hypersetup{pdftitle={A Calculator for Twin-Prime Bounds},pdfauthor={Brian Mingus},pdfsubject={A proof-linked calculator for twin primes and recurring prime gaps}}
+\makeatletter
+\def\@oddfoot{\rlap{\small\scshape Brian Mingus}\hfill{\small\scshape 20 December 2026}\hfill\llap{\small\thepage}}
+\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\repo}{https://github.com/mingusb/twin-primes}
+\newcommand{\go}[2]{\href{\repo/blob/main/#1.lean}{#2}}
+\newcommand{\rowface}[1]{{\fontfamily{lmtt}\fontseries{b}\selectfont #1}}
+\newcommand{\rid}[1]{\hypertarget{#1}{\rowface{#1}}}
+\newcommand{\linkrow}[1]{\hyperlink{#1}{\rowface{#1}}}
+\newcommand{\toid}[1]{Feeds~\linkrow{#1}}
+\newcommand{\fromid}[1]{Uses~\linkrow{#1}}
+\newcommand{\ifid}[1]{May aid~\linkrow{#1}}
+\newcommand{\sameid}[1]{Shares~\linkrow{#1}}
+\newcommand{\refid}[1]{\hyperlink{s#1}{[#1]}}
+\newcommand{\catrow}[2]{\addlinespace[3.2pt]\multicolumn{#1}{@{}l}{\bfseries #2}\\[1.3pt]}
+\newcommand{\linehead}[1]{\par\medskip\noindent{\large\bfseries #1}\par\nobreak\smallskip\noindent}
+\newcommand{\headline}[1]{\noindent{\LARGE\bfseries #1}\par\nobreak\vspace{6pt}\hrule height .9pt\medskip\noindent}
+\newcommand{\parhead}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+\newcommand{\paperbody}{\fontsize{11.35}{14.35}\selectfont\setlength{\parindent}{1.15em}\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}}
+\newcommand{\lit}[3]{\par\noindent\hangindent=1.9em\hangafter=1\makebox[1.9em][l]{\hypertarget{s#1}{[#1]}}\href{#2}{#3}\par}
+\begin{document}
+\raggedbottom
+\title{A Calculator for Twin-Prime Bounds}
+\author{Brian Mingus\quad{\normalfont\normalsize Cognatory, LLC\quad\href{mailto:brian@cognatory.com}{brian@cognatory.com}\quad\href{\repo}{github.com/mingusb/twin-primes}}}
+\maketitle
+\paperbody
+\noindent\textbf{Abstract.} When a bound on prime pairs improves, what else follows? Our \href{https://mingusb.github.io/twin-primes/}{calculator} links each estimate to the arguments that use it. It compares ways to count prime pairs and keeps the strongest applicable bound. One calculation cuts a leading coefficient by a factor above a million. Another shows why rejecting more composites can leave the twin-prime test unchanged. The conjecture remains open.
+
+\medskip\noindent\textbf{Table 1.\quad External comparisons.} Select a result for its source. \textit{Feeds} identifies a consequence, \textit{Uses} an input. \textit{May aid} requires a further estimate. \textit{Shares} denotes a common argument. E and I refer to Tables 1 and 2. \textbf{Yes} flags a candidate record against the cited work. Data changes, intermediate steps and direct corollaries are marked No.
+\par\smallskip
+{\fontsize{9.65}{12.35}\selectfont
+\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.01}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllllc@{}}
+\toprule
+\textbf{ID} & \textbf{Benchmark} & \textbf{Reference} & \textbf{Our result} & \textbf{Improvement} & \textbf{Links} & \textbf{Record?}\\
+\midrule
+\catrow{7}{Brun's constant $B$ and the count through $10^{19}$}
+\rid{E1} & Lower bound on $B$~\refid{1} & $1.841801696727904$ & \go{brun/BrunResult}{$1.84180169704896$} & $+3.21\cdot10^{-10}$ & \sameid{E4} & \textbf{Yes}\\
+\rid{E2} & Upper bound on $B$~\refid{2} & $2.076042$ & \go{brun/FineResult}{$2.0760116452$} & $-0.0000303548$ & \fromid{E3} & \textbf{Yes}\\
+\rid{E3} & Uncovered sum~\refid{2} & $1.8415888497$ & \go{brun/FineResult}{$1.84155896844$} & $-0.00002988126$ & \toid{E2} & No\\
+\rid{E4} & Width at $10^{19}$~\refid{3} & $1.50005\cdot10^{-5}$ & \go{BrunWidth}{$3.15349\cdot10^{-8}$} & $475.68\times$ narrower & \sameid{E1},\,\linkrow{E3} & No\\
+\rid{E5} & Pairs to $10^{19}$~\refid{4} & $7237518093734545$ & \go{BrunSources}{$7237518093734545$} & $0$ pairs & \sameid{E4} & No\\
+\catrow{7}{Consecutive gaps $g_n=p_{n+1}-p_n$ and the set $P_{\log}$ defined on page 2}
+\rid{E6} & $\liminf g_n$~\refid{5} & $\le156$ & \go{Gap156}{$\le156$} & $0$ & \fromid{E17} & No\\
+\rid{E7} & List size~\refid{6} & $295$ integers & \go{GapExtract34}{$181$ integers} & $-114$ & \toid{E8} & \textbf{Yes}\\
+\rid{E8} & Sizes through $10^6$~\refid{6} & $\ge3{,}401$ & \go{GapFrequentRows}{$\ge5{,}555$} & $+2{,}154$ & \fromid{E7} & \textbf{Yes}\\
+\rid{E9} & Multiple of $6a$~\refid{6} & $d\le510a$ & \go{GapSixWidth}{$d\le324a$} & $-186a$ & \fromid{E10} & \textbf{Yes}\\
+\rid{E10} & Preceding gap~\refid{6} & any fixed length & \go{GapFrequentRows}{$>c\log x$} & $\ge b x/\log^{34}x$ starts & \toid{E7},\,\linkrow{E9} & \textbf{Yes}\\
+\rid{E11} & 31-smooth $d$~\refid{7} & $d\le3{,}240$ & \go{GapFriable31}{$d\le2{,}880$} & $-360$ & \ifid{I4} & No\\
+\rid{E12} & 37-smooth $d$~\refid{7} & $d\le3{,}240$ & \go{GapFriable31}{$d\le1{,}320$} & $-1{,}920$ & \ifid{I4} & \textbf{Yes}\\
+\rid{E13} & 41-smooth $d$~\refid{7} & $d\le3{,}240$ & \go{GapFortyOne}{$d\le1{,}080$} & $-2{,}160$ & \ifid{I4} & \textbf{Yes}\\
+\rid{E14} & 43-smooth $d$~\refid{7} & $d\le3{,}240$ & \go{GapFriable31}{$d\le456$} & $-2{,}784$ & \ifid{I4} & \textbf{Yes}\\
+\rid{E15} & 47-smooth $d$~\refid{7} & $d\le3{,}240$ & \go{GapFriable47}{$d\le336$} & $-2{,}904$ & \ifid{I4} & \textbf{Yes}\\
+\catrow{7}{Excess of the weighted average over one prime per translation}
+\rid{E16} & Original weights~\refid{5} & $6.605$ ppm & \go{GapResolved}{$26.01456$ ppm} & $+19.40956$ ppm & \toid{E18} & \textbf{Yes}\\
+\rid{E17} & Adjusted weights~\refid{5} & $6.605$ ppm & \go{GapScoreClosure}{$26.05109$ ppm} & $+19.44609$ ppm & \toid{I10},\,\linkrow{E6} & \textbf{Yes}\\
+\rid{E18} & Loss fraction~\refid{5} & $<0.9999919$ & \go{GapRetainedLoss}{$<0.999968087$} & $-0.000023813$ & \fromid{E16} & \textbf{Yes}\\
+\catrow{7}{Twins and almost-prime partners, in units of $H(x)$ for E20--E23}
+\rid{E19} & Marked factors~\refid{8} & prime $d\le2x^{2/7}$ & \go{ShiftMarks}{odd $d\le2x^{2/7}$} & $\lvert\sum E_d\rvert$ to $\sum\lvert E_d\rvert$ & \toid{E21} & No\\
+\rid{E20} & Twin count $T$~\refid{9} & $\le3.187026454$ & \go{RegionTransfer}{$\le3.1858547324$} & $-0.0011717216$ & \toid{I14} & \textbf{Yes}\\
+\rid{E21} & $\le2$ factors $L$~\refid{10} & $\ge1.2820398166$ & \go{RegionTransfer}{$\ge1.2881656798$} & $+0.006125863$ & \toid{E22},\,\linkrow{E23} & \textbf{Yes}\\
+\rid{E22} & $r^4\le q^3$~\refid{10} & $0.350959440$ & \go{RegionCompare}{$\ge0.353001359$} & $+0.002041919$ & \toid{I14} & \textbf{Yes}\\
+\rid{E23} & $r\le q^{.6744}$~\refid{10} & $0.007082942$ & \go{RegionCompare}{$\ge0.007616538$} & $+0.000533596$ & \fromid{E21} & \textbf{Yes}\\
+\rid{E24} & Errors at 2, 3~\refid{11} & $O(N^{2/3})$ & \go{PartnerPower}{$O(N^{13/21}/\log N)$} & $-1/21$ on subset & \ifid{E25} & No\\
+\rid{E25} & Twin gap~\refid{12} & $\liminf g_n=2$ open & \go{TwinClosure}{Open} & $0$ & \sameid{I14} & No\\
+\catrow{7}{Composite integers passing a Fermat test}
+\rid{E26} & Base 2 errors~\refid{13} & $<x^{1-v/(2u)}$ & \go{WideReal}{$<x^{1-s/(2u)}/25$} & $\div(25x^{(s-v)/(2u)})$ & \ifid{E25} & \textbf{Yes}\\
+\rid{E27} & Allowed bases~\refid{14} & $2\le A\le x$ & \go{WideReal}{$2\le A\le e^{(Y/256)^2}$} & $\times e^{(Y/256)^2-Y}$ & \sameid{E26} & \textbf{Yes}\\
+\rid{E28} & Base 2 growth~\refid{15} & $C(x)=x^{1-o(1)}$ & \go{CarmichaelGate}{$P_2(x)=x^{1-o(1)}$} & $0$ in power & \sameid{E26} & No\\
+\bottomrule
+\end{tabular*}\par}
+\newpage\paperbody
+\headline{Which short gaps must keep recurring?}
+Let $P_{\log}$ consist of gap sizes $d$ for which some $b,c>0$ and arbitrarily large $x$ give at least $b x/\log^{34}x$ triples of consecutive primes $a,p,p+d$ with $x<p\le2x$ and $p-a>c\log x$. Ahmad~\refid{6} required unbounded preceding gaps. We also require many occurrences of the same $d$ in one interval.
+
+\parhead{A sieve for the neighbors.} Slide 34 distinct marks $\mathcal H\subset[0,D]$ along the integers. They are admissible if they miss a residue modulo every prime. We use the sample estimates of Song and Yue~\refid{5} (Appendix AD--AF). For small fixed $\beta>0$, the argument supplies $\gg x/\log^{34}x$ translations $n\in(x,3x/2]$ with two or more prime hits and no marked integer divisible by a prime through $Z=\lfloor x^\beta\rfloor$. We can also exclude every unmarked prime from $[n-R,n+D+R]$ for $R=\lfloor c\log x\rfloor$.
+
+Indeed, one extra site $j$ costs at most $O_{\mathcal H,\beta}(xF(j)/\log^{35}x+Z^{1120})$ translations. Here $F(j)$ multiplies $(p-34)/(p-35)$ over primes $\max(140,D)<p\le Z$ for which $j$ coincides with a mark modulo $p$. Expanding in divisors gives $\sum_j F(j)\le136(D+R)$. Thus $\beta<1/2240$ and then sufficiently small $c$ leave a positive fraction. The first two prime hits are consecutive. Pigeonholing fixes one pair of marks along a subsequence.
+
+\parhead{Consequences.} Any 181 distinct integers contain 34 admissible marks, hence a difference in $P_{\log}$. Greedily take the least nonnegative integer giving no such difference with earlier choices. At most 180 translates of $P_{\log}\cup\{0\}$ then cover the nonnegative integers. This forces $\lfloor10^6/180\rfloor=5{,}555$ sizes through a million. A separate pattern gives $d\le324a$ divisible by $6a$ for each positive integer $a$. In E11--E15 the smoothness bound limits every prime factor of $d$. Ju's 3,240 uses 35 marks~\refid{7}. E11 deletes marks from his construction.
+
+\medskip\noindent\textbf{Table 2.\quad Internal comparisons.} The test assumes only finitely many gaps at most 154. Here $Q=73\cdot31\#$, with $31\#$ the product of primes through 31.
+\par\smallskip
+{\fontsize{9.55}{11.35}\selectfont\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.00}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllll@{}}
+\toprule
+\textbf{ID} & \textbf{Quantity} & \textbf{Earlier} & \textbf{Current} & \textbf{Change} & \textbf{Links}\\
+\midrule
+\catrow{6}{Counts and weights in the test for a gap of at most 154}
+\rid{I1} & Mark pairs equal mod 31 & $\ge3$ of 561 & \go{GapResidueLimit}{$\ge4$ of 561} & $+1$ & \sameid{E11}\\
+\rid{I2} & Recurring gap sizes to 208 & $\ge1$ & \go{GapSix}{$\ge6$} & $+5$ & \toid{I4}\\
+\rid{I3} & Starts of 156 modulo 73 & $\ge1$ class & \go{GapAllClasses}{all 71 classes} & $+70$ & \sameid{I5}\\
+\rid{I4} & Recurring gap sizes to $10^6$ & $\ge6{,}414$ & \go{GapBlockCount}{$\ge14{,}286$} & $+7{,}872$ & \fromid{I2}\\
+\rid{I5} & Starts of 156 by residue & $1{,}836$ mod $31\#$ & \go{GapEndAssembly}{$75{,}276$ mod $Q$} & $+73{,}440$ & \toid{I7}\\
+\rid{I6} & Block and residue labels & $\ge249{,}951$ & \go{GapBlockLabels}{$\ge591{,}387{,}840$} & $+591{,}137{,}889$ & \toid{I7},\,\linkrow{I8}\\
+\rid{I7} & Starts with $g_n\le10^6$ & $\ge325{,}231$ & \go{GapMatched}{$\ge591{,}463{,}116$} & $+591{,}137{,}885$ & \toid{I9}\\
+\rid{I8} & Starts with $g_n>10^6$ & $\ge5{,}555$ & \go{GapMatched}{$\ge591{,}387{,}840$} & $+591{,}382{,}285$ & \toid{I9}\\
+\rid{I9} & Excluded starts per class & $330{,}785$ & \go{GapRightFlow}{$1{,}182{,}850{,}955$} & $+1{,}182{,}520{,}170$ & \toid{I21}\\
+\rid{I10} & Required pair weight in ppm & $>6.2278165$ & \go{GapFlankJoint}{$>24.559608$} & $>3.943\times$ & \toid{I12},\,\linkrow{I21}\\
+\rid{I11} & Isolated starts, $R\ge156$ & $\le x$ & \go{GapFlankJoint}{$\le 1+\lfloor\frac{x-1}{157+R}\rfloor$} & spacing $157+R$ & \toid{I21}\\
+\rid{I12} & Auxiliary square in ppm~\refid{16} & budget $24.559608$ & \go{GapTraceCost}{cost $>5{,}502.96253$} & $>224\times$ too high & \fromid{I10}\\
+\rid{I13} & Sifted starts in one class & $O(x/\log x)$ & \go{GapMarkedJoint}{$O(x/\log^{34}x)$} & $33$ log powers & \toid{I21}\\
+\rid{I19} & Copies of each label & $1$ & \go{GapLabelCopies}{any fixed $K\ge1$} & $\times K$ & \toid{I7},\,\linkrow{I8}\\
+\rid{I20} & Leading term in I13 & $1$ & \go{GapWheelJoint}{$<1/1{,}150{,}392$} & $24$ primes & \toid{I13}\\
+\rid{I21} & Price times count, ppm & \linkrow{I10} & \go{GapSlotLimit}{$\le24.55698565$ suffices} & smooth weight & \fromid{I9},\,\linkrow{I11},\,\linkrow{I13}\\
+\catrow{6}{Tests of a proposed prime partner}
+\rid{I14} & First possible multiplier of $y$ & $10$ & \go{RegionTransfer}{$10$} & $0$ & \fromid{E20},\,\linkrow{E22}\\
+\rid{I15} & Two-base error bound & $26\cdot2^{13j}/(4j)$ & \go{PartnerQuarter}{$5\cdot2^{13j}/(16j)$} & $\div20.8$ & \toid{E24}\\
+\rid{I16} & First $7\lceil(\log_2 N)/7\rceil$ primes & $O(N^{13/21}/\log N)$ & \go{PartnerDense}{$O(N^{3/7}\log\log N)$} & $-4/21$ in power & \ifid{E25}\\
+\rid{I17} & Error rate at $N=2^{4096}$ & $6/2^{42}$ & \go{GapTransfer64}{$4/(5\cdot2^{64})$} & $\div31{,}457{,}280$ & \ifid{I10}\\
+\rid{I18} & Error cost in disjoint windows & $157ED$ & \go{GapPacked}{$ED$} & $\div157$ & \ifid{I10}\\
+\bottomrule
+\end{tabular*}\par}
+\medskip\paperbody
+\parhead{Why the counts matter.} Each label fixes a block of 78 even gap sizes and a right endpoint modulo $Q$. Each occurrence follows a different gap above a million. For fixed $K$, sufficiently late intervals give $K$ copies per label. Then I9 excludes $75{,}275+2K\cdot591{,}387{,}840$ starts.
+\newpage\paperbody
+\headline{Which improvements reach the conjecture?}
+\textbf{One worked example.} Let $T(x)$ count primes $p\le x$ for which $p+2$ is prime. Write $L(x)$ for the count allowing up to two prime factors with multiplicity. Let $A_b(x)$ count $p+2=rq$, where $q$ is prime, $r$ is prime or 1 and $r\le q^b$. Use $H(x)=1.32032\ldots\,x/\log^2x$, the Hardy--Littlewood forecast. E20 bounds $\limsup T/H$. E21--E23 bound the corresponding lower limits.
+
+We remove a duplicate subtraction for products of six primes in the sieve of Ibarra~\refid{9}, use the marked-factor estimate E19 and take the cheaper of two bounds for each region of three-prime products. In E19, $E_d$ is the progression error averaged over the remaining factor of the modulus at level $4/7-\epsilon$. For $b=3/4$, subtracting Wei's bound~\refid{17} for the excluded products gives
+\[
+ \liminf A_{3/4}(x)/H(x)\ge1.2881656798-3.2506868113\log(4/3)>0.353001359.
+\]
+The E22--E23 reference values are our evaluations of the formula in~\refid{10}, rounded up. We obtain a positive lower bound even at $b=.672822$. Zhu~\refid{8} announces $.67174$ using a deferred input.
+
+\parhead{What would force another twin?} Test $n=p+2$ for $a^{n-1}\equiv1\pmod n$ at bases 2 and 3. In $A_{3/4}$, let $R_0$ count rejections and $E$ the composites that pass. Then $T=A_{3/4}-R_0-E$. For sufficiently large $y$, $x=10y$ and $\epsilon=10^{-5}$, we get a twin beyond $y$ if
+\[
+ R_0(x)+E(x)<0.353001359H(x)-(3.1858547324+\epsilon)H(y).
+\]
+The allowance exceeds $.33726H(y)$ for $y\ge2^{4096}$. Smaller integer multipliers give no room. For $N=x+2$, $j=\lceil(\log_2 N)/21\rceil\ge15$, I15 bounds $E$. Adding bases can raise $R_0$ by exactly what it saves in $E$. We lack the combined bound.
+
+\parhead{What would force a gap at most 154?} If all late gaps exceed 154, two prime hits among the 34 marks must occur at the endpoints. E17 forces more than 24.559608 millionths of the squared weight onto isolated pairs. The full square I12 costs over 224 times the budget. I21 lets us use the smooth approximation already in the proof. Multiply its maximum weight per retained start by the best count from I9, I11 and I13. We need at most 24.55698565 millionths on arbitrarily late intervals. I20 removes forbidden residues at 24 primes. Its gain applies to the leading term alone. The calculator includes the cost at each interval boundary. The weighted inequality remains open.
+
+\parhead{Other inputs.} Brun's constant sums both reciprocals of every twin pair. We bound the mean center in each of 3,960,007 blocks of Chaffin's data~\refid{4} and subtract the part already covered by~\refid{2}. E2 uses its tail $0.2344526767$. In E26--E28, $P_A$ counts composites $n\le x$ with $A^n\equiv A\bmod n$, $C$ counts Carmichael numbers~\refid{15}\refid{18}, $Y=\log x$, $u=\log Y$, $v=\log u\ge4096$, $s=v+\log(v/1024)-1/4$. I17 divides the number of false pairs passing the base-2 screen by $N$. In I18, each of $E$ screening errors costs at most $D$.
+
+\linehead{References and verification}
+\noindent Lean checks the deductions from explicit inputs. The separate appendix gives the analytic arguments, external data, full bibliography and proof listings. Select a reference below to open its source.
+\par\medskip
+{\fontsize{9.6}{12.4}\selectfont
+\noindent\begin{minipage}[t]{.491\linewidth}\raggedright
+\lit{1}{https://github.com/teorth/optimizationproblems/pull/988}{D. Wright, Brun lower certificate, PR 988 (2026).}
+\lit{2}{https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_81a_v2}{N. Tiruviluamala, $C_{81a}$, v2 (2026), certificate.}
+\lit{3}{https://doi.org/10.5281/zenodo.24434237}{Y. Sergaev, Brun bounds, Zenodo 24434237.}
+\lit{4}{https://benchaffin.com/prime-races/prime-races.html}{B. Chaffin, \textit{Prime races}, corrected data (2026).}
+\lit{5}{https://hexagonmath.org/pdf/2612.03065}{Z. Song and S. Yue, Hexagon 2612.03065, §3.}
+\lit{6}{https://hexagonmath.org/pdf/2612.03963v1}{A. Ahmad, Hexagon 2612.03963, Thms. 1--3.}
+\lit{7}{https://hexagonmath.org/pdf/2612.00999v2}{Q. Ju, Hexagon 2612.00999v2, Thm. 1.6.}
+\lit{8}{https://doi.org/10.5281/zenodo.25366118}{K. W. Zhu, Zenodo 25366118, §6.}
+\lit{9}{https://doi.org/10.5281/zenodo.24545780}{K. Ibarra, Zenodo 24545780, §§7--10.}
+\end{minipage}\hfill\begin{minipage}[t]{.491\linewidth}\raggedright
+\lit{10}{https://doi.org/10.5281/zenodo.24690767}{W. Zhu, Zenodo 24690767, §§10.2--10.3.}
+\lit{11}{https://arxiv.org/abs/2611.40082}{Pineda Montoya et al., arXiv 2611.40082.}
+\lit{12}{https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/NumberTheory/Prime/GoldbachTwin.lean}{Google DeepMind, PaperLib, \textit{GoldbachTwin}.}
+\lit{13}{https://math.dartmouth.edu/~carlp/PDF/paper32.pdf}{C. Pomerance, \textit{Math. Comp.} 37 (1981), 587--593.}
+\lit{14}{https://doi.org/10.4064/aa250411-9-10}{S. Li and C. Pomerance, \textit{Acta Arith.} 222 (2026).}
+\lit{15}{https://github.com/JENW1N/erdos1057-lean}{J. Kohlmeyer et al., Erd\H{o}s 1057, fd7bc2ca.}
+\lit{16}{https://hexagonmath.org/pdf/2610.00419v2}{A. Kapila, Hexagon 2610.00419v2, §8.}
+\lit{17}{https://doi.org/10.5281/zenodo.24591257}{L. Wei, Zenodo 24591257, v1.0.4.}
+\lit{18}{https://arxiv.org/abs/2612.25606v1}{A. Granville with Claude, arXiv 2612.25606.}
+\end{minipage}\par}
+\end{document}

@@ -1,0 +1,996 @@
+{
+  "coverage": [
+    {
+      "id": "E1",
+      "label": "Finite lower bound on $B$ \\refid{1}",
+      "comparison": "$1.841801696727904$",
+      "result": "\\go{calculator/RightObserved}{$1.84180170074071$}\\newline\\go{calculator/RightObserved}{$1.84180170532689$}",
+      "change": "$+4.01\\cdot10^{-9}$\\newline$+8.60\\cdot10^{-9}$",
+      "links": [
+        [
+          "shares",
+          "E4"
+        ]
+      ],
+      "proof": "calculator/RightObserved",
+      "proofs": [
+        "calculator/RightObserved",
+        "calculator/RightObserved"
+      ],
+      "calculation": "reciprocal sums / counts",
+      "status": "Data"
+    },
+    {
+      "id": "E2",
+      "label": "Upper bound on $B$ \\refid{2}",
+      "comparison": "$2.0760415264$",
+      "result": "\\go{calculator/BrunWithoutWeights}{$2.07599605616941$}\\newline\\go{calculator/BrunWithoutWeights}{$2.07599605158322$}",
+      "change": "$-.00004547023059$\\newline$-.00004547481678$",
+      "links": [
+        [
+          "uses",
+          "E3"
+        ]
+      ],
+      "proof": "calculator/BrunWithoutWeights",
+      "proofs": [
+        "calculator/BrunWithoutWeights",
+        "calculator/BrunWithoutWeights"
+      ],
+      "calculation": "reciprocal sums / counts",
+      "status": "If"
+    },
+    {
+      "id": "E3",
+      "label": "Finite complement \\refid{35}",
+      "comparison": "$1.84158884968$",
+      "result": "\\go{calculator/DirectCredit}{$1.84155896095$}",
+      "change": "$-.00002988873$",
+      "links": [
+        [
+          "feeds",
+          "E2"
+        ]
+      ],
+      "proof": "calculator/DirectCredit",
+      "proofs": [
+        "calculator/DirectCredit"
+      ],
+      "calculation": "reciprocal sums / counts",
+      "status": "Data"
+    },
+    {
+      "id": "E4",
+      "label": "Width at $10^{19}$ \\refid{3}",
+      "comparison": "$1.50005\\cdot10^{-5}$",
+      "result": "\\go{BrunWidth}{$3.15349\\cdot10^{-8}$}",
+      "change": "$475.68$ times narrower",
+      "links": [
+        [
+          "shares",
+          "E1"
+        ],
+        [
+          "shares",
+          "E3"
+        ]
+      ],
+      "proof": "src/BrunWidth",
+      "proofs": [
+        "src/BrunWidth"
+      ],
+      "calculation": "reciprocal sums / counts",
+      "status": "Data"
+    },
+    {
+      "id": "E5",
+      "label": "Pairs to $10^{19}$ \\refid{4}",
+      "comparison": "$7237518093734545$",
+      "result": "\\go{brun/Check}{$7237518093734545$}",
+      "change": "$0$ pairs",
+      "links": [
+        [
+          "shares",
+          "E4"
+        ]
+      ],
+      "proof": "src/brun/Check",
+      "proofs": [
+        "src/brun/Check"
+      ],
+      "calculation": "reciprocal sums / counts",
+      "status": "Data"
+    },
+    {
+      "id": "E6",
+      "label": "Recurring gap \\refid{5}",
+      "comparison": "$\\le156$",
+      "result": "\\go{Gap156}{$\\le156$}",
+      "change": "$0$",
+      "links": [
+        [
+          "shares",
+          "E17"
+        ]
+      ],
+      "proof": "src/Gap156",
+      "proofs": [
+        "src/Gap156"
+      ],
+      "calculation": "tuple input",
+      "status": "No"
+    },
+    {
+      "id": "E7",
+      "label": "$A(34)$, $A(38)$, $A(50)$ \\refid{6}, \\refid{26}",
+      "comparison": "$187^*,211,295$",
+      "result": "\\go{calculator/SingleBaseline}{$181$}, \\go{calculator/Selection38}{$207$}, \\go{calculator/Weighted50}{$291$}",
+      "change": "$-6^*,-4,-4$",
+      "links": [
+        [
+          "feeds",
+          "E8"
+        ],
+        [
+          "feeds",
+          "E10"
+        ]
+      ],
+      "proof": "calculator/SingleBaseline",
+      "proofs": [
+        "calculator/SingleBaseline",
+        "calculator/Selection38",
+        "calculator/Weighted50"
+      ],
+      "calculation": "frequent large preceding gaps",
+      "status": "Better"
+    },
+    {
+      "id": "E8",
+      "label": "Sizes to $10^6$ \\refid{6}, \\refid{49}",
+      "comparison": "$3{,}401$ in $P_-$",
+      "result": "\\go{calculator/recurrence/Certified}{$3{,}509$ (50)}\\newline\\go{calculator/LastRows}{$5{,}596$ (34)}",
+      "change": "$+108$\\newline$+2{,}195$",
+      "links": [
+        [
+          "uses",
+          "E7"
+        ],
+        [
+          "uses",
+          "E10"
+        ]
+      ],
+      "proof": "calculator/recurrence/Certified",
+      "proofs": [
+        "calculator/recurrence/Certified",
+        "calculator/TriadResult",
+        "calculator/PairBudget",
+        "calculator/WindowSurplus",
+        "calculator/LastRows"
+      ],
+      "calculation": "distinct sizes immediately after arbitrarily long gaps",
+      "status": "Lean (50), cited (34)"
+    },
+    {
+      "id": "E9",
+      "label": "Multiple of $6a$ \\refid{6}",
+      "comparison": "$d\\le510a$",
+      "result": "\\go{calculator/recurrence/SixGrid}{$d\\le510a$ (50)}\\newline\\go{calculator/OneProgression}{$d\\le324a$ (34)}",
+      "change": "$0$\\newline$-186a$",
+      "links": [
+        [
+          "shares",
+          "E8"
+        ]
+      ],
+      "proof": "calculator/recurrence/SixGrid",
+      "proofs": [
+        "calculator/recurrence/SixGrid",
+        "calculator/OneProgression",
+        "calculator/WindowSurplus"
+      ],
+      "calculation": "a gap divisible by 6a immediately after arbitrarily long gaps",
+      "status": "Lean (50), cited (34)"
+    },
+    {
+      "id": "E10",
+      "label": "Previous gap \\refid{6}",
+      "comparison": "Unbounded",
+      "result": "\\go{calculator/FullThreshold}{$>c\\log x$}",
+      "change": "$bx/\\log^{34}x$ triples",
+      "links": [
+        [
+          "feeds",
+          "E8"
+        ],
+        [
+          "feeds",
+          "E9"
+        ]
+      ],
+      "proof": "calculator/FullThreshold",
+      "proofs": [
+        "calculator/FullThreshold"
+      ],
+      "calculation": "frequent large preceding gaps",
+      "status": "If"
+    },
+    {
+      "id": "E11",
+      "label": "31-smooth $d$~\\refid{7}",
+      "comparison": "$d\\le3{,}240$",
+      "result": "\\go{calculator/DifferenceRows}{$d\\le2{,}880$}",
+      "change": "$-360$",
+      "links": [
+        [
+          "shares",
+          "I1"
+        ]
+      ],
+      "proof": "calculator/DifferenceRows",
+      "proofs": [
+        "calculator/DifferenceRows"
+      ],
+      "calculation": "smooth differences",
+      "status": "Cited"
+    },
+    {
+      "id": "E12",
+      "label": "37-smooth $d$~\\refid{7}",
+      "comparison": "$d\\le3{,}240$",
+      "result": "\\go{calculator/DifferenceRows}{$d\\le1{,}320$}",
+      "change": "$-1{,}920$",
+      "links": [
+        [
+          "shares",
+          "I1"
+        ]
+      ],
+      "proof": "calculator/DifferenceRows",
+      "proofs": [
+        "calculator/DifferenceRows"
+      ],
+      "calculation": "smooth differences",
+      "status": "Cited"
+    },
+    {
+      "id": "E13",
+      "label": "41-smooth $d$~\\refid{7}",
+      "comparison": "$d\\le3{,}240$",
+      "result": "\\go{calculator/DifferenceRows}{$d\\le1{,}080$}",
+      "change": "$-2{,}160$",
+      "links": [
+        [
+          "shares",
+          "I1"
+        ]
+      ],
+      "proof": "calculator/DifferenceRows",
+      "proofs": [
+        "calculator/DifferenceRows"
+      ],
+      "calculation": "smooth differences",
+      "status": "Cited"
+    },
+    {
+      "id": "E14",
+      "label": "43-smooth $d$~\\refid{7}",
+      "comparison": "$d\\le3{,}240$",
+      "result": "\\go{calculator/DifferenceRows}{$d\\le456$}",
+      "change": "$-2{,}784$",
+      "links": [
+        [
+          "shares",
+          "I1"
+        ]
+      ],
+      "proof": "calculator/DifferenceRows",
+      "proofs": [
+        "calculator/DifferenceRows"
+      ],
+      "calculation": "smooth differences",
+      "status": "Cited"
+    },
+    {
+      "id": "E15",
+      "label": "47-smooth $d$~\\refid{7}",
+      "comparison": "$d\\le3{,}240$",
+      "result": "\\go{calculator/DifferenceRows}{$d\\le336$}",
+      "change": "$-2{,}904$",
+      "links": [
+        [
+          "shares",
+          "I1"
+        ]
+      ],
+      "proof": "calculator/DifferenceRows",
+      "proofs": [
+        "calculator/DifferenceRows"
+      ],
+      "calculation": "smooth differences",
+      "status": "Cited"
+    },
+    {
+      "id": "E16",
+      "label": "Original trial~\\refid{5}",
+      "comparison": "$6.605$ ppm",
+      "result": "\\go{calculator/RootScores}{$26.01468994$ ppm}",
+      "change": "$+19.40968994$ ppm",
+      "links": [
+        [
+          "feeds",
+          "E8"
+        ],
+        [
+          "feeds",
+          "E18"
+        ]
+      ],
+      "proof": "calculator/RootScores",
+      "proofs": [
+        "calculator/RootScores"
+      ],
+      "calculation": "original matrix",
+      "status": "If"
+    },
+    {
+      "id": "E17",
+      "label": "Revised trial~\\refid{5}",
+      "comparison": "$6.605$ ppm",
+      "result": "\\go{calculator/RootScores}{$26.05122716$ ppm}",
+      "change": "$+19.44622716$ ppm",
+      "links": [
+        [
+          "feeds",
+          "E10"
+        ],
+        [
+          "feeds",
+          "I10"
+        ]
+      ],
+      "proof": "calculator/RootScores",
+      "proofs": [
+        "calculator/RootScores"
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "status": "If"
+    },
+    {
+      "id": "E18",
+      "label": "Loss fraction~\\refid{5}",
+      "comparison": "$<.9999919$",
+      "result": "\\go{calculator/RootScores}{$<.99996808629$}",
+      "change": "$-.00002381371$",
+      "links": [
+        [
+          "uses",
+          "E16"
+        ]
+      ],
+      "proof": "calculator/RootScores",
+      "proofs": [
+        "calculator/RootScores"
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "status": "If"
+    },
+    {
+      "id": "E19",
+      "label": "Outer sum \\refid{8}",
+      "comparison": "Prime marks",
+      "result": "\\go{ShiftMarks}{Odd marks}",
+      "change": "Absolute errors required",
+      "links": [],
+      "proof": "src/ShiftMarks",
+      "proofs": [
+        "src/ShiftMarks"
+      ],
+      "calculation": "marked progressions",
+      "status": "No"
+    },
+    {
+      "id": "E20",
+      "label": "Twin cap \\refid{9}",
+      "comparison": "$3.187026454$",
+      "result": "\\go{calculator/GroupBudget}{$3.185724292952299$}\\newline\\go{calculator/GroupTransfer}{$3.185136280952299$}",
+      "change": "$-.001302161048$\\newline$-.001890173048$",
+      "links": [
+        [
+          "feeds",
+          "I14"
+        ]
+      ],
+      "proof": "calculator/GroupBudget",
+      "proofs": [
+        "calculator/GroupBudget",
+        "calculator/GroupTransfer"
+      ],
+      "calculation": "population and cutoffs",
+      "status": "If"
+    },
+    {
+      "id": "E21",
+      "label": "At most two factors \\refid{10}",
+      "comparison": "$1.2820398166$",
+      "result": "\\go{calculator/SingleConclusion}{$1.288202979676815$}\\newline\\go{calculator/CancelResult}{$1.288597718360015$}",
+      "change": "$+.006163163076$\\newline$+.006557901760$",
+      "links": [
+        [
+          "feeds",
+          "E22"
+        ],
+        [
+          "feeds",
+          "E23"
+        ]
+      ],
+      "proof": "calculator/SingleConclusion",
+      "proofs": [
+        "calculator/SingleConclusion",
+        "calculator/CancelResult"
+      ],
+      "calculation": "population and cutoffs",
+      "status": "If"
+    },
+    {
+      "id": "E22",
+      "label": "$b=.75$ \\refid{10}",
+      "comparison": "$.350959440$",
+      "result": "\\go{calculator/SingleConclusion}{$.353038660935258$}\\newline\\go{calculator/CancelResult}{$.353433399618458$}",
+      "change": "$+.002079220935$\\newline$+.002473959618$",
+      "links": [
+        [
+          "feeds",
+          "I14"
+        ]
+      ],
+      "proof": "calculator/SingleConclusion",
+      "proofs": [
+        "calculator/SingleConclusion",
+        "calculator/CancelResult"
+      ],
+      "calculation": "population and cutoffs",
+      "status": "If"
+    },
+    {
+      "id": "E23",
+      "label": "$b=.6744$ \\refid{10}",
+      "comparison": "$.007082942$",
+      "result": "\\go{calculator/SingleConclusion}{$.007653837892488$}\\newline\\go{calculator/CancelResult}{$.008048576575688$}",
+      "change": "$+.000570895892$\\newline$+.000965634575$",
+      "links": [
+        [
+          "uses",
+          "E21"
+        ]
+      ],
+      "proof": "calculator/SingleConclusion",
+      "proofs": [
+        "calculator/SingleConclusion",
+        "calculator/CancelResult"
+      ],
+      "calculation": "population and cutoffs",
+      "status": "If"
+    },
+    {
+      "id": "E24",
+      "label": "Bases 2, 3 \\refid{11}",
+      "comparison": "$O(N^{2/3})$",
+      "result": "\\go{PartnerQuarter}{$O(N^{13/21}/\\log N)$}",
+      "change": "Restricted set",
+      "links": [
+        [
+          "uses",
+          "I15"
+        ]
+      ],
+      "proof": "src/PartnerQuarter",
+      "proofs": [
+        "src/PartnerQuarter"
+      ],
+      "calculation": "restricted products",
+      "status": "No"
+    },
+    {
+      "id": "E25",
+      "label": "Twin primes \\refid{12}",
+      "comparison": "Open",
+      "result": "\\go{calculator/SignedWindow}{Open}",
+      "change": "No conclusion",
+      "links": [
+        [
+          "shares",
+          "I14"
+        ]
+      ],
+      "proof": "calculator/SignedWindow",
+      "proofs": [
+        "calculator/SignedWindow"
+      ],
+      "calculation": "terminal conjecture",
+      "status": "No"
+    },
+    {
+      "id": "E26",
+      "label": "Base two \\refid{14}",
+      "comparison": "$x^{1-v/(2u)}$",
+      "result": "\\go{calculator/FermatColumns}{$\\frac{x^{1-s/(2u)}}{25Y^2}$}",
+      "change": "$\\div(25Y^2 x^{\\frac{s-v}{2u}})$",
+      "links": [
+        [
+          "shares",
+          "E27"
+        ]
+      ],
+      "proof": "calculator/FermatColumns",
+      "proofs": [
+        "calculator/FermatColumns"
+      ],
+      "calculation": "uniform errors",
+      "status": "Better"
+    },
+    {
+      "id": "E27",
+      "label": "Allowed bases \\refid{14}",
+      "comparison": "$2\\le A\\le x$",
+      "result": "\\go{calculator/FermatColumns}{$2\\le A\\le e^{Y^2/400}$}",
+      "change": "$\\log A$ cap $\\times Y/400$",
+      "links": [
+        [
+          "shares",
+          "E26"
+        ]
+      ],
+      "proof": "calculator/FermatColumns",
+      "proofs": [
+        "calculator/FermatColumns"
+      ],
+      "calculation": "uniform errors",
+      "status": "Better"
+    },
+    {
+      "id": "E28",
+      "label": "Base-two growth \\refid{15}",
+      "comparison": "$C(x)=x^{1-o(1)}$",
+      "result": "\\go{CarmichaelGate}{$P_2(x)=x^{1-o(1)}$}",
+      "change": "By inclusion",
+      "links": [
+        [
+          "shares",
+          "E26"
+        ]
+      ],
+      "proof": "src/CarmichaelGate",
+      "proofs": [
+        "src/CarmichaelGate"
+      ],
+      "calculation": "obstruction for unrestricted errors",
+      "status": "No"
+    },
+    {
+      "id": "I1",
+      "label": "Mark pairs equal mod 31",
+      "comparison": "$\\ge3$ of 561",
+      "result": "\\go{GapResidueLimit}{$\\ge4$ of 561}",
+      "change": "$+1$",
+      "links": [
+        [
+          "shares",
+          "E11"
+        ]
+      ],
+      "proof": "src/GapResidueLimit",
+      "proofs": [
+        "src/GapResidueLimit"
+      ],
+      "calculation": "residue obstruction",
+      "status": "Internal"
+    },
+    {
+      "id": "I2",
+      "label": "Recurring gap sizes to 208",
+      "comparison": "$\\ge1$",
+      "result": "\\go{GapSix}{$\\ge6$}",
+      "change": "$+5$",
+      "links": [
+        [
+          "feeds",
+          "I4"
+        ]
+      ],
+      "proof": "src/GapSix",
+      "proofs": [
+        "src/GapSix"
+      ],
+      "calculation": "gap sizes and residues",
+      "status": "Internal"
+    },
+    {
+      "id": "I3",
+      "label": "Starts of 156 modulo 73",
+      "comparison": "$\\ge1$ class",
+      "result": "\\go{GapAllClasses}{all 71 classes}",
+      "change": "$+70$",
+      "links": [
+        [
+          "shares",
+          "I5"
+        ]
+      ],
+      "proof": "src/GapAllClasses",
+      "proofs": [
+        "src/GapAllClasses"
+      ],
+      "calculation": "gap sizes and residues",
+      "status": "Internal"
+    },
+    {
+      "id": "I4",
+      "label": "Recurring gap sizes to $10^6$",
+      "comparison": "$\\ge6{,}414$",
+      "result": "\\go{GapBlockCount}{$\\ge14{,}286$}",
+      "change": "$+7{,}872$",
+      "links": [
+        [
+          "uses",
+          "I2"
+        ]
+      ],
+      "proof": "src/GapBlockCount",
+      "proofs": [
+        "src/GapBlockCount"
+      ],
+      "calculation": "gap sizes and residues",
+      "status": "Internal"
+    },
+    {
+      "id": "I5",
+      "label": "Starts of 156 by residue",
+      "comparison": "$1{,}836$ mod $31\\#$",
+      "result": "\\go{GapEndAssembly}{$75{,}276$ mod $Q$}",
+      "change": "$+73{,}440$",
+      "links": [
+        [
+          "feeds",
+          "I7"
+        ]
+      ],
+      "proof": "src/GapEndAssembly",
+      "proofs": [
+        "src/GapEndAssembly"
+      ],
+      "calculation": "gap sizes and residues",
+      "status": "Internal"
+    },
+    {
+      "id": "I6",
+      "label": "Block and residue labels",
+      "comparison": "$\\ge249{,}951$",
+      "result": "\\go{GapBlockLabels}{$\\ge591{,}387{,}840$}",
+      "change": "$+591{,}137{,}889$",
+      "links": [
+        [
+          "feeds",
+          "I7"
+        ],
+        [
+          "feeds",
+          "I8"
+        ]
+      ],
+      "proof": "src/GapBlockLabels",
+      "proofs": [
+        "src/GapBlockLabels"
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "status": "Internal"
+    },
+    {
+      "id": "I7",
+      "label": "Starts with $g_n\\le10^6$",
+      "comparison": "$\\ge325{,}231$",
+      "result": "\\go{GapMatched}{$\\ge591{,}463{,}116$}",
+      "change": "$+591{,}137{,}885$",
+      "links": [
+        [
+          "feeds",
+          "I9"
+        ]
+      ],
+      "proof": "src/GapMatched",
+      "proofs": [
+        "src/GapMatched"
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "status": "Internal"
+    },
+    {
+      "id": "I8",
+      "label": "Starts with $g_n>10^6$",
+      "comparison": "$\\ge5{,}555$",
+      "result": "\\go{GapMatched}{$\\ge591{,}387{,}840$}",
+      "change": "$+591{,}382{,}285$",
+      "links": [
+        [
+          "feeds",
+          "I9"
+        ]
+      ],
+      "proof": "src/GapMatched",
+      "proofs": [
+        "src/GapMatched"
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "status": "Internal"
+    },
+    {
+      "id": "I9",
+      "label": "Excluded starts per class",
+      "comparison": "$330{,}785$",
+      "result": "\\go{GapRightFlow}{$1{,}182{,}850{,}955$}",
+      "change": "$+1{,}182{,}520{,}170$",
+      "links": [
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "proof": "src/GapRightFlow",
+      "proofs": [
+        "src/GapRightFlow"
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "status": "Internal"
+    },
+    {
+      "id": "I10",
+      "label": "Required pair weight in ppm",
+      "comparison": "$>6.227816$",
+      "result": "\\go{calculator/ScoreProof}{$>24.55973$}",
+      "change": "$3.944$ times larger",
+      "links": [
+        [
+          "feeds",
+          "I12"
+        ],
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "proof": "calculator/ScoreProof",
+      "proofs": [
+        "calculator/ScoreProof"
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "status": "Internal"
+    },
+    {
+      "id": "I11",
+      "label": "Isolated starts, $R\\ge156$",
+      "comparison": "$\\le x$",
+      "result": "\\go{GapFlankJoint}{$\\le 1+\\lfloor\\frac{x-1}{157+R}\\rfloor$}",
+      "change": "spacing $157+R$",
+      "links": [
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "proof": "src/GapFlankJoint",
+      "proofs": [
+        "src/GapFlankJoint"
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "status": "Internal"
+    },
+    {
+      "id": "I12",
+      "label": "Auxiliary square in ppm~\\refid{16}",
+      "comparison": "budget $24.55973$",
+      "result": "\\go{GapTraceCost}{cost $>5{,}502.96253$}",
+      "change": "$>224\\times$ too high",
+      "links": [
+        [
+          "uses",
+          "I10"
+        ]
+      ],
+      "proof": "src/GapTraceCost",
+      "proofs": [
+        "src/GapTraceCost"
+      ],
+      "calculation": "obstruction for one comparison",
+      "status": "Internal"
+    },
+    {
+      "id": "I13",
+      "label": "Sifted starts in one class",
+      "comparison": "$O(x/\\log x)$",
+      "result": "\\go{GapMarkedJoint}{$O(x/\\log^{34}x)$}",
+      "change": "$33$ log powers",
+      "links": [
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "proof": "src/GapMarkedJoint",
+      "proofs": [
+        "src/GapMarkedJoint"
+      ],
+      "calculation": "one class after sieving the marked positions",
+      "status": "Internal"
+    },
+    {
+      "id": "I14",
+      "label": "First multiplier of $y$",
+      "comparison": "$10$",
+      "result": "\\go{calculator/CancelWindow}{$10$}",
+      "change": "9 steps to 9",
+      "links": [
+        [
+          "uses",
+          "E20"
+        ],
+        [
+          "uses",
+          "E22"
+        ]
+      ],
+      "proof": "calculator/CancelWindow",
+      "proofs": [
+        "calculator/CancelWindow"
+      ],
+      "calculation": "population and cutoffs",
+      "status": "Internal"
+    },
+    {
+      "id": "I15",
+      "label": "Two-base error bound",
+      "comparison": "$26\\cdot2^{13j}/(4j)$",
+      "result": "\\go{PartnerQuarter}{$5\\cdot2^{13j}/(16j)$}",
+      "change": "$20.8$ times smaller",
+      "links": [
+        [
+          "feeds",
+          "E24"
+        ]
+      ],
+      "proof": "src/PartnerQuarter",
+      "proofs": [
+        "src/PartnerQuarter"
+      ],
+      "calculation": "test menus",
+      "status": "Internal"
+    },
+    {
+      "id": "I16",
+      "label": "Growing base list",
+      "comparison": "$O(N^{13/21}/\\log N)$",
+      "result": "\\go{PartnerDense}{$O(N^{3/7}\\log\\log N)$}",
+      "change": "$-4/21$ in power",
+      "links": [
+        [
+          "conditional",
+          "E25"
+        ]
+      ],
+      "proof": "src/PartnerDense",
+      "proofs": [
+        "src/PartnerDense"
+      ],
+      "calculation": "test menus",
+      "status": "Internal"
+    },
+    {
+      "id": "I17",
+      "label": "Error rate at $N=2^{4096}$",
+      "comparison": "$6/2^{42}$",
+      "result": "\\go{GapTransfer64}{$4/(5\\cdot2^{64})$}",
+      "change": "$\\div31{,}457{,}280$",
+      "links": [
+        [
+          "conditional",
+          "I10"
+        ]
+      ],
+      "proof": "src/GapTransfer64",
+      "proofs": [
+        "src/GapTransfer64"
+      ],
+      "calculation": "finite errors",
+      "status": "Internal"
+    },
+    {
+      "id": "I18",
+      "label": "Error cost in disjoint windows",
+      "comparison": "$157ED$",
+      "result": "\\go{GapPacked}{$ED$}",
+      "change": "$\\div157$",
+      "links": [
+        [
+          "conditional",
+          "I10"
+        ]
+      ],
+      "proof": "src/GapPacked",
+      "proofs": [
+        "src/GapPacked"
+      ],
+      "calculation": "finite errors",
+      "status": "Internal"
+    },
+    {
+      "id": "I19",
+      "label": "Copies of each label",
+      "comparison": "$1$",
+      "result": "\\go{GapLabelCopies}{any fixed $K\\ge1$}",
+      "change": "$\\times K$",
+      "links": [
+        [
+          "feeds",
+          "I7"
+        ],
+        [
+          "feeds",
+          "I8"
+        ]
+      ],
+      "proof": "src/GapLabelCopies",
+      "proofs": [
+        "src/GapLabelCopies"
+      ],
+      "calculation": "repeated occupancy",
+      "status": "Internal"
+    },
+    {
+      "id": "I20",
+      "label": "Leading term in I13",
+      "comparison": "$1$",
+      "result": "\\go{GapWheelJoint}{$<1/1{,}150{,}392$}",
+      "change": "$24$ primes",
+      "links": [
+        [
+          "feeds",
+          "I13"
+        ]
+      ],
+      "proof": "src/GapWheelJoint",
+      "proofs": [
+        "src/GapWheelJoint"
+      ],
+      "calculation": "small-prime wheel",
+      "status": "Internal"
+    },
+    {
+      "id": "I21",
+      "label": "Cap times count",
+      "comparison": "All survivors",
+      "result": "\\go{calculator/LiveCap}{$>24.55710854$ ppm}",
+      "change": "Forced cost",
+      "links": [
+        [
+          "uses",
+          "I9"
+        ],
+        [
+          "uses",
+          "I11"
+        ],
+        [
+          "uses",
+          "I13"
+        ]
+      ],
+      "proof": "calculator/LiveCap",
+      "proofs": [
+        "calculator/LiveCap"
+      ],
+      "calculation": "combined smooth price",
+      "status": "Internal"
+    }
+  ]
+}

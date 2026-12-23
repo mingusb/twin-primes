@@ -1,0 +1,95 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.72in,right=.72in,top=.62in,bottom=.56in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,lmodern,mathpazo,booktabs,microtype,xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={When does a score of zero guarantee twin primes?},pdfauthor={Brian Mingus}}
+\definecolor{jade}{HTML}{00655B}\definecolor{ink}{HTML}{112339}
+\definecolor{wash}{HTML}{EDF6F3}\definecolor{muted}{HTML}{435766}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\newcommand{\sectionline}[1]{\par\vskip 5pt{\large\bfseries\color{jade}#1\par}\nobreak}
+\begin{document}\color{ink}
+{\sffamily\bfseries\color{jade}\setlength{\fboxsep}{4pt}%
+\href{https://mingusb.github.io/twin-primes/?score=moving\#momentQuartic}{\colorbox{jade}{\color{white}\strut\enspace Live calculator\,$\nearrow$\enspace}}\hspace{5pt}%
+\href{https://github.com/mingusb/twin-primes}{\colorbox{wash}{\color{jade}\strut\enspace GitHub repository\,$\nearrow$\enspace}}%
+\hfill{\footnotesize BRIAN MINGUS\ \ / \ \ COGNATORY, LLC\ \ / \ \ 22 DEC 2026}}\par
+\vskip 4pt
+{\fontsize{22}{26}\selectfont When does a score of zero guarantee twin primes?\par}
+\vskip 3pt
+Twin primes are primes two apart, like $2381$ and $2383$. My test gives $(2399,2401)$ the same
+score even though $2401=7^4$. Can I use this test to prove there are infinitely many twin primes?
+
+\sectionline{Is the sum zero or positive for arbitrarily large $X$?}
+Pick an integer $X\ge 4$. For each prime $p$ with $X<p\le 2X$, factor $p+2$ and count repeats.
+Use the \emph{first} line that applies and add the scores. Here $\ln$ is the natural logarithm.
+\par\vskip 5pt
+{\setlength{\fboxsep}{10pt}%
+\colorbox{wash}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\centering
+{\fontsize{11.7}{15}\selectfont$\displaystyle
+\sum_{\substack{X<p\le 2X\\ p\ \mathrm{prime}}}
+\left\{\begin{array}{r@{\qquad}l}
+0 &
+ \text{if }p+2\text{ has a prime factor at most }(2X+2)^{\textstyle 1/(4+1/\sqrt[4]{\ln X})}
+ \\[12pt]
+ 1-\dfrac{0.0556}{\sqrt{\ln X}} &
+ \text{otherwise, for one or four prime factors of }p+2
+ \\[12pt]
+ -\dfrac{0.0556}{\sqrt{\ln X}} &
+ \text{otherwise, for two or three prime factors of }p+2
+\end{array}\right.
+\quad{\color{jade}\overset{\boldsymbol{?}}{\ge}\ 0}
+$}
+\end{minipage}}}\par
+\vskip 5pt
+Five prime factors above the cutoff would multiply to more than $2X+2$, so four is the limit.
+
+\sectionline{How can a composite earn a point?}
+Take $X=2000$. The cutoff is about $6.0634$. All four prime factors of $2401$ exceed it, so
+the pair earns a point. I deduct about $0.02017$ for each pair I keep. Here are four terms.
+\par\vskip 2pt
+{\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrlr@{}}
+\toprule
+\textbf{Prime $p$} & \textbf{Number $p+2$} & \textbf{What I counted} & \textbf{Score (rounded)}\\
+\midrule
+$2381$ & $2383$ & Prime. The pair earns a point. & $+0.97983$\\
+$2393$ & $2395=5\times479$ & The factor 5 falls below the cutoff. & $0$\\
+$2399$ & $2401=7^4$ & Four factors also earn a point. & $+0.97983$\\
+$2411$ & $2413=19\times127$ & Two factors. Only the deduction applies. & $-0.02017$\\
+\bottomrule
+\end{tabular*}}\par
+
+\sectionline{Why would zero be enough?}
+I proved in Lean that for all sufficiently large $X$ the deductions \emph{more than cancel} all points
+earned by composites. Even a total of zero requires a twin pair. I used $0.0556$ because
+the proof works with any coefficient strictly above $0.05556$.
+
+\textbf{What remains open.} I have yet to prove that the sum is zero or positive for arbitrarily
+large $X$. That would let me start beyond any proposed last pair of twin primes and find
+another.
+
+\sectionline{How many points could composites earn?}
+Change the cutoff in the first line and count points before deductions. For each row I kept
+the same pairs and lowered the ceiling on points from composites by accounting for the
+sizes of their prime factors. Both bounds hold for all sufficiently large $X$.
+\par\vskip 1pt
+{\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{Cutoff} & \textbf{Earlier ceiling} & \textbf{New ceiling} & \textbf{A rate that would suffice}\\
+\midrule
+$(2X+2)^{1/5}$ & $6.852\%$ & $\mathbf{3.71943\%}$ & $4\%$ \\
+$(2X+2)^{100/401}$ & $5.56988$ per million & $\mathbf{5.52836}$ per million & $6$ per million\\
+\bottomrule
+\end{tabular*}}\par
+{\small Rates are per pair kept. I have yet to prove that either trial rate holds arbitrarily far out.\par}
+
+\vfill
+{\color{muted}\hrule\vskip 5pt\footnotesize\raggedright
+Lean\quad \href{https://github.com/mingusb/twin-primes/blob/main/research/gap-two/ShapeEquation.lean}{\textcolor{jade}{\texttt{ShapeEquation.lean}}}\quad \texttt{below}\quad \texttt{from\_sum}\quad \texttt{four\_percent}\quad \texttt{six\_per\_million}
+\hfill\href{https://github.com/mingusb/twin-primes/blob/main/PrimeWindows-Research.pdf}{\textcolor{jade}{Full paper $\nearrow$}}\par
+\emph{A Calculator for Twin-Prime Bounds}, \S4.28.\quad
+\href{https://doi.org/10.4064/aa-11-2-217-240}{Jurkat and Richert (1965).}\quad
+\href{https://arxiv.org/abs/0705.1652}{Wu (2004).}\quad Prepared with OpenAI Codex.\par}
+\end{document}

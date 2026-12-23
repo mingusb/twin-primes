@@ -1,0 +1,35 @@
+% Common notation for the paper and both tables.
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\repo}{https://github.com/mingusb/twin-primes}
+\newcommand{\go}[2]{\href{\repo/blob/main/#1.lean}{#2}}
+\newcommand{\rowface}[1]{{\fontfamily{lmtt}\fontseries{b}\upshape\selectfont #1}}
+\newcommand{\rid}[1]{\leavevmode\hypertarget{#1}{\rowface{#1}}}
+\newcommand{\linkrow}[1]{\hyperlink{#1}{\rowface{#1}}}
+\newcommand{\toid}[1]{Feeds \linkrow{#1}}
+\newcommand{\fromid}[1]{Uses \linkrow{#1}}
+\newcommand{\ifid}[1]{If~\linkrow{#1}}
+\newcommand{\sameid}[1]{With~\linkrow{#1}}
+\newcommand{\refid}[1]{\cite{src#1}}
+\newcommand{\lit}[3]{\bibitem{src#1}\href{#2}{#3}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\Liou}{\lambda_{\mathrm L}}
+\newcommand{\twinC}{C_2}
+\newcommand{\Count}{\mathcal{T}}
+\newcommand{\dbar}{\overline d}
+\newcommand{\pbar}{\underline P}
+\newcommand{\Wp}{\mathcal W}
+\newcommand{\catrow}[2]{\addlinespace\multicolumn{#1}{@{}l}{\bfseries #2}\\}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{V}{>{\raggedright\arraybackslash}X}
+\newcommand{\tableface}{\footnotesize\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.17}}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lpf}{lpf}
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+
+\newcommand{\proofref}[1]{\unskip\nobreak\hspace{2pt}\href{\repo/blob/main/paper/PROOFS.md\##1}{\textsuperscript{\textsf{Lean}}}}

@@ -1,0 +1,175 @@
+{
+  "assumptions": [
+    "LocalScores",
+    "no recurring gap through 154"
+  ],
+  "cover": {
+    "shapes": 18,
+    "positions": 126,
+    "bundles": 21,
+    "residue_cases": 2431,
+    "fewest_valid_bundles": 1
+  },
+  "classes": [
+    {
+      "modulus": 30030,
+      "classes": 20,
+      "contributions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "modulus": 2192190,
+      "classes": 820,
+      "contributions": [
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41,
+        41
+      ]
+    },
+    {
+      "modulus": 200560490130,
+      "classes": 1836,
+      "contributions": [
+        120,
+        120,
+        50,
+        48,
+        96,
+        160,
+        144,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        144,
+        160,
+        96,
+        48,
+        50,
+        120,
+        120
+      ]
+    }
+  ],
+  "totals": [
+    {
+      "diameter": 208,
+      "old_sizes": 6,
+      "sizes": 6,
+      "old_joint73": 76,
+      "current_joint73": 76,
+      "by_modulus": {
+        "30030": 25,
+        "2192190": 825,
+        "200560490130": 1841
+      }
+    },
+    {
+      "diameter": 252,
+      "old_sizes": 6,
+      "sizes": 6,
+      "old_joint73": 76,
+      "current_joint73": 76,
+      "by_modulus": {
+        "30030": 25,
+        "2192190": 825,
+        "200560490130": 1841
+      }
+    },
+    {
+      "diameter": 461,
+      "old_sizes": 7,
+      "sizes": 7,
+      "old_joint73": 77,
+      "current_joint73": 77,
+      "by_modulus": {
+        "30030": 26,
+        "2192190": 826,
+        "200560490130": 1842
+      }
+    },
+    {
+      "diameter": 462,
+      "old_sizes": 7,
+      "sizes": 9,
+      "old_joint73": 77,
+      "current_joint73": 79,
+      "by_modulus": {
+        "30030": 28,
+        "2192190": 828,
+        "200560490130": 1844
+      }
+    },
+    {
+      "diameter": 1000,
+      "old_sizes": 11,
+      "sizes": 15,
+      "old_joint73": 81,
+      "current_joint73": 85,
+      "by_modulus": {
+        "30030": 34,
+        "2192190": 834,
+        "200560490130": 1850
+      }
+    },
+    {
+      "diameter": 1000000,
+      "old_sizes": 6414,
+      "sizes": 14286,
+      "old_joint73": 6484,
+      "current_joint73": 14356,
+      "by_modulus": {
+        "30030": 14305,
+        "2192190": 15105,
+        "200560490130": 16121
+      }
+    }
+  ],
+  "separate_trace_test": {
+    "trace_floor_exact": "12348647934801826508784573188303/2244000000000000000000000000000000",
+    "floor_per_million": "12348647934801826508784573188303/2244000000000000000000000000",
+    "multiples": [
+      883,
+      469
+    ]
+  }
+}

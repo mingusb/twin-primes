@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/mingusb/twin-primes",
+  "lean": "v4.38.0-rc2",
+  "mathlib": "3b556f815b813d7d43e156c4ffc2c07abb413ce0",
+  "declarations": 3570,
+  "kinds": {
+    "thm": 2782,
+    "def": 788
+  },
+  "modules": 652,
+  "declaration_lines": 39061,
+  "diagnostic_lines": 730,
+  "unique_links": 5559,
+  "line_difference": 39791,
+  "source_inventory": "https://github.com/mingusb/twin-primes/blob/2026-12-23/Lean/sources.tsv"
+}

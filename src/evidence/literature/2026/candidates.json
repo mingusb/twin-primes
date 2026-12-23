@@ -1,0 +1,5245 @@
+{
+ "note": "Broad matches for triage, including incidental mentions and false positives. No assertion of validity.",
+ "regex": "twin[- ]?prime|prime[- ]?gap|bounded gaps|polignac|gaps?.{0,20}primes|chen.{0,5}(?:theorem|sieve|weight|prime)|pseudoprime|maynard.{0,3}tao|brun.{0,3} constant|goldbach|prime[ -]pair|carmichael number|admissible .{0,5}tuple|selberg sieve|prime k.{1,2}tuple|song.{0,5}yue|shifted prime|well.{1,2}factorable|linear sieve|parity barrier|prime predecessor|arithmetic progressions to large moduli|ell[i]?ott.{1,3}halberstam",
+ "arxiv": [
+  {
+   "id": "2612.29402v1",
+   "title": "Arbitrarily long geometric progressions in the shifted primes",
+   "authors": [
+    "Florian K. Richter",
+    "Joni Teräväinen"
+   ],
+   "updated": "2026-12-17T18:53:28Z",
+   "published": "2026-12-17T18:53:28Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.29402v1",
+   "pdf": "https://arxiv.org/pdf/2612.29402v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.24952v2",
+   "title": "Arithmetic means and Dedekind zeta functions, I",
+   "authors": [
+    "Kaiqiang Zhang",
+    "Yuanguo Zeng",
+    "Yuyu Wang"
+   ],
+   "updated": "2026-12-17T15:43:20Z",
+   "published": "2026-12-15T17:35:46Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.24952v2",
+   "pdf": "https://arxiv.org/pdf/2612.24952v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.28585v1",
+   "title": "Correlated Factor Loadings in Short Panels: A Nonparametric Mundlak Approach",
+   "authors": [
+    "Georg Keilbar",
+    "Juan M. Rodriguez-Poo",
+    "Alexandra Soberon",
+    "Weining Wang"
+   ],
+   "updated": "2026-12-17T12:58:41Z",
+   "published": "2026-12-17T12:58:41Z",
+   "categories": [
+    "econ.EM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.28585v1",
+   "pdf": "https://arxiv.org/pdf/2612.28585v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.25932v1",
+   "title": "The Second Moment of Quadratic Dirichlet $L$-Functions of Prime Conductor",
+   "authors": [
+    "Jiacheng Li"
+   ],
+   "updated": "2026-12-16T05:26:32Z",
+   "published": "2026-12-16T05:26:32Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.25932v1",
+   "pdf": "https://arxiv.org/pdf/2612.25932v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.25640v1",
+   "title": "On the Proof of the Twin Prime Conjecture",
+   "authors": [
+    "Hamed Ebadi"
+   ],
+   "updated": "2026-12-15T23:51:20Z",
+   "published": "2026-12-15T23:51:20Z",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.25640v1",
+   "pdf": "https://arxiv.org/pdf/2612.25640v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.25606v1",
+   "title": "The number of Carmichael numbers up to $x$",
+   "authors": [
+    "Andrew Granville with Claude"
+   ],
+   "updated": "2026-12-15T23:15:48Z",
+   "published": "2026-12-15T23:15:48Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.25606v1",
+   "pdf": "https://arxiv.org/pdf/2612.25606v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.24886v1",
+   "title": "On the sum of a prime and a square-free number coprime to integers with at most five prime factors",
+   "authors": [
+    "Wilkie Hoare",
+    "Ethan Simpson Lee",
+    "Andrew Pearce-Crump"
+   ],
+   "updated": "2026-12-15T17:02:18Z",
+   "published": "2026-12-15T17:02:18Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.24886v1",
+   "pdf": "https://arxiv.org/pdf/2612.24886v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.24489v1",
+   "title": "Domain adaptation under label shift with unobserved target responses: a sieve density ratio weighting approach",
+   "authors": [
+    "Zichen Liu",
+    "Qihua Wang",
+    "Yuhang Han"
+   ],
+   "updated": "2026-12-15T13:44:14Z",
+   "published": "2026-12-15T13:44:14Z",
+   "categories": [
+    "stat.ME",
+    "math.ST"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.24489v1",
+   "pdf": "https://arxiv.org/pdf/2612.24489v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2101.00839v4",
+   "title": "The Maynard--Tao and Green--Tao theorems for affine curves over $\\mathbb F_q$",
+   "authors": [
+    "Wataru Kai"
+   ],
+   "updated": "2026-12-15T11:22:04Z",
+   "published": "2021-01-04T09:06:02Z",
+   "categories": [
+    "math.NT",
+    "math.AG",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2101.00839v4",
+   "pdf": "https://arxiv.org/pdf/2101.00839v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2309.06616v4",
+   "title": "On complex analytic solutions to Waring-type partial differential equations",
+   "authors": [
+    "Qi Han"
+   ],
+   "updated": "2026-12-15T03:19:56Z",
+   "published": "2023-09-12T22:14:57Z",
+   "categories": [
+    "math.CV",
+    "math.AP"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2309.06616v4",
+   "pdf": "https://arxiv.org/pdf/2309.06616v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2604.03347v3",
+   "title": "Multiple Gauss sums",
+   "authors": [
+    "Jianya Liu",
+    "Sizhe Xie"
+   ],
+   "updated": "2026-12-15T01:31:32Z",
+   "published": "2026-04-03T10:38:32Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2604.03347v3",
+   "pdf": "https://arxiv.org/pdf/2604.03347v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.02559v2",
+   "title": "The global 1+2 Goldbach conjecture",
+   "authors": [
+    "Nero Ziyu Li",
+    "Zihao Shen"
+   ],
+   "updated": "2026-12-14T11:15:46Z",
+   "published": "2026-12-01T18:46:45Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.02559v2",
+   "pdf": "https://arxiv.org/pdf/2612.02559v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.21708v1",
+   "title": "The quadratic Waring--Goldbach problem with Piatetski--Shapiro primes of mixed types",
+   "authors": [
+    "Kaijie Li",
+    "Feng Zhao"
+   ],
+   "updated": "2026-12-14T08:03:15Z",
+   "published": "2026-12-14T08:03:15Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.21708v1",
+   "pdf": "https://arxiv.org/pdf/2612.21708v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.21505v1",
+   "title": "Primitive Root Biases for Prime Pairs II: Density Formulas, Extreme Biases, and Singular Limiting Distributions",
+   "authors": [
+    "Stephan Ramon Garcia"
+   ],
+   "updated": "2026-12-14T05:13:06Z",
+   "published": "2026-12-14T05:13:06Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.21505v1",
+   "pdf": "https://arxiv.org/pdf/2612.21505v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.16798v2",
+   "title": "Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: Dipole energy, $\\mathrm{SL}_4$-monodromy, direct moment estimates, and conditional square-root cancellation",
+   "authors": [
+    "Hamed Ebadi"
+   ],
+   "updated": "2026-12-14T03:01:03Z",
+   "published": "2026-12-10T13:59:14Z",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.16798v2",
+   "pdf": "https://arxiv.org/pdf/2612.16798v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2605.21529v7",
+   "title": "A Matrix-Theoretic Exact Formula for Counting Primes in Intervals Between Consecutive Odd Squares",
+   "authors": [
+    "Wujie Shi"
+   ],
+   "updated": "2026-12-13T18:23:50Z",
+   "published": "2026-05-19T17:23:39Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.21529v7",
+   "pdf": "https://arxiv.org/pdf/2605.21529v7",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.11196v19",
+   "title": "Arithmetic limiting laws over shifted primes: Hausdorff dimension zero, Fourier decay, and absolute continuity",
+   "authors": [
+    "Vipin Singh Sehrawat"
+   ],
+   "updated": "2026-12-11T17:32:25Z",
+   "published": "2026-03-11T18:04:48Z",
+   "categories": [
+    "cs.CR",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.11196v19",
+   "pdf": "https://arxiv.org/pdf/2603.11196v19",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.17568v1",
+   "title": "Gilbreath's conjecture for a sieved random set: Granville's model",
+   "authors": [
+    "Miguel Esteban Perez Ibarra",
+    "Jaziel Flores Rodriguez"
+   ],
+   "updated": "2026-12-10T19:13:48Z",
+   "published": "2026-12-10T19:13:48Z",
+   "categories": [
+    "math.PR",
+    "math.CO",
+    "math.MG",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.17568v1",
+   "pdf": "https://arxiv.org/pdf/2612.17568v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2605.14871v11",
+   "title": "On Maximal Prime Gaps",
+   "authors": [
+    "Cheng-TIng Wang"
+   ],
+   "updated": "2026-12-10T16:09:41Z",
+   "published": "2026-05-14T14:18:31Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.14871v11",
+   "pdf": "https://arxiv.org/pdf/2605.14871v11",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.19184v1",
+   "title": "Existence of Binary Ideal Sequences with Period at Most One Million",
+   "authors": [
+    "Xiaojun Zhang",
+    "Ziyi Hang",
+    "lingrui Li"
+   ],
+   "updated": "2026-12-10T11:46:58Z",
+   "published": "2026-12-10T11:46:58Z",
+   "categories": [
+    "cs.DM",
+    "cs.IT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.19184v1",
+   "pdf": "https://arxiv.org/pdf/2612.19184v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.15815v1",
+   "title": "Two-point Chowla and multiplicative functions at shifted primes",
+   "authors": [
+    "Scott D. Hughes"
+   ],
+   "updated": "2026-12-09T21:36:50Z",
+   "published": "2026-12-09T21:36:50Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.15815v1",
+   "pdf": "https://arxiv.org/pdf/2612.15815v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2607.09110v2",
+   "title": "Averages in the Elliott--Halberstam problem twisted by the Möbius function with Sobolev and Hölder--Zygmund weights",
+   "authors": [
+    "Marco Cantarini"
+   ],
+   "updated": "2026-12-09T15:47:46Z",
+   "published": "2026-07-10T05:47:47Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.09110v2",
+   "pdf": "https://arxiv.org/pdf/2607.09110v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2604.02383v2",
+   "title": "Neural Prime Sieves: Density-Driven Generalization and Empirical Evidence for Hardy-Littlewood Asymptotics",
+   "authors": [
+    "Manik Kakkar"
+   ],
+   "updated": "2026-12-09T07:34:13Z",
+   "published": "2026-04-01T20:31:58Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2604.02383v2",
+   "pdf": "https://arxiv.org/pdf/2604.02383v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.13952v1",
+   "title": "Primes Between Consecutive Cubes in Lean",
+   "authors": [
+    "Dian Chen"
+   ],
+   "updated": "2026-12-08T20:30:38Z",
+   "published": "2026-12-08T20:30:38Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.13952v1",
+   "pdf": "https://arxiv.org/pdf/2612.13952v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.10241v2",
+   "title": "On the discrete convolution of the Liouville and Möbius functions",
+   "authors": [
+    "Marco Cantarini",
+    "Alessandro Gambini",
+    "Alessandro Zaccagnini"
+   ],
+   "updated": "2026-12-08T17:39:55Z",
+   "published": "2026-03-10T21:33:00Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.10241v2",
+   "pdf": "https://arxiv.org/pdf/2603.10241v2",
+   "text_extracted": false
+  },
+  {
+   "id": "1912.09290v7",
+   "title": "A proof of cases of de Polignac's conjecture - A revised version",
+   "authors": [
+    "Mbakiso F. Mothebe",
+    "Dintle N. Kagiso",
+    "Ben T. Modise"
+   ],
+   "updated": "2026-12-08T13:24:01Z",
+   "published": "2019-12-17T11:20:31Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1912.09290v7",
+   "pdf": "https://arxiv.org/pdf/1912.09290v7",
+   "text_extracted": true
+  },
+  {
+   "id": "1909.02205v14",
+   "title": "An inductive proof of the twin prime conjecture",
+   "authors": [
+    "Mbakiso Fix Mothebe"
+   ],
+   "updated": "2026-12-08T13:16:30Z",
+   "published": "2019-09-05T04:30:12Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1909.02205v14",
+   "pdf": "https://arxiv.org/pdf/1909.02205v14",
+   "text_extracted": true
+  },
+  {
+   "id": "1109.6557v2",
+   "title": "Properties and applications of the prime detecting function: infinitude of twin primes, asymptotic law of distribution of prime pairs differing by an even number",
+   "authors": [
+    "R. M. Abrarov",
+    "S. M. Abrarov"
+   ],
+   "updated": "2026-12-08T06:39:36Z",
+   "published": "2011-09-29T15:27:36Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1109.6557v2",
+   "pdf": "https://arxiv.org/pdf/1109.6557v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2601.10113v2",
+   "title": "Shifted bilinear sums of Salié sums and the distribution of modular square roots of shifted primes",
+   "authors": [
+    "Igor E. Shparlinski",
+    "Yixiu Xiao"
+   ],
+   "updated": "2026-12-07T06:32:38Z",
+   "published": "2026-01-15T06:45:53Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.10113v2",
+   "pdf": "https://arxiv.org/pdf/2601.10113v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.29559v2",
+   "title": "On the level of distribution of Goldbach primes and its applications",
+   "authors": [
+    "Mizuki Akeno"
+   ],
+   "updated": "2026-12-06T08:06:23Z",
+   "published": "2026-06-28T18:53:43Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.29559v2",
+   "pdf": "https://arxiv.org/pdf/2606.29559v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.09358v1",
+   "title": "Sup-norm convergence rates of nonparametric least squares estimators via local perturbations",
+   "authors": [
+    "Jingfu Peng"
+   ],
+   "updated": "2026-12-06T03:38:34Z",
+   "published": "2026-12-06T03:38:34Z",
+   "categories": [
+    "math.ST",
+    "cs.LG",
+    "stat.ML"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.09358v1",
+   "pdf": "https://arxiv.org/pdf/2612.09358v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.09096v1",
+   "title": "Bombieri-Vinogradov type mean value theorem over Piatetski-Shapiro sequence with well-factorable weights",
+   "authors": [
+    "Linji Long",
+    "Jinjiang Li",
+    "Min Zhang"
+   ],
+   "updated": "2026-12-05T18:19:07Z",
+   "published": "2026-12-05T18:19:07Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.09096v1",
+   "pdf": "https://arxiv.org/pdf/2612.09096v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2611.29075v2",
+   "title": "Primes in arithmetic progressions to large moduli with multilinear weights",
+   "authors": [
+    "Runbo Li"
+   ],
+   "updated": "2026-12-05T13:07:12Z",
+   "published": "2026-11-21T22:34:55Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.29075v2",
+   "pdf": "https://arxiv.org/pdf/2611.29075v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.07562v1",
+   "title": "Goldbach-Linnik and binary Hua-Goldbach problems with almost equal primes under GRH",
+   "authors": [
+    "Hao Yu"
+   ],
+   "updated": "2026-12-04T14:37:25Z",
+   "published": "2026-12-04T14:37:25Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.07562v1",
+   "pdf": "https://arxiv.org/pdf/2612.07562v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.38234v2",
+   "title": "On the proof of the Diophantine singlefold-ness conjecture: Canonical Height Quotients and Exact Witness Transfer",
+   "authors": [
+    "Domenico Cantone",
+    "Eugenio G. Omodeo"
+   ],
+   "updated": "2026-12-03T23:01:30Z",
+   "published": "2026-11-27T19:50:36Z",
+   "categories": [
+    "math.NT",
+    "cs.LO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.38234v2",
+   "pdf": "https://arxiv.org/pdf/2611.38234v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.04863v1",
+   "title": "The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
+   "authors": [
+    "Jianzhao Wang",
+    "Taoyu Zhu",
+    "Xidan Song"
+   ],
+   "updated": "2026-12-03T02:47:22Z",
+   "published": "2026-12-03T02:47:22Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.04863v1",
+   "pdf": "https://arxiv.org/pdf/2612.04863v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.04763v1",
+   "title": "Average-Case Shellsort: Pass-Comparison Tradeoffs and Deterministic Construction",
+   "authors": [
+    "Wei Pang"
+   ],
+   "updated": "2026-12-03T00:30:34Z",
+   "published": "2026-12-03T00:30:34Z",
+   "categories": [
+    "cs.CC"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.04763v1",
+   "pdf": "https://arxiv.org/pdf/2612.04763v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.04463v1",
+   "title": "An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers",
+   "authors": [
+    "Zihao Guo",
+    "Nero Ziyu Li",
+    "Zhengwang Luo",
+    "Zihao Shen",
+    "Ziang Yan"
+   ],
+   "updated": "2026-12-02T17:26:46Z",
+   "published": "2026-12-02T17:26:46Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.04463v1",
+   "pdf": "https://arxiv.org/pdf/2612.04463v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.03693v1",
+   "title": "Bounded Gaps Between Primes: An Upper Bound of 176",
+   "authors": [
+    "Zhao Song",
+    "Song Yue"
+   ],
+   "updated": "2026-12-02T12:01:31Z",
+   "published": "2026-12-02T12:01:31Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.03693v1",
+   "pdf": "https://arxiv.org/pdf/2612.03693v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2612.03443v1",
+   "title": "Quantitative Sampling Inequalities and Irregular Gabor Frames with Applications to the Asymmetric Hyperbolic Secant",
+   "authors": [
+    "Jules Gagnaire"
+   ],
+   "updated": "2026-12-02T09:04:42Z",
+   "published": "2026-12-02T09:04:42Z",
+   "categories": [
+    "math.CA",
+    "math.CV",
+    "math.FA"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.03443v1",
+   "pdf": "https://arxiv.org/pdf/2612.03443v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.16048v2",
+   "title": "The Waring-Goldbach problem in short intervals under the Generalized Riemann Hypothesis",
+   "authors": [
+    "YaoJie Guo"
+   ],
+   "updated": "2026-12-01T13:44:03Z",
+   "published": "2026-09-12T16:01:54Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.16048v2",
+   "pdf": "https://arxiv.org/pdf/2609.16048v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.13623v3",
+   "title": "On the Existence of Hyperelliptic Curves over $\\mathbb{Q}(T)$ with Certain Jacobian Ranks",
+   "authors": [
+    "Lucas Chen",
+    "Joshua Im",
+    "Steven J. Miller",
+    "Devayani Pradhan"
+   ],
+   "updated": "2026-12-01T06:19:57Z",
+   "published": "2026-08-13T02:22:58Z",
+   "categories": [
+    "math.NT",
+    "math.AG"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.13623v3",
+   "pdf": "https://arxiv.org/pdf/2608.13623v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.15758v2",
+   "title": "On the inverse Goldbach problem",
+   "authors": [
+    "Paolo Leonetti"
+   ],
+   "updated": "2026-11-30T16:15:12Z",
+   "published": "2026-10-11T16:38:27Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.15758v2",
+   "pdf": "https://arxiv.org/pdf/2610.15758v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.40574v1",
+   "title": "Learning twin primality from pairs of modular-inverse graphs",
+   "authors": [
+    "Tal Weissblat"
+   ],
+   "updated": "2026-11-30T06:59:49Z",
+   "published": "2026-11-30T06:59:49Z",
+   "categories": [
+    "cs.LG"
+   ],
+   "doi": "10.3390/axioms15120878",
+   "journal": "Axioms 2026, 15(12), 878",
+   "url": "https://arxiv.org/abs/2611.40574v1",
+   "pdf": "https://arxiv.org/pdf/2611.40574v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.24976v3",
+   "title": "Equivalence of Restricted and Full Division",
+   "authors": [
+    "Naoya Kato"
+   ],
+   "updated": "2026-11-30T04:45:00Z",
+   "published": "2026-10-18T03:13:36Z",
+   "categories": [
+    "math.LO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.24976v3",
+   "pdf": "https://arxiv.org/pdf/2610.24976v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.40082v1",
+   "title": "Simultaneous Fermat pseudoprimes with two prime factors: rank-dependent logarithmic savings and sifted base-3 proportions",
+   "authors": [
+    "Santiago Pineda Montoya",
+    "Johan Heriberto Rúa Muñoz",
+    "Jaiberth Porras Barrera",
+    "Edisson Gallego González"
+   ],
+   "updated": "2026-11-29T21:39:41Z",
+   "published": "2026-11-29T21:39:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.40082v1",
+   "pdf": "https://arxiv.org/pdf/2611.40082v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2609.08343v2",
+   "title": "Pascal tiling and congruences modulo N in Pascal's triangle",
+   "authors": [
+    "Etienne Rousseau",
+    "Guillaume Rousseau"
+   ],
+   "updated": "2026-11-29T11:29:09Z",
+   "published": "2026-09-08T07:14:45Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.08343v2",
+   "pdf": "https://arxiv.org/pdf/2609.08343v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.39424v1",
+   "title": "Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps",
+   "authors": [
+    "Aleksandar Petojević",
+    "Shunya Tamura"
+   ],
+   "updated": "2026-11-29T07:40:58Z",
+   "published": "2026-11-29T07:40:58Z",
+   "categories": [
+    "math.DS",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.39424v1",
+   "pdf": "https://arxiv.org/pdf/2611.39424v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.38910v1",
+   "title": "An Explicit All-Range Reduction for the Linnik--Goldbach Problem with Eighteen Powers of Two",
+   "authors": [
+    "Zhengwang Luo",
+    "Xidan Song",
+    "Contributors from the Goldbach Open Conjecture Platform",
+    "the Zhihu AI4S Community"
+   ],
+   "updated": "2026-11-28T15:26:53Z",
+   "published": "2026-11-28T15:26:53Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.38910v1",
+   "pdf": "https://arxiv.org/pdf/2611.38910v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.35240v1",
+   "title": "Lattice Trapezoids of Prime Gaps: Minimal Interior Counts and Empirical Statistics",
+   "authors": [
+    "Rafael A. Gonzalez Castillo"
+   ],
+   "updated": "2026-11-25T21:23:44Z",
+   "published": "2026-11-25T21:23:44Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.35240v1",
+   "pdf": "https://arxiv.org/pdf/2611.35240v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2612.10726v1",
+   "title": "Quantitative polynomial Szemerédi theorems along shifted primes with nil-Bohr restrictions",
+   "authors": [
+    "Hamed Mousavi"
+   ],
+   "updated": "2026-11-25T19:26:15Z",
+   "published": "2026-11-25T19:26:15Z",
+   "categories": [
+    "math.NT",
+    "math.CO",
+    "math.DS"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2612.10726v1",
+   "pdf": "https://arxiv.org/pdf/2612.10726v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.33446v1",
+   "title": "Constructing Large Euler Pseudoprimes through Carmichael Products",
+   "authors": [
+    "Jon Grantham",
+    "Andrew Shallue",
+    "Jonathan Webster"
+   ],
+   "updated": "2026-11-24T21:10:06Z",
+   "published": "2026-11-24T21:10:06Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.33446v1",
+   "pdf": "https://arxiv.org/pdf/2611.33446v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.32977v1",
+   "title": "On Presburger Arithmetic Expanded with Prime Numbers",
+   "authors": [
+    "Joris Nieuwveld"
+   ],
+   "updated": "2026-11-24T17:12:03Z",
+   "published": "2026-11-24T17:12:03Z",
+   "categories": [
+    "cs.LO",
+    "math.LO",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.32977v1",
+   "pdf": "https://arxiv.org/pdf/2611.32977v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.29521v1",
+   "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+   "authors": [
+    "Tian Caolin"
+   ],
+   "updated": "2026-11-22T14:47:48Z",
+   "published": "2026-11-22T14:47:48Z",
+   "categories": [
+    "math.NT",
+    "math.PR"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.29521v1",
+   "pdf": "https://arxiv.org/pdf/2611.29521v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.34525v2",
+   "title": "Frangible prime gaps",
+   "authors": [
+    "Michael J. Mossinghoff",
+    "Timothy S. Trudgian"
+   ],
+   "updated": "2026-11-22T02:44:40Z",
+   "published": "2026-10-25T19:33:54Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.34525v2",
+   "pdf": "https://arxiv.org/pdf/2610.34525v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2603.17434v2",
+   "title": "On the size of $\\{a: 1\\leq a<n, n|a^2-1, a|n^2-1\\}$ for number $n$: Connections to Fibonacci-like Sequences and Twin Primes",
+   "authors": [
+    "Srikanth Cherukupally"
+   ],
+   "updated": "2026-11-21T10:22:20Z",
+   "published": "2026-03-18T07:19:19Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.17434v2",
+   "pdf": "https://arxiv.org/pdf/2603.17434v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.26410v2",
+   "title": "Statistical Inference with Ill-Conditioned Random Weight Neural Network Sieves",
+   "authors": [
+    "Giovanni Ballarin",
+    "Lukas Gonon",
+    "Lyudmila Grigoryeva"
+   ],
+   "updated": "2026-11-21T07:56:51Z",
+   "published": "2026-11-19T16:59:34Z",
+   "categories": [
+    "stat.ME",
+    "cs.LG",
+    "econ.EM",
+    "stat.ML"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.26410v2",
+   "pdf": "https://arxiv.org/pdf/2611.26410v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.09007v2",
+   "title": "An Elementary Proof of the Binary Goldbach Conjecture",
+   "authors": [
+    "Khaled Qazaqzeh",
+    "Aymen Rawashdeh"
+   ],
+   "updated": "2026-11-21T02:57:35Z",
+   "published": "2026-11-06T05:39:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.09007v2",
+   "pdf": "https://arxiv.org/pdf/2611.09007v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.28392v1",
+   "title": "Improved bounds for the binary Chowla conjecture",
+   "authors": [
+    "Jared Duker Lichtman"
+   ],
+   "updated": "2026-11-20T22:57:36Z",
+   "published": "2026-11-20T22:57:36Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.28392v1",
+   "pdf": "https://arxiv.org/pdf/2611.28392v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2611.26446v1",
+   "title": "Degree Lower Bounds for Symmetric Boolean Functions: Breaking the Prime-Gap Barrier",
+   "authors": [
+    "Xiaoming Sun",
+    "Chengu Wang"
+   ],
+   "updated": "2026-11-19T17:15:45Z",
+   "published": "2026-11-19T17:15:45Z",
+   "categories": [
+    "cs.CC",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.26446v1",
+   "pdf": "https://arxiv.org/pdf/2611.26446v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.20242v2",
+   "title": "On the Hardy--Littlewood--Chowla conjecture",
+   "authors": [
+    "Guangshi Lü",
+    "Zhiwei Wang",
+    "Jie Wu"
+   ],
+   "updated": "2026-11-19T16:45:02Z",
+   "published": "2026-10-14T14:18:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.20242v2",
+   "pdf": "https://arxiv.org/pdf/2610.20242v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2611.25495v1",
+   "title": "Note on the largest prime factors of consecutive integers II",
+   "authors": [
+    "Zhiyuan Yang"
+   ],
+   "updated": "2026-11-19T04:38:40Z",
+   "published": "2026-11-19T04:38:40Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.25495v1",
+   "pdf": "https://arxiv.org/pdf/2611.25495v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.24275v1",
+   "title": "One more curious property of $1729$: The only Carmichael number of the form $2^np^3+1$ with prime $p$",
+   "authors": [
+    "Jean Lucien Randrianantenaina",
+    "Ali K. Uncu"
+   ],
+   "updated": "2026-11-18T11:52:26Z",
+   "published": "2026-11-18T11:52:26Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.24275v1",
+   "pdf": "https://arxiv.org/pdf/2611.24275v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2407.18983v5",
+   "title": "Inequalities involving Higher Degree Polynomial Functions in $π(x)$",
+   "authors": [
+    "Subham De"
+   ],
+   "updated": "2026-11-17T20:46:04Z",
+   "published": "2024-07-24T07:49:17Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2407.18983v5",
+   "pdf": "https://arxiv.org/pdf/2407.18983v5",
+   "text_extracted": false
+  },
+  {
+   "id": "2505.23795v2",
+   "title": "The Error in a Smooth Weighted Prime Number Formula and Zero-free Regions for the Riemann Zeta Function",
+   "authors": [
+    "Songlin Han"
+   ],
+   "updated": "2026-11-17T09:02:14Z",
+   "published": "2025-05-26T12:53:07Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2505.23795v2",
+   "pdf": "https://arxiv.org/pdf/2505.23795v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2206.01179v17",
+   "title": "An Algebraic Approach to the Goldbach Conjecture",
+   "authors": [
+    "Jason R. South"
+   ],
+   "updated": "2026-11-16T21:02:56Z",
+   "published": "2022-05-31T03:19:00Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2206.01179v17",
+   "pdf": "https://arxiv.org/pdf/2206.01179v17",
+   "text_extracted": true
+  },
+  {
+   "id": "2611.21013v1",
+   "title": "The least Carmichael numbers with $k$ prime factors",
+   "authors": [
+    "Jonathan Webster",
+    "Sylvia Webster"
+   ],
+   "updated": "2026-11-16T12:35:24Z",
+   "published": "2026-11-16T12:35:24Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.21013v1",
+   "pdf": "https://arxiv.org/pdf/2611.21013v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.14580v2",
+   "title": "Additive Relations and Betti Growth in Goldbach Rings",
+   "authors": [
+    "Michael Nelson"
+   ],
+   "updated": "2026-11-16T04:07:54Z",
+   "published": "2026-11-10T04:30:48Z",
+   "categories": [
+    "math.AC",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.14580v2",
+   "pdf": "https://arxiv.org/pdf/2611.14580v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.24255v2",
+   "title": "Selberg sieve weights and sign changes of Kloosterman sums. II. Square-free moduli with at most four prime factors",
+   "authors": [
+    "Yixiu Xiao",
+    "Hongze Li"
+   ],
+   "updated": "2026-11-15T09:55:33Z",
+   "published": "2026-09-21T08:19:05Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.24255v2",
+   "pdf": "https://arxiv.org/pdf/2609.24255v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.24248v2",
+   "title": "Selberg sieve weights and sign changes of Kloosterman sums. I. Uniform asymptotics for shifted weights",
+   "authors": [
+    "Yixiu Xiao",
+    "Hongze Li"
+   ],
+   "updated": "2026-11-15T09:38:06Z",
+   "published": "2026-09-21T08:13:47Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.24248v2",
+   "pdf": "https://arxiv.org/pdf/2609.24248v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.18825v1",
+   "title": "Landau's problems through ratios of $L$-functions",
+   "authors": [
+    "Haozhe Gou",
+    "Victor Y. Wang",
+    "Max Wenqiang Xu"
+   ],
+   "updated": "2026-11-13T18:55:46Z",
+   "published": "2026-11-13T18:55:46Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.18825v1",
+   "pdf": "https://arxiv.org/pdf/2611.18825v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2309.17101v3",
+   "title": "General elementary methods meeting elementary properties of correlations",
+   "authors": [
+    "Giovanni Coppola"
+   ],
+   "updated": "2026-11-11T10:12:29Z",
+   "published": "2023-09-29T10:00:10Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2309.17101v3",
+   "pdf": "https://arxiv.org/pdf/2309.17101v3",
+   "text_extracted": true
+  },
+  {
+   "id": "2611.14411v1",
+   "title": "Uniform Quantum Average-Case Fine-Grained Hardness of Arithmetized $k$-Orthogonal Vectors",
+   "authors": [
+    "Dhruv Prasad Deshpande",
+    "Abhishek Mishra"
+   ],
+   "updated": "2026-11-10T17:52:42Z",
+   "published": "2026-11-10T17:52:42Z",
+   "categories": [
+    "cs.CC"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.14411v1",
+   "pdf": "https://arxiv.org/pdf/2611.14411v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.14579v1",
+   "title": "Random Chowla and Goldbach Conjectures",
+   "authors": [
+    "Ihor Pylaiev"
+   ],
+   "updated": "2026-11-10T04:02:32Z",
+   "published": "2026-11-10T04:02:32Z",
+   "categories": [
+    "math.NT",
+    "math.CO",
+    "math.PR"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.14579v1",
+   "pdf": "https://arxiv.org/pdf/2611.14579v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.15142v2",
+   "title": "On Waring-Goldbach problem for two squares and higher powers",
+   "authors": [
+    "Linji Long",
+    "Yunchao Chi",
+    "Jinjiang Li",
+    "Min Zhang"
+   ],
+   "updated": "2026-11-08T18:04:18Z",
+   "published": "2026-10-10T19:37:22Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.15142v2",
+   "pdf": "https://arxiv.org/pdf/2610.15142v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.10499v1",
+   "title": "A Goldbach-Type Problem for the Unitary Möbius Function",
+   "authors": [
+    "Tian Caolin",
+    "Yang Chenxi"
+   ],
+   "updated": "2026-11-07T06:00:32Z",
+   "published": "2026-11-07T06:00:32Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.10499v1",
+   "pdf": "https://arxiv.org/pdf/2611.10499v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.09386v1",
+   "title": "The exceptional set of Goldbach numbers among polynomial values",
+   "authors": [
+    "I. Althöfer",
+    "D. Chen",
+    "A. Perelli",
+    "J. Pintz"
+   ],
+   "updated": "2026-11-06T12:25:13Z",
+   "published": "2026-11-06T12:25:13Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.09386v1",
+   "pdf": "https://arxiv.org/pdf/2611.09386v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.10059v1",
+   "title": "Prime supports and vanishing in restricted coprime representations",
+   "authors": [
+    "Andres M. Salazar"
+   ],
+   "updated": "2026-11-06T03:27:50Z",
+   "published": "2026-11-06T03:27:50Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.10059v1",
+   "pdf": "https://arxiv.org/pdf/2611.10059v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.24035v2",
+   "title": "Sieve dimension and search depth for the Erdős-Straus conjecture, $n \\equiv 1 \\pmod{24}$",
+   "authors": [
+    "Benjamin Dahan"
+   ],
+   "updated": "2026-11-05T23:14:01Z",
+   "published": "2026-08-25T03:47:55Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.24035v2",
+   "pdf": "https://arxiv.org/pdf/2608.24035v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.06798v1",
+   "title": "Unit fraction representations using shifted Golomb primes",
+   "authors": [
+    "Rishika Agrawal"
+   ],
+   "updated": "2026-11-04T17:15:28Z",
+   "published": "2026-11-04T17:15:28Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.06798v1",
+   "pdf": "https://arxiv.org/pdf/2611.06798v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.19105v2",
+   "title": "Halász theorems for Gaussian ideals in sectors and short intervals",
+   "authors": [
+    "Jan Kuś"
+   ],
+   "updated": "2026-11-03T18:04:51Z",
+   "published": "2026-05-18T20:47:26Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.19105v2",
+   "pdf": "https://arxiv.org/pdf/2605.19105v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.32672v2",
+   "title": "The Hardy-Littlewood asymptotic for prime pairs of fixed even difference from a uniform zeta-ratios conjecture",
+   "authors": [
+    "SeungJu Lee"
+   ],
+   "updated": "2026-11-03T12:27:02Z",
+   "published": "2026-10-23T14:14:23Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.32672v2",
+   "pdf": "https://arxiv.org/pdf/2610.32672v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2611.03778v1",
+   "title": "A generalization of the Dirichlet approximation theorem for affine actions on the real line",
+   "authors": [
+    "Mohammad Javaheri"
+   ],
+   "updated": "2026-11-02T18:54:47Z",
+   "published": "2026-11-02T18:54:47Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "M. Javaheri, A generalization of Dirichlet approximation theorem for the affine actions on real line, J. Number Theory 128 (2008), no. 5, 1146--1156",
+   "url": "https://arxiv.org/abs/2611.03778v1",
+   "pdf": "https://arxiv.org/pdf/2611.03778v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2611.02054v1",
+   "title": "A Korselt Characterization of Carmichael Numbers of the Form $(aC_n+1)(aC_{n+1}+1)(aC_{n+2}+1)$",
+   "authors": [
+    "Hayat Bensella"
+   ],
+   "updated": "2026-11-01T16:57:49Z",
+   "published": "2026-11-01T16:57:49Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2611.02054v1",
+   "pdf": "https://arxiv.org/pdf/2611.02054v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.41113v1",
+   "title": "Clusters of primes revisited",
+   "authors": [
+    "Paweł Lewulis"
+   ],
+   "updated": "2026-10-30T01:14:46Z",
+   "published": "2026-10-30T01:14:46Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.41113v1",
+   "pdf": "https://arxiv.org/pdf/2610.41113v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2610.39637v1",
+   "title": "Solutions to several problems on infinite sumset configurations",
+   "authors": [
+    "Shisheng Li",
+    "Yong Su"
+   ],
+   "updated": "2026-10-29T08:57:58Z",
+   "published": "2026-10-29T08:57:58Z",
+   "categories": [
+    "math.CO",
+    "math.DS",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.39637v1",
+   "pdf": "https://arxiv.org/pdf/2610.39637v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.15166v2",
+   "title": "On the largest prime factors less than $y$ of consecutive shifted primes",
+   "authors": [
+    "Zhiyuan Yang"
+   ],
+   "updated": "2026-10-29T04:31:52Z",
+   "published": "2026-09-14T07:50:22Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.15166v2",
+   "pdf": "https://arxiv.org/pdf/2609.15166v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.38675v1",
+   "title": "Goldbach Representations in Quantum Optics and Metrology",
+   "authors": [
+    "Akira Sone",
+    "Maxim Olshanii"
+   ],
+   "updated": "2026-10-28T18:53:22Z",
+   "published": "2026-10-28T18:53:22Z",
+   "categories": [
+    "quant-ph",
+    "math-ph",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.38675v1",
+   "pdf": "https://arxiv.org/pdf/2610.38675v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2006.04547v4",
+   "title": "The Hardy-Littlewood conjectures on the twin primes and the binary Goldbach problem are true",
+   "authors": [
+    "Maurizio Laporta"
+   ],
+   "updated": "2026-10-27T17:11:06Z",
+   "published": "2020-06-04T16:28:35Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2006.04547v4",
+   "pdf": "https://arxiv.org/pdf/2006.04547v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.36380v1",
+   "title": "Metric Diophantine approximation with primes on irrational lines",
+   "authors": [
+    "Zirui Jiang"
+   ],
+   "updated": "2026-10-26T22:52:58Z",
+   "published": "2026-10-26T22:52:58Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.36380v1",
+   "pdf": "https://arxiv.org/pdf/2610.36380v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2212.10867v2",
+   "title": "On the mean square gap between primes",
+   "authors": [
+    "Julia Stadlmann"
+   ],
+   "updated": "2026-10-25T01:17:37Z",
+   "published": "2022-12-21T09:22:14Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2212.10867v2",
+   "pdf": "https://arxiv.org/pdf/2212.10867v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.26384v5",
+   "title": "Discrete dynamics of Eratosthenes sieve",
+   "authors": [
+    "Fred B. Holt"
+   ],
+   "updated": "2026-10-23T23:55:14Z",
+   "published": "2026-08-26T20:16:50Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.26384v5",
+   "pdf": "https://arxiv.org/pdf/2608.26384v5",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.32302v1",
+   "title": "Prime Numbers of the Form $24m+1$ and Erdös-Straus Conjecture",
+   "authors": [
+    "Yichuan Cao",
+    "Xiaoping Xu"
+   ],
+   "updated": "2026-10-23T07:57:41Z",
+   "published": "2026-10-23T07:57:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.32302v1",
+   "pdf": "https://arxiv.org/pdf/2610.32302v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.03707v2",
+   "title": "Quantitative Gowers uniformity of the primes in intervals of length $X^{5/8+\\varepsilon}$",
+   "authors": [
+    "Joni Teräväinen"
+   ],
+   "updated": "2026-10-22T05:50:07Z",
+   "published": "2026-10-02T17:57:00Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.03707v2",
+   "pdf": "https://arxiv.org/pdf/2610.03707v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.29470v1",
+   "title": "The exceptional set of Goldbach numbers within the set of squares",
+   "authors": [
+    "A. Perelli",
+    "J. Pintz"
+   ],
+   "updated": "2026-10-21T09:25:44Z",
+   "published": "2026-10-21T09:25:44Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.29470v1",
+   "pdf": "https://arxiv.org/pdf/2610.29470v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.09129v2",
+   "title": "Idempotence in Carmichael and Giuga numbers and its application to the Agoh-Giuga conjecture",
+   "authors": [
+    "Miguel Ángel López"
+   ],
+   "updated": "2026-10-19T22:03:19Z",
+   "published": "2026-10-06T21:23:02Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.09129v2",
+   "pdf": "https://arxiv.org/pdf/2610.09129v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.26756v1",
+   "title": "Fourth moments of prime exponential sums and exceptional sets for sums and differences of primes",
+   "authors": [
+    "Huixi Li",
+    "Zhixin Liu"
+   ],
+   "updated": "2026-10-19T17:16:57Z",
+   "published": "2026-10-19T17:16:57Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.26756v1",
+   "pdf": "https://arxiv.org/pdf/2610.26756v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2502.04619v2",
+   "title": "Notes on the Divisibility of Divisor Sums of Catalan Numbers",
+   "authors": [
+    "Volkan Yildiz"
+   ],
+   "updated": "2026-10-19T12:09:57Z",
+   "published": "2025-02-07T02:32:10Z",
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2502.04619v2",
+   "pdf": "https://arxiv.org/pdf/2502.04619v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.26065v1",
+   "title": "On Carmichael Numbers Constructed from Consecutive Jacobsthal Numbers",
+   "authors": [
+    "Hayat Bensella"
+   ],
+   "updated": "2026-10-19T09:24:42Z",
+   "published": "2026-10-19T09:24:42Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.26065v1",
+   "pdf": "https://arxiv.org/pdf/2610.26065v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.24042v1",
+   "title": "A Note on Carmichael Numbers of the form $ N=(d+1)(3d+1)(4d+1)$",
+   "authors": [
+    "Hayat Bensella"
+   ],
+   "updated": "2026-10-16T14:17:16Z",
+   "published": "2026-10-16T14:17:16Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.24042v1",
+   "pdf": "https://arxiv.org/pdf/2610.24042v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.23280v1",
+   "title": "Note on the largest prime factors of consecutive integers",
+   "authors": [
+    "Zhiyuan Yang"
+   ],
+   "updated": "2026-10-16T10:51:20Z",
+   "published": "2026-10-16T10:51:20Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.23280v1",
+   "pdf": "https://arxiv.org/pdf/2610.23280v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.20554v1",
+   "title": "The large sieve inequality and additive decompositions of sums of squares",
+   "authors": [
+    "Christian Elsholtz",
+    "Julia Stadlmann"
+   ],
+   "updated": "2026-10-14T17:44:43Z",
+   "published": "2026-10-14T17:44:43Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.20554v1",
+   "pdf": "https://arxiv.org/pdf/2610.20554v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.20010v1",
+   "title": "Divisibility Estimates for Gaussian Norms and Almost-Prime Orders of a CM Elliptic Curve",
+   "authors": [
+    "SeungJu Lee"
+   ],
+   "updated": "2026-10-14T11:23:36Z",
+   "published": "2026-10-14T11:23:36Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.20010v1",
+   "pdf": "https://arxiv.org/pdf/2610.20010v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.15784v1",
+   "title": "$6$ powers of $2$ in the Linnik--Goldbach problem",
+   "authors": [
+    "Huixi Li",
+    "Zhixin Liu"
+   ],
+   "updated": "2026-10-11T17:15:48Z",
+   "published": "2026-10-11T17:15:48Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.15784v1",
+   "pdf": "https://arxiv.org/pdf/2610.15784v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.15674v1",
+   "title": "Coprime pairs with equal sum of divisors, assuming smooth shifted primes",
+   "authors": [
+    "Shisheng Li",
+    "Zhong Zhuang"
+   ],
+   "updated": "2026-10-11T14:56:01Z",
+   "published": "2026-10-11T14:56:01Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.15674v1",
+   "pdf": "https://arxiv.org/pdf/2610.15674v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2610.15559v1",
+   "title": "The Goldbach exceptional set: an exponent 7/12 and conditional refinement",
+   "authors": [
+    "János Pintz",
+    "Ingo Althöfer"
+   ],
+   "updated": "2026-10-11T12:02:02Z",
+   "published": "2026-10-11T12:02:02Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.15559v1",
+   "pdf": "https://arxiv.org/pdf/2610.15559v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.13658v1",
+   "title": "Regularization of a Divergent Arithmetic Product via the Asymptotic Monoid: The Case of $(-1)^{ω(n)}$",
+   "authors": [
+    "A. Alvarez Cruz",
+    "E. A. Alvarez Gutierrez"
+   ],
+   "updated": "2026-10-09T14:32:40Z",
+   "published": "2026-10-09T14:32:40Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.13658v1",
+   "pdf": "https://arxiv.org/pdf/2610.13658v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.13365v1",
+   "title": "Short Recurrences and Straight-Line Programs for Primes",
+   "authors": [
+    "Joseph M. Shunia",
+    "Mihai Prunescu"
+   ],
+   "updated": "2026-10-09T10:39:29Z",
+   "published": "2026-10-09T10:39:29Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.13365v1",
+   "pdf": "https://arxiv.org/pdf/2610.13365v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.07850v2",
+   "title": "A Lock-Free, Fully GPU-Resident Architecture for the Verification of Goldbach's Conjecture",
+   "authors": [
+    "Isaac Llorente-Saguer"
+   ],
+   "updated": "2026-10-07T14:23:51Z",
+   "published": "2026-03-08T23:58:47Z",
+   "categories": [
+    "cs.MS",
+    "cs.DC",
+    "cs.PF",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.07850v2",
+   "pdf": "https://arxiv.org/pdf/2603.07850v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.09370v1",
+   "title": "On the algebraic and analytic ranks of the twin-prime elliptic curve $y^2=x(x-2)(x-p)$",
+   "authors": [
+    "Ruihan Chen"
+   ],
+   "updated": "2026-10-07T03:24:10Z",
+   "published": "2026-10-07T03:24:10Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.09370v1",
+   "pdf": "https://arxiv.org/pdf/2610.09370v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.08285v1",
+   "title": "The average number of representations of an integer as a sum of three or more primes, over multiples of a fixed integer",
+   "authors": [
+    "Alessandra Migliaccio",
+    "Alessandro Zaccagnini"
+   ],
+   "updated": "2026-10-06T12:54:53Z",
+   "published": "2026-10-06T12:54:53Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.08285v1",
+   "pdf": "https://arxiv.org/pdf/2610.08285v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.10582v1",
+   "title": "Multiplicity Constants for Rough Numbers in Prime Gaps",
+   "authors": [
+    "Bahar Uğurdoğan"
+   ],
+   "updated": "2026-10-06T07:14:49Z",
+   "published": "2026-10-06T07:14:49Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.10582v1",
+   "pdf": "https://arxiv.org/pdf/2610.10582v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2607.18607v2",
+   "title": "On a certain arithmetic function defined via Bernoulli numbers",
+   "authors": [
+    "Andrei K. Svinin"
+   ],
+   "updated": "2026-10-05T01:57:47Z",
+   "published": "2026-07-21T00:54:39Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.18607v2",
+   "pdf": "https://arxiv.org/pdf/2607.18607v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.03941v1",
+   "title": "Branching Gaps, Coexistence, and Boundary Influence for the Ising Model on Spherically Symmetric Trees",
+   "authors": [
+    "Farrukh Mukhamedov",
+    "Otabek Khakimov"
+   ],
+   "updated": "2026-10-02T18:52:09Z",
+   "published": "2026-10-02T18:52:09Z",
+   "categories": [
+    "math-ph",
+    "cond-mat.stat-mech",
+    "math.DS",
+    "math.PR"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.03941v1",
+   "pdf": "https://arxiv.org/pdf/2610.03941v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.03417v1",
+   "title": "Sum-product patterns in the shifted primes",
+   "authors": [
+    "Florian K. Richter",
+    "Joni Teräväinen"
+   ],
+   "updated": "2026-10-02T15:04:24Z",
+   "published": "2026-10-02T15:04:24Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.03417v1",
+   "pdf": "https://arxiv.org/pdf/2610.03417v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.14471v2",
+   "title": "An explicit power-saving bound for Sárközy's Theorem on shifted primes, assuming GRH",
+   "authors": [
+    "Qijun Gu",
+    "Minh Quang Nguyên"
+   ],
+   "updated": "2026-10-02T10:08:14Z",
+   "published": "2026-09-13T12:23:09Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.14471v2",
+   "pdf": "https://arxiv.org/pdf/2609.14471v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2408.11781v2",
+   "title": "Visiting early at prime times",
+   "authors": [
+    "Tony Haddad",
+    "Sun-Kai Leung",
+    "Cihan Sabuncu"
+   ],
+   "updated": "2026-10-02T08:11:31Z",
+   "published": "2024-08-21T17:11:02Z",
+   "categories": [
+    "math.NT",
+    "math.DS"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2408.11781v2",
+   "pdf": "https://arxiv.org/pdf/2408.11781v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2610.02550v1",
+   "title": "The Prime Wavelet Tree: Compressing the Carmichael Numbers",
+   "authors": [
+    "Ankur Gupta",
+    "Jonathan Webster",
+    "Sylvia Webster"
+   ],
+   "updated": "2026-10-01T22:35:25Z",
+   "published": "2026-10-01T22:35:25Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2610.02550v1",
+   "pdf": "https://arxiv.org/pdf/2610.02550v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.35610v3",
+   "title": "On the largest prime factors of $p-1$ and $p+1$",
+   "authors": [
+    "Genheng Zhao"
+   ],
+   "updated": "2026-10-01T00:47:47Z",
+   "published": "2026-09-28T16:55:04Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.35610v3",
+   "pdf": "https://arxiv.org/pdf/2609.35610v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.39192v1",
+   "title": "The twisted convolution identity and ghost $r$-SICs from finite quantum dilogarithms",
+   "authors": [
+    "Marcus Appleby",
+    "Steven T. Flammia",
+    "Gene S. Kopp"
+   ],
+   "updated": "2026-09-30T07:45:49Z",
+   "published": "2026-09-30T07:45:49Z",
+   "categories": [
+    "math.NT",
+    "math.MG",
+    "math.QA",
+    "quant-ph"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.39192v1",
+   "pdf": "https://arxiv.org/pdf/2609.39192v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.38408v1",
+   "title": "Large gaps between Romanoff numbers",
+   "authors": [
+    "Artyom Radomskii"
+   ],
+   "updated": "2026-09-29T19:02:18Z",
+   "published": "2026-09-29T19:02:18Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.38408v1",
+   "pdf": "https://arxiv.org/pdf/2609.38408v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.35950v1",
+   "title": "Primes in arithmetic progressions and Siegel zeroes",
+   "authors": [
+    "Thomas Wright"
+   ],
+   "updated": "2026-09-28T17:15:41Z",
+   "published": "2026-09-28T17:15:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.35950v1",
+   "pdf": "https://arxiv.org/pdf/2609.35950v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.17622v2",
+   "title": "Iterative map with power-law scaling of Gamma-distributed fluctuations related to prime numbers",
+   "authors": [
+    "Marzena Ciszak"
+   ],
+   "updated": "2026-09-28T14:09:38Z",
+   "published": "2026-05-17T19:39:50Z",
+   "categories": [
+    "cond-mat.stat-mech",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.17622v2",
+   "pdf": "https://arxiv.org/pdf/2605.17622v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2510.02727v2",
+   "title": "Path Enumeration by Position-Visit Counts in Recombining Trinomial Trees",
+   "authors": [
+    "Ethan Torres",
+    "Ramavarapu Sreenivas",
+    "Richard Sowers"
+   ],
+   "updated": "2026-09-24T05:46:58Z",
+   "published": "2025-10-03T05:12:40Z",
+   "categories": [
+    "cs.DS",
+    "cs.DM",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2510.02727v2",
+   "pdf": "https://arxiv.org/pdf/2510.02727v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.28253v1",
+   "title": "A tyro's approach to the tilted sieve: beyond the Erdős--Rankin bound",
+   "authors": [
+    "Tristan Freiberg"
+   ],
+   "updated": "2026-09-23T15:15:59Z",
+   "published": "2026-09-23T15:15:59Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.28253v1",
+   "pdf": "https://arxiv.org/pdf/2609.28253v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2609.28200v1",
+   "title": "On the hyperbolic prime number theorem",
+   "authors": [
+    "Alisa Sedunova"
+   ],
+   "updated": "2026-09-23T14:39:42Z",
+   "published": "2026-09-23T14:39:42Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.28200v1",
+   "pdf": "https://arxiv.org/pdf/2609.28200v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.24347v1",
+   "title": "The lower bound of shifted primes with large prime factors",
+   "authors": [
+    "Zhiyuan Yang"
+   ],
+   "updated": "2026-09-21T09:41:32Z",
+   "published": "2026-09-21T09:41:32Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.24347v1",
+   "pdf": "https://arxiv.org/pdf/2609.24347v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.23607v1",
+   "title": "Circular s-choice parking functions: an exact closed formula via rotational symmetry",
+   "authors": [
+    "Hacène Belbachir",
+    "Asma Recioui",
+    "Abdelhakim Ait-Zai"
+   ],
+   "updated": "2026-09-20T12:49:17Z",
+   "published": "2026-09-20T12:49:17Z",
+   "categories": [
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.23607v1",
+   "pdf": "https://arxiv.org/pdf/2609.23607v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.25104v1",
+   "title": "Carmichael numbers of the form $2^n p^m+1$ with odd exponent $m$: refinements of a theorem of Florian Luca, a general independence lemma, and a computational study",
+   "authors": [
+    "Pagdame Tiebekabe"
+   ],
+   "updated": "2026-09-20T02:50:10Z",
+   "published": "2026-09-20T02:50:10Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.25104v1",
+   "pdf": "https://arxiv.org/pdf/2609.25104v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.21460v1",
+   "title": "Arithmetic structure of $L_2$-norms of ${\\mathrm{SL}}_2(\\mathbb{Z})$ matrices",
+   "authors": [
+    "Igor E. Shparlinski",
+    "Yixiu Xiao"
+   ],
+   "updated": "2026-09-18T08:11:12Z",
+   "published": "2026-09-18T08:11:12Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.21460v1",
+   "pdf": "https://arxiv.org/pdf/2609.21460v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.20522v1",
+   "title": "Infinite prime sumsets in structured and $U^k(Φ)$-uniform sets",
+   "authors": [
+    "Felipe Hernández",
+    "Tristán Radić"
+   ],
+   "updated": "2026-09-17T15:00:30Z",
+   "published": "2026-09-17T15:00:30Z",
+   "categories": [
+    "math.DS",
+    "math.CO",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.20522v1",
+   "pdf": "https://arxiv.org/pdf/2609.20522v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.20385v1",
+   "title": "A problem of Yang and Chen on weighted representation functions",
+   "authors": [
+    "Shuang-Shuang Li",
+    "Ya-Ting Xu",
+    "Xiao-Hui Yan"
+   ],
+   "updated": "2026-09-17T13:38:15Z",
+   "published": "2026-09-17T13:38:15Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.20385v1",
+   "pdf": "https://arxiv.org/pdf/2609.20385v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.02738v2",
+   "title": "$(a,a)$-Carmichael numbers and greatest common divisors of $p-a$",
+   "authors": [
+    "Thomas Wright"
+   ],
+   "updated": "2026-09-14T17:59:03Z",
+   "published": "2026-07-02T20:17:39Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.02738v2",
+   "pdf": "https://arxiv.org/pdf/2607.02738v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.14224v1",
+   "title": "A Central Limit Theorem for Coprime Pair Counts in Randomly Translated Disks",
+   "authors": [
+    "Xin Hang Ji"
+   ],
+   "updated": "2026-09-13T01:38:12Z",
+   "published": "2026-09-13T01:38:12Z",
+   "categories": [
+    "math.NT",
+    "math.PR"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.14224v1",
+   "pdf": "https://arxiv.org/pdf/2609.14224v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.00512v3",
+   "title": "Notes on Algebraic Properties and Non-Standard Analysis of the Ring of Integers Modulo Infinitely Large Primes",
+   "authors": [
+    "Tomoki Mihara"
+   ],
+   "updated": "2026-09-10T09:50:17Z",
+   "published": "2026-05-01T08:39:23Z",
+   "categories": [
+    "math.NT",
+    "math.LO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.00512v3",
+   "pdf": "https://arxiv.org/pdf/2605.00512v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.08097v2",
+   "title": "Nonparametric heterogeneous causal mediation with orthogonal machine learning",
+   "authors": [
+    "Jiaqi Tong",
+    "Yi Zhao",
+    "Bhramar Mukherjee",
+    "Fan Li"
+   ],
+   "updated": "2026-09-09T04:17:10Z",
+   "published": "2026-09-08T01:15:31Z",
+   "categories": [
+    "stat.ME"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.08097v2",
+   "pdf": "https://arxiv.org/pdf/2609.08097v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.07371v1",
+   "title": "Prime pairs along rays of prime indices",
+   "authors": [
+    "Shenghao Hua",
+    "Sizhe Xie"
+   ],
+   "updated": "2026-09-07T11:46:07Z",
+   "published": "2026-09-07T11:46:07Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.07371v1",
+   "pdf": "https://arxiv.org/pdf/2609.07371v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.05810v1",
+   "title": "Primes with Restricted-Digit Differences",
+   "authors": [
+    "Rui Han",
+    "Yaghoub Rahimi",
+    "Fan Yang"
+   ],
+   "updated": "2026-09-05T02:07:44Z",
+   "published": "2026-09-05T02:07:44Z",
+   "categories": [
+    "math.NT",
+    "math.CA",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.05810v1",
+   "pdf": "https://arxiv.org/pdf/2609.05810v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2608.13299v2",
+   "title": "Convolution-type Bombieri-Vinogradov theorem with well-factorable weights, and its applications",
+   "authors": [
+    "Zhiyuan Yang"
+   ],
+   "updated": "2026-09-03T07:35:53Z",
+   "published": "2026-08-13T14:30:57Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.13299v2",
+   "pdf": "https://arxiv.org/pdf/2608.13299v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2608.31126v1",
+   "title": "Bounded gaps between primes",
+   "authors": [
+    "Julia Stadlmann"
+   ],
+   "updated": "2026-08-31T17:39:30Z",
+   "published": "2026-08-31T17:39:30Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.31126v1",
+   "pdf": "https://arxiv.org/pdf/2608.31126v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2608.29938v1",
+   "title": "Average twin prime conjecture for elliptic curves in arithmetic progressions",
+   "authors": [
+    "Ahmet M. Güloğlu",
+    "Asimina S. Hamakiotes",
+    "Sung Min Lee",
+    "Tian Wang"
+   ],
+   "updated": "2026-08-30T18:12:33Z",
+   "published": "2026-08-30T18:12:33Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.29938v1",
+   "pdf": "https://arxiv.org/pdf/2608.29938v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.27356v1",
+   "title": "Integers divisible by a shifted prime in a given interval",
+   "authors": [
+    "Rebecca Abi Abdallah",
+    "Valeriya Kovaleva",
+    "Jeremy Schlitt",
+    "Néo Tardy"
+   ],
+   "updated": "2026-08-27T16:53:12Z",
+   "published": "2026-08-27T16:53:12Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.27356v1",
+   "pdf": "https://arxiv.org/pdf/2608.27356v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.26568v1",
+   "title": "Nil-Bohr Sets and Sums with Bounded Gaps",
+   "authors": [
+    "Yang Cao",
+    "Jianjie Zhao"
+   ],
+   "updated": "2026-08-27T03:22:21Z",
+   "published": "2026-08-27T03:22:21Z",
+   "categories": [
+    "math.DS"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.26568v1",
+   "pdf": "https://arxiv.org/pdf/2608.26568v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.02381v2",
+   "title": "An intermediate conjecture between Goldbach and Dubner: every even number is the sum of a prime and a twin prime",
+   "authors": [
+    "Tushar Pandey"
+   ],
+   "updated": "2026-08-26T20:31:46Z",
+   "published": "2026-08-03T15:25:12Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.02381v2",
+   "pdf": "https://arxiv.org/pdf/2608.02381v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.07894v2",
+   "title": "On bi-periodic Padovan and Perrin quaternions over finite fields",
+   "authors": [
+    "Diana Savin",
+    "Elif Tan"
+   ],
+   "updated": "2026-08-24T07:42:11Z",
+   "published": "2026-02-08T10:01:10Z",
+   "categories": [
+    "math.NT",
+    "math.CO",
+    "math.RA"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.07894v2",
+   "pdf": "https://arxiv.org/pdf/2602.07894v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.20533v1",
+   "title": "On nearly consecutive sequences without long arithmetic progressions",
+   "authors": [
+    "Jacob Fox",
+    "Carl Schildkraut"
+   ],
+   "updated": "2026-08-20T19:54:26Z",
+   "published": "2026-08-20T19:54:26Z",
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.20533v1",
+   "pdf": "https://arxiv.org/pdf/2608.20533v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.19525v1",
+   "title": "Quantitative bounds for sets lacking polynomial progressions with shifted prime difference",
+   "authors": [
+    "Ben Krause",
+    "Hamed Mousavi",
+    "Terence Tao",
+    "Joni Teräväinen"
+   ],
+   "updated": "2026-08-20T00:48:23Z",
+   "published": "2026-08-20T00:48:23Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.19525v1",
+   "pdf": "https://arxiv.org/pdf/2608.19525v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.14159v2",
+   "title": "Counting degrees of vertices in near Goldbach graphs",
+   "authors": [
+    "Shamik Ghosh",
+    "Souradeep De"
+   ],
+   "updated": "2026-08-18T10:41:39Z",
+   "published": "2026-08-14T10:14:18Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "10.1016/j.jcmds.2026.100133",
+   "journal": "Shamik Ghosh and Souradeep De, Counting degrees of vertices in near Goldbach graphs, Journal of Computational Mathematics and Data Science, 19 (2026) 100133",
+   "url": "https://arxiv.org/abs/2608.14159v2",
+   "pdf": "https://arxiv.org/pdf/2608.14159v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2501.16723v3",
+   "title": "Almost primes and primes that are sums of two squares plus 1",
+   "authors": [
+    "Kunjakanan Nath",
+    "Likun Xie"
+   ],
+   "updated": "2026-08-17T13:47:55Z",
+   "published": "2025-01-28T06:01:44Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "10.4064/aa250227-19-11",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2501.16723v3",
+   "pdf": "https://arxiv.org/pdf/2501.16723v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2406.02243v3",
+   "title": "An Explicit Ramsey Bound for de Polignac Numbers",
+   "authors": [
+    "Sayan Goswami"
+   ],
+   "updated": "2026-08-17T02:56:39Z",
+   "published": "2024-06-04T12:06:31Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2406.02243v3",
+   "pdf": "https://arxiv.org/pdf/2406.02243v3",
+   "text_extracted": true
+  },
+  {
+   "id": "2608.14190v1",
+   "title": "A Kubilius model for sieve-theoretic sequences",
+   "authors": [
+    "Ofir Gorodetsky"
+   ],
+   "updated": "2026-08-14T11:07:29Z",
+   "published": "2026-08-14T11:07:29Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "10.1007/s10476-026-00178-w",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.14190v1",
+   "pdf": "https://arxiv.org/pdf/2608.14190v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.13266v1",
+   "title": "On a conjecture of Corradi and Katai",
+   "authors": [
+    "Krishnarjun Krishnamoorthy"
+   ],
+   "updated": "2026-08-13T14:04:34Z",
+   "published": "2026-08-13T14:04:34Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.13266v1",
+   "pdf": "https://arxiv.org/pdf/2608.13266v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.27282v2",
+   "title": "The exceptional set of the Goldbach problem",
+   "authors": [
+    "Gautami Bhowmik",
+    "Lasse Grimmelt"
+   ],
+   "updated": "2026-08-13T09:21:29Z",
+   "published": "2026-07-29T13:54:38Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.27282v2",
+   "pdf": "https://arxiv.org/pdf/2607.27282v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.09488v1",
+   "title": "A Sharper Explicit Result for the Sum of Two Almost Primes",
+   "authors": [
+    "Peter J. Campbell"
+   ],
+   "updated": "2026-08-10T11:55:41Z",
+   "published": "2026-08-10T11:55:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.09488v1",
+   "pdf": "https://arxiv.org/pdf/2608.09488v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2608.08724v1",
+   "title": "Twisted Bernoulli Zeros in Quasi-Linear Time: Distribution, Depth, and Explicit Hilbert Class Components",
+   "authors": [
+    "Peter Chocian"
+   ],
+   "updated": "2026-08-09T14:17:09Z",
+   "published": "2026-08-09T14:17:09Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.08724v1",
+   "pdf": "https://arxiv.org/pdf/2608.08724v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2608.12400v1",
+   "title": "A conditional arithmetic obstruction to the prime numbers as a spectrum of a probability measure",
+   "authors": [
+    "Zhi-Yi Wu",
+    "Qian Zhao"
+   ],
+   "updated": "2026-08-09T03:42:15Z",
+   "published": "2026-08-09T03:42:15Z",
+   "categories": [
+    "math.NT",
+    "math.CA"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.12400v1",
+   "pdf": "https://arxiv.org/pdf/2608.12400v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.05224v2",
+   "title": "Theorem $(1+1.9)$ on the Goldbach Conjecture",
+   "authors": [
+    "Jiamin Li",
+    "Jianya Liu"
+   ],
+   "updated": "2026-08-08T11:08:15Z",
+   "published": "2026-06-01T15:03:44Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.05224v2",
+   "pdf": "https://arxiv.org/pdf/2606.05224v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2608.12397v1",
+   "title": "On Waring--Goldbach problem with mixed powers",
+   "authors": [
+    "Huimin Wang",
+    "Shuangrui Tian"
+   ],
+   "updated": "2026-08-07T02:40:43Z",
+   "published": "2026-08-07T02:40:43Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2608.12397v1",
+   "pdf": "https://arxiv.org/pdf/2608.12397v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2510.13076v2",
+   "title": "Sárközy's theorem for shifted primes with restricted digits",
+   "authors": [
+    "Alex Burgin"
+   ],
+   "updated": "2026-08-05T20:49:52Z",
+   "published": "2025-10-15T01:37:18Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2510.13076v2",
+   "pdf": "https://arxiv.org/pdf/2510.13076v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2512.24230v3",
+   "title": "Explicit bounds for the graphicality of the prime gap sequence",
+   "authors": [
+    "Keshav Aggarwal",
+    "Robin Frot",
+    "Haozhe Gou",
+    "Hui Wang"
+   ],
+   "updated": "2026-08-05T14:01:05Z",
+   "published": "2025-12-30T13:42:40Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2512.24230v3",
+   "pdf": "https://arxiv.org/pdf/2512.24230v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.28291v1",
+   "title": "Linear Estimation of Structural and Causal Effects for Nonseparable Panel Data",
+   "authors": [
+    "Victor Chernozhukov",
+    "Ben Deaner",
+    "Ying Gao",
+    "Jerry Hausman",
+    "Whitney K. Newey"
+   ],
+   "updated": "2026-07-30T14:35:44Z",
+   "published": "2026-07-30T14:35:44Z",
+   "categories": [
+    "econ.EM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.28291v1",
+   "pdf": "https://arxiv.org/pdf/2607.28291v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2508.16400v2",
+   "title": "The Exceptional Set in Goldbach's Problem with two Chen Primes",
+   "authors": [
+    "Lasse Grimmelt",
+    "Joni Teräväinen"
+   ],
+   "updated": "2026-07-29T14:22:23Z",
+   "published": "2025-08-22T14:01:56Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2508.16400v2",
+   "pdf": "https://arxiv.org/pdf/2508.16400v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2602.22720v4",
+   "title": "An Explicit Result for the Sum of Two Almost Primes",
+   "authors": [
+    "Adrian Dudek",
+    "Lachlan Dunn"
+   ],
+   "updated": "2026-07-29T07:22:10Z",
+   "published": "2026-02-26T07:46:59Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.22720v4",
+   "pdf": "https://arxiv.org/pdf/2602.22720v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2507.08296v2",
+   "title": "Large Value Estimates for Dirichlet Polynomials with Characters and Zero Density of Dirichlet $L$-Functions",
+   "authors": [
+    "Bin Chen",
+    "Vishal Gupta",
+    "Yung Chi Li"
+   ],
+   "updated": "2026-07-27T13:50:24Z",
+   "published": "2025-07-11T04:05:34Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2507.08296v2",
+   "pdf": "https://arxiv.org/pdf/2507.08296v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2510.27581v3",
+   "title": "Sárközy's theorem in $\\mathbb{F}_q[t]$ via the van der Corput property",
+   "authors": [
+    "Steve Fan",
+    "Andrew Lott"
+   ],
+   "updated": "2026-07-26T20:44:35Z",
+   "published": "2025-10-31T16:04:47Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2510.27581v3",
+   "pdf": "https://arxiv.org/pdf/2510.27581v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.20753v1",
+   "title": "Infinite Sidon-type sets for zero-sum linear forms",
+   "authors": [
+    "Christian Táfula"
+   ],
+   "updated": "2026-07-22T22:07:00Z",
+   "published": "2026-07-22T22:07:00Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "10.1007/s00605-026-02211-4",
+   "journal": "Monatsh. Math. 211 (2026), no. 2, 315-327",
+   "url": "https://arxiv.org/abs/2607.20753v1",
+   "pdf": "https://arxiv.org/pdf/2607.20753v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.17825v2",
+   "title": "An update on the Linnik--Goldbach problem",
+   "authors": [
+    "Daniel R. Johnston",
+    "Tim Trudgian"
+   ],
+   "updated": "2026-07-22T06:33:06Z",
+   "published": "2026-05-18T03:59:26Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.17825v2",
+   "pdf": "https://arxiv.org/pdf/2605.17825v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2512.22413v2",
+   "title": "Sierpinski's Hypothesis H1",
+   "authors": [
+    "Matt Visser"
+   ],
+   "updated": "2026-07-19T21:46:31Z",
+   "published": "2025-12-27T00:01:58Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2512.22413v2",
+   "pdf": "https://arxiv.org/pdf/2512.22413v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2609.17543v1",
+   "title": "Distinct Consecutive Products",
+   "authors": [
+    "Przemek Chojecki"
+   ],
+   "updated": "2026-07-14T20:06:28Z",
+   "published": "2026-07-14T20:06:28Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2609.17543v1",
+   "pdf": "https://arxiv.org/pdf/2609.17543v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2409.12819v2",
+   "title": "Residue Class Patterns of Consecutive Primes",
+   "authors": [
+    "Cheuk Fung Lau"
+   ],
+   "updated": "2026-07-13T11:35:39Z",
+   "published": "2024-09-19T14:46:42Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2409.12819v2",
+   "pdf": "https://arxiv.org/pdf/2409.12819v2",
+   "text_extracted": true
+  },
+  {
+   "id": "2607.10862v1",
+   "title": "Kloosterman sign changes with moduli having at most five prime factors",
+   "authors": [
+    "Yixiu Xiao"
+   ],
+   "updated": "2026-07-12T17:56:07Z",
+   "published": "2026-07-12T17:56:07Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.10862v1",
+   "pdf": "https://arxiv.org/pdf/2607.10862v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.08985v1",
+   "title": "Moments of the number of representations as sums of two prime squares",
+   "authors": [
+    "Haozhe Gou"
+   ],
+   "updated": "2026-07-09T23:17:49Z",
+   "published": "2026-07-09T23:17:49Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.08985v1",
+   "pdf": "https://arxiv.org/pdf/2607.08985v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.08712v1",
+   "title": "Gilbreath's conjecture: a Cramér random model and a deterministic analysis",
+   "authors": [
+    "Zachary Chase",
+    "Zach Hunter",
+    "Terence Tao"
+   ],
+   "updated": "2026-07-09T17:23:57Z",
+   "published": "2026-07-09T17:23:57Z",
+   "categories": [
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2607.08712v1",
+   "pdf": "https://arxiv.org/pdf/2607.08712v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2604.25973v2",
+   "title": "A Pépin-Type Characterization for Fermat Pseudoprimes",
+   "authors": [
+    "Paolo Starni"
+   ],
+   "updated": "2026-07-08T05:58:06Z",
+   "published": "2026-04-28T09:45:31Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2604.25973v2",
+   "pdf": "https://arxiv.org/pdf/2604.25973v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2607.04283v1",
+   "title": "Improving on the Brun-Titchmarsh Theorem",
+   "authors": [
+    "Olvier Ramaré",
+    "Jan Christoph Schlage-Puchta"
+   ],
+   "updated": "2026-07-05T12:48:42Z",
+   "published": "2026-07-05T12:48:42Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "10.4064/aa131-4-4",
+   "journal": "Acta Arithmetica 2008, vol. 131, nb. 4, pages 351--366",
+   "url": "https://arxiv.org/abs/2607.04283v1",
+   "pdf": "https://arxiv.org/pdf/2607.04283v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2601.03414v5",
+   "title": "On the sizes of the maximal prime powers divisors of factorials",
+   "authors": [
+    "Dan Levy"
+   ],
+   "updated": "2026-07-03T17:57:56Z",
+   "published": "2026-01-06T21:04:42Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "10.46298/cm.17290",
+   "journal": "Communications in Mathematics, Volume 34 (2026), Issue 1 (July 7, 2026) cm:17290",
+   "url": "https://arxiv.org/abs/2601.03414v5",
+   "pdf": "https://arxiv.org/pdf/2601.03414v5",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.28829v1",
+   "title": "On Carmichael numbers of the form $2^np^m+1$",
+   "authors": [
+    "Florian Luca"
+   ],
+   "updated": "2026-06-27T09:30:03Z",
+   "published": "2026-06-27T09:30:03Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.28829v1",
+   "pdf": "https://arxiv.org/pdf/2606.28829v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.21876v2",
+   "title": "The reverse Goldbach problem and a refined Zsiflaw--Legeis theorem",
+   "authors": [
+    "Michael Harm",
+    "Daniel R. Johnston"
+   ],
+   "updated": "2026-06-27T07:04:08Z",
+   "published": "2026-05-21T01:38:50Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.21876v2",
+   "pdf": "https://arxiv.org/pdf/2605.21876v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.14804v2",
+   "title": "Mapping Mathematical Hardness: Machine-Assisted Conjecture Discovery and the Quantification of Non-Triviality",
+   "authors": [
+    "Madhuparna Das"
+   ],
+   "updated": "2026-06-22T21:41:00Z",
+   "published": "2026-06-11T21:23:56Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.14804v2",
+   "pdf": "https://arxiv.org/pdf/2606.14804v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.20783v1",
+   "title": "Lectures notes on number theory for computer science",
+   "authors": [
+    "Alexandros V. Gerbessiotis"
+   ],
+   "updated": "2026-06-18T17:27:15Z",
+   "published": "2026-06-18T17:27:15Z",
+   "categories": [
+    "math.HO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.20783v1",
+   "pdf": "https://arxiv.org/pdf/2606.20783v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.19132v1",
+   "title": "Small values of Carmichael's lambda function",
+   "authors": [
+    "Paul Pollack"
+   ],
+   "updated": "2026-06-17T14:43:39Z",
+   "published": "2026-06-17T14:43:39Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.19132v1",
+   "pdf": "https://arxiv.org/pdf/2606.19132v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2005.09779v5",
+   "title": "The Kozlov completeness problem",
+   "authors": [
+    "Hui Dan",
+    "Kunyu Guo"
+   ],
+   "updated": "2026-06-15T04:51:17Z",
+   "published": "2020-05-19T22:36:35Z",
+   "categories": [
+    "math.CA",
+    "math.CV",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2005.09779v5",
+   "pdf": "https://arxiv.org/pdf/2005.09779v5",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.00679v2",
+   "title": "T-Fermat integers",
+   "authors": [
+    "Tigran Hakobyan"
+   ],
+   "updated": "2026-06-14T17:35:05Z",
+   "published": "2026-02-28T14:42:58Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.00679v2",
+   "pdf": "https://arxiv.org/pdf/2603.00679v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2606.08395v2",
+   "title": "Prime Event Languages: An Information-Theoretic Investigation of Twin-Prime Event Structure",
+   "authors": [
+    "Jinhua Liao"
+   ],
+   "updated": "2026-06-10T01:37:04Z",
+   "published": "2026-06-07T01:18:07Z",
+   "categories": [
+    "cs.IT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2606.08395v2",
+   "pdf": "https://arxiv.org/pdf/2606.08395v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.20917v6",
+   "title": "Primes in arithmetic progressions to large moduli and refinements of Harman's sieve",
+   "authors": [
+    "Runbo Li"
+   ],
+   "updated": "2026-05-27T14:56:28Z",
+   "published": "2026-02-24T13:54:22Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.20917v6",
+   "pdf": "https://arxiv.org/pdf/2602.20917v6",
+   "text_extracted": true
+  },
+  {
+   "id": "1909.13230v5",
+   "title": "Introducing and Applying S.C.E Model Under Dusart's Inequality to Prove Goldbach's Strong Conjecture for 74 Typical Structures out of All 75 Structural Types of Even Number",
+   "authors": [
+    "Aref Zadehgol Mohammadi",
+    "Mohsen Kolahdouz"
+   ],
+   "updated": "2026-05-19T21:13:19Z",
+   "published": "2019-09-29T08:07:57Z",
+   "categories": [
+    "math.NT",
+    "math.HO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1909.13230v5",
+   "pdf": "https://arxiv.org/pdf/1909.13230v5",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.20002v1",
+   "title": "Locally Semi-Equitable Colourings of BIBDs",
+   "authors": [
+    "Andrea C. Burgess",
+    "William Kellough",
+    "David A. Pike"
+   ],
+   "updated": "2026-05-19T15:34:47Z",
+   "published": "2026-05-19T15:34:47Z",
+   "categories": [
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.20002v1",
+   "pdf": "https://arxiv.org/pdf/2605.20002v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.19566v1",
+   "title": "On the Goldbach problem with restricted primes",
+   "authors": [
+    "Michael Harm"
+   ],
+   "updated": "2026-05-19T09:12:15Z",
+   "published": "2026-05-19T09:12:15Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.19566v1",
+   "pdf": "https://arxiv.org/pdf/2605.19566v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.10356v2",
+   "title": "On the Existence of Integers with at Most 3 Prime Factors Between Every Pair of Consecutive Squares",
+   "authors": [
+    "Peter J. Campbell"
+   ],
+   "updated": "2026-05-19T01:32:57Z",
+   "published": "2026-03-11T03:10:12Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "10.1016/j.jnt.2026.07.014",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.10356v2",
+   "pdf": "https://arxiv.org/pdf/2603.10356v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.15758v1",
+   "title": "Positive density for Sun's $2^k+m$ conjecture",
+   "authors": [
+    "Songlin Han",
+    "Jinbo Yu"
+   ],
+   "updated": "2026-05-15T09:18:26Z",
+   "published": "2026-05-15T09:18:26Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.15758v1",
+   "pdf": "https://arxiv.org/pdf/2605.15758v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.14369v1",
+   "title": "A density version of quaternary Goldbach problem",
+   "authors": [
+    "Xiaoyang Hu",
+    "Meng Gao"
+   ],
+   "updated": "2026-05-14T04:48:38Z",
+   "published": "2026-05-14T04:48:38Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.14369v1",
+   "pdf": "https://arxiv.org/pdf/2605.14369v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.03274v2",
+   "title": "Formalizing Singer Sidon Constructions and Sidon Set Infrastructure in Lean 4",
+   "authors": [
+    "David B. Hulak",
+    "Arthur F. Ramos",
+    "Ruy J. G. B. de Queiroz"
+   ],
+   "updated": "2026-05-12T13:57:50Z",
+   "published": "2026-05-05T02:02:42Z",
+   "categories": [
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.03274v2",
+   "pdf": "https://arxiv.org/pdf/2605.03274v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.08542v1",
+   "title": "A Complete Answer to Erdős Problem 690",
+   "authors": [
+    "Shouqiao Wang",
+    "Davide Crapis"
+   ],
+   "updated": "2026-05-08T23:09:19Z",
+   "published": "2026-05-08T23:09:19Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.08542v1",
+   "pdf": "https://arxiv.org/pdf/2605.08542v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2307.08725v4",
+   "title": "Real exponential sums over primes and prime gaps",
+   "authors": [
+    "Luan Alberto Ferreira"
+   ],
+   "updated": "2026-05-07T05:49:06Z",
+   "published": "2023-07-17T14:24:44Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2307.08725v4",
+   "pdf": "https://arxiv.org/pdf/2307.08725v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2501.08371v3",
+   "title": "Waring and Waring-Goldbach subbases with prescribed representation function",
+   "authors": [
+    "Christian Táfula"
+   ],
+   "updated": "2026-05-04T23:45:01Z",
+   "published": "2025-01-14T18:57:36Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2501.08371v3",
+   "pdf": "https://arxiv.org/pdf/2501.08371v3",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.01155v1",
+   "title": "Sets of integers satisfying Bateman-Horn statistics",
+   "authors": [
+    "William Banks",
+    "Kevin Ford"
+   ],
+   "updated": "2026-05-01T23:16:41Z",
+   "published": "2026-05-01T23:16:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.01155v1",
+   "pdf": "https://arxiv.org/pdf/2605.01155v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2411.14221v2",
+   "title": "An additive application of the resonance method",
+   "authors": [
+    "Athanasios Sourmelidis"
+   ],
+   "updated": "2026-04-29T08:42:43Z",
+   "published": "2024-11-21T15:29:18Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "10.1112/mtk.70106",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2411.14221v2",
+   "pdf": "https://arxiv.org/pdf/2411.14221v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2604.20588v1",
+   "title": "A resolution of Erdős Problem #190 via Erdős-Lovász, BCT, and Baker-Harman-Pintz",
+   "authors": [
+    "Ji Ho Bae"
+   ],
+   "updated": "2026-04-22T14:07:51Z",
+   "published": "2026-04-22T14:07:51Z",
+   "categories": [
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2604.20588v1",
+   "pdf": "https://arxiv.org/pdf/2604.20588v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2510.18891v3",
+   "title": "Primes in LCM recurrences",
+   "authors": [
+    "Benoit Cloitre"
+   ],
+   "updated": "2026-04-21T16:32:09Z",
+   "published": "2025-10-18T16:09:23Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2510.18891v3",
+   "pdf": "https://arxiv.org/pdf/2510.18891v3",
+   "text_extracted": false
+  },
+  {
+   "id": "1709.05335v16",
+   "title": "The Asymptotic Binary Goldbach and Lemoine Conjectures",
+   "authors": [
+    "Theophilus Agama",
+    "Berndt Gensel"
+   ],
+   "updated": "2026-04-19T18:11:01Z",
+   "published": "2017-09-12T01:05:54Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1709.05335v16",
+   "pdf": "https://arxiv.org/pdf/1709.05335v16",
+   "text_extracted": false
+  },
+  {
+   "id": "2012.01329v9",
+   "title": "Studies in Additive Number Theory by Circles of Partition",
+   "authors": [
+    "Theophilus Agama",
+    "Berndt Gensel"
+   ],
+   "updated": "2026-04-19T18:03:36Z",
+   "published": "2020-12-02T16:57:05Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2012.01329v9",
+   "pdf": "https://arxiv.org/pdf/2012.01329v9",
+   "text_extracted": false
+  },
+  {
+   "id": "2604.17445v1",
+   "title": "Orderings of Generalized k-Markov Numbers",
+   "authors": [
+    "Esther Banaian",
+    "Min Huang"
+   ],
+   "updated": "2026-04-19T13:52:56Z",
+   "published": "2026-04-19T13:52:56Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2604.17445v1",
+   "pdf": "https://arxiv.org/pdf/2604.17445v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2604.09491v1",
+   "title": "Graph Energy Maximisation for Integral Circulant Graphs of Order $n = p^2q^3$",
+   "authors": [
+    "Diego Roldan"
+   ],
+   "updated": "2026-04-10T16:56:01Z",
+   "published": "2026-04-10T16:56:01Z",
+   "categories": [
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2604.09491v1",
+   "pdf": "https://arxiv.org/pdf/2604.09491v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2402.11884v4",
+   "title": "Large prime factors of well-distributed sequences",
+   "authors": [
+    "Abhishek Bharadwaj",
+    "Brad Rodgers"
+   ],
+   "updated": "2026-04-09T08:00:29Z",
+   "published": "2024-02-19T06:46:27Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2402.11884v4",
+   "pdf": "https://arxiv.org/pdf/2402.11884v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.29961v2",
+   "title": "Short proofs in combinatorics and number theory",
+   "authors": [
+    "Boris Alexeev",
+    "Moe Putterman",
+    "Mehtaab Sawhney",
+    "Mark Sellke",
+    "Gregory Valiant"
+   ],
+   "updated": "2026-04-02T00:31:29Z",
+   "published": "2026-03-31T16:27:33Z",
+   "categories": [
+    "math.CO",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.29961v2",
+   "pdf": "https://arxiv.org/pdf/2603.29961v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.02549v2",
+   "title": "Distribution of square-free palindromes",
+   "authors": [
+    "Aleksandr Tuxanidy"
+   ],
+   "updated": "2026-03-30T17:35:50Z",
+   "published": "2026-03-03T03:08:01Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.02549v2",
+   "pdf": "https://arxiv.org/pdf/2603.02549v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.25915v1",
+   "title": "Surviving Eratosthenes sieve I: quadratic density and Legendre's conjecture",
+   "authors": [
+    "Fred B. Holt"
+   ],
+   "updated": "2026-03-26T21:15:07Z",
+   "published": "2026-03-26T21:15:07Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.25915v1",
+   "pdf": "https://arxiv.org/pdf/2603.25915v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2505.17375v2",
+   "title": "Polynomial progressions in the generalized twin primes",
+   "authors": [
+    "Andrew Lott",
+    "Nagendar Reddy Ponagandla"
+   ],
+   "updated": "2026-03-22T19:50:12Z",
+   "published": "2025-05-23T01:27:27Z",
+   "categories": [
+    "math.NT",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2505.17375v2",
+   "pdf": "https://arxiv.org/pdf/2505.17375v2",
+   "text_extracted": true
+  },
+  {
+   "id": "1903.09257v8",
+   "title": "The area method and applications",
+   "authors": [
+    "Theophilus Agama"
+   ],
+   "updated": "2026-03-21T03:34:55Z",
+   "published": "2019-03-14T11:23:14Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1903.09257v8",
+   "pdf": "https://arxiv.org/pdf/1903.09257v8",
+   "text_extracted": true
+  },
+  {
+   "id": "1706.09803v9",
+   "title": "A progress on the binary Goldbach conjecture",
+   "authors": [
+    "Theophilus Agama"
+   ],
+   "updated": "2026-03-13T03:16:36Z",
+   "published": "2017-06-26T14:53:22Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1706.09803v9",
+   "pdf": "https://arxiv.org/pdf/1706.09803v9",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.17727v2",
+   "title": "Chebyshev polynomials and a refinement of the local residue/non-residue structure at a prime",
+   "authors": [
+    "Kok Seng Chua"
+   ],
+   "updated": "2026-03-10T22:04:04Z",
+   "published": "2026-02-18T06:39:01Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.17727v2",
+   "pdf": "https://arxiv.org/pdf/2602.17727v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.08099v1",
+   "title": "An Equivalent form of Twin Prime Conjecture connected with a sequence of arithmetic progressions",
+   "authors": [
+    "Srikanth Cherukupally"
+   ],
+   "updated": "2026-03-09T08:41:20Z",
+   "published": "2026-03-09T08:41:20Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.08099v1",
+   "pdf": "https://arxiv.org/pdf/2603.08099v1",
+   "text_extracted": true
+  },
+  {
+   "id": "1904.09835v3",
+   "title": "The Theory of ramification",
+   "authors": [
+    "Theophilus Agama"
+   ],
+   "updated": "2026-03-08T08:23:25Z",
+   "published": "2019-04-10T11:14:09Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1904.09835v3",
+   "pdf": "https://arxiv.org/pdf/1904.09835v3",
+   "text_extracted": false
+  },
+  {
+   "id": "1707.03265v4",
+   "title": "A proof of the twin prime conjecture",
+   "authors": [
+    "Theophilus Agama"
+   ],
+   "updated": "2026-03-08T05:07:13Z",
+   "published": "2017-06-26T15:10:14Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/1707.03265v4",
+   "pdf": "https://arxiv.org/pdf/1707.03265v4",
+   "text_extracted": true
+  },
+  {
+   "id": "2603.05550v1",
+   "title": "Waring-Goldbach problems for one square and higher powers",
+   "authors": [
+    "Geovane Matheus Lemes Andrade"
+   ],
+   "updated": "2026-03-05T02:17:49Z",
+   "published": "2026-03-05T02:17:49Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.05550v1",
+   "pdf": "https://arxiv.org/pdf/2603.05550v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.02621v1",
+   "title": "GoldbachGPU: An Open Source GPU-Accelerated Framework for Verification of Goldbach's Conjecture",
+   "authors": [
+    "Isaac Llorente-Saguer"
+   ],
+   "updated": "2026-03-02T15:51:57Z",
+   "published": "2026-03-02T15:51:57Z",
+   "categories": [
+    "cs.MS",
+    "cs.DC",
+    "cs.PF",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.02621v1",
+   "pdf": "https://arxiv.org/pdf/2603.02621v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2603.00660v1",
+   "title": "On the quadratic Waring-Goldbach problem with primes in Piatetski-Shapiro sets",
+   "authors": [
+    "Meng Gao",
+    "Jinjiang Li",
+    "Linji Long",
+    "Min Zhang"
+   ],
+   "updated": "2026-02-28T14:06:18Z",
+   "published": "2026-02-28T14:06:18Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2603.00660v1",
+   "pdf": "https://arxiv.org/pdf/2603.00660v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.21840v1",
+   "title": "Ours go to 211: Euler pseudoprimes to 47 prime bases (from Carmichael numbers)",
+   "authors": [
+    "Alejandra Alcantarilla Sánchez",
+    "Jolijn Cottaar",
+    "Tanja Lange",
+    "Benne de Weger"
+   ],
+   "updated": "2026-02-25T12:20:12Z",
+   "published": "2026-02-25T12:20:12Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.21840v1",
+   "pdf": "https://arxiv.org/pdf/2602.21840v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.18126v1",
+   "title": "A new class of Correlations insisting on Ramanujan expansions",
+   "authors": [
+    "Giovanni Coppola"
+   ],
+   "updated": "2026-02-20T10:38:15Z",
+   "published": "2026-02-20T10:38:15Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.18126v1",
+   "pdf": "https://arxiv.org/pdf/2602.18126v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2502.05298v2",
+   "title": "Exponential sums weighted by additive functions",
+   "authors": [
+    "Ayla Gafni",
+    "Nicolas Robles"
+   ],
+   "updated": "2026-02-12T18:43:49Z",
+   "published": "2025-02-07T20:02:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2502.05298v2",
+   "pdf": "https://arxiv.org/pdf/2502.05298v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2512.00071v2",
+   "title": "Structural Obstructions in Fixed-Shift Prime Correlations via Mellin-Laplace Kernels",
+   "authors": [
+    "Yung-Hua Chen"
+   ],
+   "updated": "2026-02-12T09:47:31Z",
+   "published": "2025-11-24T14:48:51Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2512.00071v2",
+   "pdf": "https://arxiv.org/pdf/2512.00071v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.11755v1",
+   "title": "Fibonacci numbers and a metric on coprime pairs",
+   "authors": [
+    "Mitsuaki Kimura"
+   ],
+   "updated": "2026-02-12T09:32:10Z",
+   "published": "2026-02-12T09:32:10Z",
+   "categories": [
+    "math.MG",
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.11755v1",
+   "pdf": "https://arxiv.org/pdf/2602.11755v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2602.07558v1",
+   "title": "Bounded gaps and perfect power gaps in sequences of consecutive primes",
+   "authors": [
+    "Katalin Gyarmati"
+   ],
+   "updated": "2026-02-07T14:06:18Z",
+   "published": "2026-02-07T14:06:18Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2602.07558v1",
+   "pdf": "https://arxiv.org/pdf/2602.07558v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2510.04026v2",
+   "title": "Note on shifted primes with large prime factors",
+   "authors": [
+    "Yuchen Ding",
+    "Zhiwei Wang"
+   ],
+   "updated": "2026-02-05T15:10:36Z",
+   "published": "2025-10-05T04:14:33Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2510.04026v2",
+   "pdf": "https://arxiv.org/pdf/2510.04026v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2411.13170v2",
+   "title": "Sign changes of Kloosterman sums with moduli having at most six prime factors",
+   "authors": [
+    "Tianping Zhang",
+    "Mingxuan Zhong"
+   ],
+   "updated": "2026-02-04T12:59:30Z",
+   "published": "2024-11-20T10:10:05Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2411.13170v2",
+   "pdf": "https://arxiv.org/pdf/2411.13170v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2601.19817v1",
+   "title": "U-Bit Collapse in Arnault Composites:Probing the Boundary of Strong Lucas Pseudoprimes",
+   "authors": [
+    "Bowman Hall"
+   ],
+   "updated": "2026-01-27T17:20:46Z",
+   "published": "2026-01-27T17:20:46Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.19817v1",
+   "pdf": "https://arxiv.org/pdf/2601.19817v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2511.05631v2",
+   "title": "The exceptional set of Goldbach problem and Linnik's constant",
+   "authors": [
+    "Genheng Zhao"
+   ],
+   "updated": "2026-01-23T05:16:48Z",
+   "published": "2025-11-07T05:28:23Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2511.05631v2",
+   "pdf": "https://arxiv.org/pdf/2511.05631v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2605.12504v1",
+   "title": "Prime Successor Irreducibility: Turing Machine Complexity, Kolmogorov Complexity, and Weakness-Based Formulations",
+   "authors": [
+    "Ben Goertzel",
+    "Bill Lauritzen"
+   ],
+   "updated": "2026-01-23T04:44:41Z",
+   "published": "2026-01-23T04:44:41Z",
+   "categories": [
+    "cs.CC",
+    "cs.AI"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2605.12504v1",
+   "pdf": "https://arxiv.org/pdf/2605.12504v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2601.16193v1",
+   "title": "Density-based structural frameworks for prime numbers, prime gaps, and Euler products",
+   "authors": [
+    "Gregorio Vettori"
+   ],
+   "updated": "2026-01-22T18:46:20Z",
+   "published": "2026-01-22T18:46:20Z",
+   "categories": [
+    "math.NT",
+    "math.CV"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.16193v1",
+   "pdf": "https://arxiv.org/pdf/2601.16193v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2601.14635v1",
+   "title": "A classification of regular maps with Euler characteristic $-pq$",
+   "authors": [
+    "Xiaogang Li",
+    "Yao Tian"
+   ],
+   "updated": "2026-01-21T04:21:12Z",
+   "published": "2026-01-21T04:21:12Z",
+   "categories": [
+    "math.GR",
+    "math.CO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.14635v1",
+   "pdf": "https://arxiv.org/pdf/2601.14635v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2601.14521v1",
+   "title": "Generalized relations between arithmetic functions",
+   "authors": [
+    "Jean-Christophe Pain"
+   ],
+   "updated": "2026-01-20T22:26:41Z",
+   "published": "2026-01-20T22:26:41Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.14521v1",
+   "pdf": "https://arxiv.org/pdf/2601.14521v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2601.15346v1",
+   "title": "Conjectures on Sums of Consecutive Primes",
+   "authors": [
+    "Edwige Tolla"
+   ],
+   "updated": "2026-01-20T20:14:34Z",
+   "published": "2026-01-20T20:14:34Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.15346v1",
+   "pdf": "https://arxiv.org/pdf/2601.15346v1",
+   "text_extracted": false
+  },
+  {
+   "id": "2408.03803v4",
+   "title": "Poisson Approximation of prime divisors of shifted primes",
+   "authors": [
+    "Kevin Ford"
+   ],
+   "updated": "2026-01-19T21:55:40Z",
+   "published": "2024-08-07T14:30:44Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2408.03803v4",
+   "pdf": "https://arxiv.org/pdf/2408.03803v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2209.06934v2",
+   "title": "Prime Solutions of Diagonal Diophantine Systems",
+   "authors": [
+    "Alan Talmage"
+   ],
+   "updated": "2026-01-19T21:04:19Z",
+   "published": "2022-09-14T21:14:08Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2209.06934v2",
+   "pdf": "https://arxiv.org/pdf/2209.06934v2",
+   "text_extracted": false
+  },
+  {
+   "id": "2504.14719v4",
+   "title": "Perfectoid $C_i$ transfer",
+   "authors": [
+    "Konstantinos Kartas"
+   ],
+   "updated": "2026-01-15T20:43:34Z",
+   "published": "2025-04-20T19:17:54Z",
+   "categories": [
+    "math.NT",
+    "math.AG",
+    "math.LO"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2504.14719v4",
+   "pdf": "https://arxiv.org/pdf/2504.14719v4",
+   "text_extracted": false
+  },
+  {
+   "id": "2506.09903v3",
+   "title": "Algorithms for Carmichael numbers",
+   "authors": [
+    "Andrew Shallue",
+    "Jonathan Webster"
+   ],
+   "updated": "2026-01-13T16:28:32Z",
+   "published": "2025-06-11T16:17:04Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2506.09903v3",
+   "pdf": "https://arxiv.org/pdf/2506.09903v3",
+   "text_extracted": true
+  },
+  {
+   "id": "2601.08889v1",
+   "title": "Dependencies of prime numbers in a tuple",
+   "authors": [
+    "Victor Volfson"
+   ],
+   "updated": "2026-01-13T09:50:22Z",
+   "published": "2026-01-13T09:50:22Z",
+   "categories": [
+    "math.GM"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2601.08889v1",
+   "pdf": "https://arxiv.org/pdf/2601.08889v1",
+   "text_extracted": true
+  },
+  {
+   "id": "2505.19833v2",
+   "title": "Additive problems on $\\lfloor p^c \\rfloor$",
+   "authors": [
+    "Lingyu Guo",
+    "Victor Zhenyu Guo",
+    "Li Lu"
+   ],
+   "updated": "2026-01-09T06:33:33Z",
+   "published": "2025-05-26T11:12:07Z",
+   "categories": [
+    "math.NT"
+   ],
+   "doi": "",
+   "journal": "",
+   "url": "https://arxiv.org/abs/2505.19833v2",
+   "pdf": "https://arxiv.org/pdf/2505.19833v2",
+   "text_extracted": false
+  }
+ ],
+ "datacite": [
+  {
+   "doi": "10.5281/zenodo.24787721",
+   "updated": "2026-12-20T17:31:40Z",
+   "title": "Bihomogeneous Betti Bounds for Fixed-q Binary Goldbach, Twin Primes, and Short-Interval Chowla over F_q[T]"
+  },
+  {
+   "doi": "10.5281/zenodo.24787723",
+   "updated": "2026-12-20T17:31:36Z",
+   "title": "CappuChira/fq-goldbach-twins-lean-full: v1.0.0: FqGoldbachFull — Lean 4.36.0 Formal Verification Companion"
+  },
+  {
+   "doi": "10.5281/zenodo.25453168",
+   "updated": "2026-12-20T13:41:57Z",
+   "title": "Unconditional Refinements of Proposition (1 - a) and Goldbach Proposition (1 + a), Multi-Profile Fractional Bounds for H_2, and Rational Shifted Convolutions for r(n)"
+  },
+  {
+   "doi": "10.5281/zenodo.25450168",
+   "updated": "2026-12-20T12:06:39Z",
+   "title": "Edge Localization of Prime Roots in the Divisor Quadratic Model:A Structural Convergence of Goldbach, Twin Prime, and Sophie Germain Conditions"
+  },
+  {
+   "doi": "10.5281/zenodo.25442555",
+   "updated": "2026-12-20T07:23:25Z",
+   "title": "Improved Unconditional Exponents for the Goldbach and Shifted-Prime Jacobsthal Functions"
+  },
+  {
+   "doi": "10.5281/zenodo.25418819",
+   "updated": "2026-12-20T07:16:27Z",
+   "title": "Twin-Prime Candidate Capture with Corral, Mirror Exclusion, and Phase Collapse in a 42-Periodic Grid"
+  },
+  {
+   "doi": "10.5281/zenodo.25416530",
+   "updated": "2026-12-19T11:57:04Z",
+   "title": "A Two-Winged Sundaram-Type Sieve for Twin Primes: Exact Correspondence, Layer Sealing, and Diagonal Folding"
+  },
+  {
+   "doi": "10.5281/zenodo.25415828",
+   "updated": "2026-12-19T11:13:23Z",
+   "title": "Formalization of a Two-Winged Sundaram-Type Sieve for Twin Primes in Lean 4"
+  },
+  {
+   "doi": "10.5281/zenodo.25070253",
+   "updated": "2026-12-19T09:52:54Z",
+   "title": "Linear Algebraic Containers and Lucas Sequences: Algorithms for Giant Twin Prime Search and Cryptographic Generation (2048–4096 bits)"
+  },
+  {
+   "doi": "10.5281/zenodo.25374709",
+   "updated": "2026-12-19T09:59:54Z",
+   "title": "PoUW-Lucas: A Proof-of-Useful-Work Consensus Protocol Based on Deterministic Twin Prime Certificates Without Witness Search"
+  },
+  {
+   "doi": "10.5281/zenodo.25410500",
+   "updated": "2026-12-19T09:52:54Z",
+   "title": "137 and 139: The Sphinx, the Twin Primes, the Number Design of the Giza Pyramids and the Origins of Early Christianity"
+  },
+  {
+   "doi": "10.5281/zenodo.25384457",
+   "updated": "2026-12-19T05:50:40Z",
+   "title": "Twin-Prime Candidate Capture: The Corral, Phase Collapse, and Mirror Exclusion in a 42-Periodic Grid"
+  },
+  {
+   "doi": "10.5281/zenodo.25403173",
+   "updated": "2026-12-19T02:42:00Z",
+   "title": "The Block‑Number Second‑Moment Lemma and the Twin Prime Conjecture"
+  },
+  {
+   "doi": "10.5281/zenodo.25399291",
+   "updated": "2026-12-18T22:39:50Z",
+   "title": "Multi-Channel Quadratic Difference Sequences and High-Efficiency Twin Prime Sieving via Mod 30 and Mod 210 Wheel Factorizations"
+  },
+  {
+   "doi": "10.5281/zenodo.25368162",
+   "updated": "2026-12-18T04:38:59Z",
+   "title": "Shinsuke-Hamaji/goldbach-twinprime-proof-lean4: Zero-Sorry Lean 4 Formalization of Goldbach's Conjecture via Pair Synchronization"
+  },
+  {
+   "doi": "10.5281/zenodo.25366118",
+   "updated": "2026-12-18T03:35:13Z",
+   "title": "Theorem (1+1.69977) on the Goldbach conjecture for all sufficiently large even numbers, with a stacked bound (1+1.69428) and a twin-prime analogue (1−1.67174)"
+  },
+  {
+   "doi": "10.13140/rg.2.2.27899.55849",
+   "updated": "2026-12-18T01:30:34Z",
+   "title": "Arithmetic and Spectral Properties of the Riemann Zeta Nontrivial Zeros as a Fixed Nonrandom Model of Primality: Discrete Divisor P-array and Spectral Diffraction Across Sequential Twin-Prime Pairs"
+  },
+  {
+   "doi": "10.5281/zenodo.25362502",
+   "updated": "2026-12-17T23:46:59Z",
+   "title": "Henriksson-Divisor-Moments-and-Twin-Primes-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25362490",
+   "updated": "2026-12-17T23:46:36Z",
+   "title": "Henriksson-Twin-Primes-from-a-Single-Real-Integral-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25362474",
+   "updated": "2026-12-17T23:45:45Z",
+   "title": "Henriksson-Sign-Changes-and-Twin-Primes-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25362463",
+   "updated": "2026-12-17T23:45:18Z",
+   "title": "Henriksson-Distinct-Nonreal-Zeros-and-Twin-Primes-v"
+  },
+  {
+   "doi": "10.5281/zenodo.25458798",
+   "updated": "2026-12-20T17:42:38Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (1 MIT/Polymath8 OEIS A008407 Improvements, k=4309)"
+  },
+  {
+   "doi": "10.5281/zenodo.25458107",
+   "updated": "2026-12-20T17:10:20Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (2 MIT/Polymath8 OEIS A008407 Improvements, k=1424..2030)"
+  },
+  {
+   "doi": "10.5281/zenodo.25457609",
+   "updated": "2026-12-20T16:44:32Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (5 MIT/Polymath8 OEIS A008407 Improvements, k=3368..4958)"
+  },
+  {
+   "doi": "10.5281/zenodo.25372145",
+   "updated": "2026-12-20T16:33:52Z",
+   "title": "The Tame Depth of the Prime Gap Difference Triangle: An Experimental Note (v1.1)"
+  },
+  {
+   "doi": "10.5281/zenodo.25454938",
+   "updated": "2026-12-20T15:10:07Z",
+   "title": "The Tame Depth of the Prime Gap Difference Triangle: An Experimental Note (v1.2)"
+  },
+  {
+   "doi": "10.5281/zenodo.25454946",
+   "updated": "2026-12-20T14:58:35Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=2137..2140)"
+  },
+  {
+   "doi": "10.5281/zenodo.25454901",
+   "updated": "2026-12-20T14:56:55Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (7 MIT/Polymath8 OEIS A008407 Improvements, k=2321..3622)"
+  },
+  {
+   "doi": "10.5281/zenodo.25454265",
+   "updated": "2026-12-20T14:28:10Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (6 MIT/Polymath8 OEIS A008407 Improvements, k=2321..3218)"
+  },
+  {
+   "doi": "10.5281/zenodo.25453118",
+   "updated": "2026-12-20T13:40:36Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=3166..3360)"
+  },
+  {
+   "doi": "10.5281/zenodo.25452917",
+   "updated": "2026-12-20T13:33:49Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (3 MIT/Polymath8 OEIS A008407 Improvements, k=3160..3665)"
+  },
+  {
+   "doi": "10.5281/zenodo.25451413",
+   "updated": "2026-12-20T12:45:06Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=3271..3655)"
+  },
+  {
+   "doi": "10.5281/zenodo.25450950",
+   "updated": "2026-12-20T12:28:24Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (9 MIT/Polymath8 OEIS A008407 Improvements, k=2485..3656)"
+  },
+  {
+   "doi": "10.5281/zenodo.25450003",
+   "updated": "2026-12-20T11:57:36Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=3059..3473)"
+  },
+  {
+   "doi": "10.5281/zenodo.25447187",
+   "updated": "2026-12-20T10:19:57Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (8 MIT/Polymath8 OEIS A008407 Improvements, k=3430..4033)"
+  },
+  {
+   "doi": "10.5281/zenodo.25447142",
+   "updated": "2026-12-20T10:18:18Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (5 MIT/Polymath8 OEIS A008407 Improvements, k=3457..3461)"
+  },
+  {
+   "doi": "10.5281/zenodo.25446772",
+   "updated": "2026-12-20T10:04:37Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (9 MIT/Polymath8 OEIS A008407 Improvements, k=4093..4875)"
+  },
+  {
+   "doi": "10.5281/zenodo.25446056",
+   "updated": "2026-12-20T09:38:05Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (7 MIT/Polymath8 OEIS A008407 Improvements, k=4002..4162)"
+  },
+  {
+   "doi": "10.5281/zenodo.25445860",
+   "updated": "2026-12-20T09:29:32Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (3 MIT/Polymath8 OEIS A008407 Improvements, k=2603..3247)"
+  },
+  {
+   "doi": "10.5281/zenodo.25444986",
+   "updated": "2026-12-20T08:57:24Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (12 MIT/Polymath8 OEIS A008407 Improvements, k=3416..4112)"
+  },
+  {
+   "doi": "10.5281/zenodo.25444727",
+   "updated": "2026-12-20T08:49:32Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (5 MIT/Polymath8 OEIS A008407 Improvements, k=2969..3459)"
+  },
+  {
+   "doi": "10.5281/zenodo.25444040",
+   "updated": "2026-12-20T08:26:37Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (22 MIT/Polymath8 OEIS A008407 Improvements, k=2912..4094)"
+  },
+  {
+   "doi": "10.5281/zenodo.25443137",
+   "updated": "2026-12-20T07:48:08Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (10 MIT/Polymath8 OEIS A008407 Improvements, k=2865..4660)"
+  },
+  {
+   "doi": "10.5281/zenodo.25442417",
+   "updated": "2026-12-20T07:19:08Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=3919..4163)"
+  },
+  {
+   "doi": "10.5281/zenodo.25441662",
+   "updated": "2026-12-20T06:48:13Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (2 MIT/Polymath8 OEIS A008407 Improvements, k=2853..2965)"
+  },
+  {
+   "doi": "10.5281/zenodo.25441058",
+   "updated": "2026-12-20T06:17:31Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (3 MIT/Polymath8 OEIS A008407 Improvements, k=2850..2964)"
+  },
+  {
+   "doi": "10.5281/zenodo.25440267",
+   "updated": "2026-12-20T05:41:23Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (8 MIT/Polymath8 OEIS A008407 Improvements, k=1974..3957)"
+  },
+  {
+   "doi": "10.5281/zenodo.25438884",
+   "updated": "2026-12-20T04:48:00Z",
+   "title": "New Narrowest Admissible k-Tuple Records H(k) (5 MIT/Polymath8 OEIS A008407 Improvements, k=2527..2531)"
+  },
+  {
+   "doi": "10.5281/zenodo.24273466",
+   "updated": "2026-12-19T23:24:56Z",
+   "title": "One Mathematical Model: the modulo-30 wheel and the directional product, from prime gaps to the forces of nature (seventh edition)"
+  },
+  {
+   "doi": "10.5281/zenodo.23221018",
+   "updated": "2026-12-19T20:34:27Z",
+   "title": "Riemann Zero Spacings  - Spectral Periodicity in Prime Gaps and Riemann Zero Spacings (withdrawn 10/07/2026)"
+  },
+  {
+   "doi": "10.13140/rg.2.2.21853.86247",
+   "updated": "2026-12-19T16:59:18Z",
+   "title": "A Theorem on Prime Gaps"
+  },
+  {
+   "doi": "10.5281/zenodo.24513549",
+   "updated": "2026-12-19T10:27:32Z",
+   "title": "The constant in Theorem 1.3 of Akeno's \"Small gaps between Goldbach primes\" can be taken to be 196"
+  },
+  {
+   "doi": "10.5281/zenodo.25413755",
+   "updated": "2026-12-19T10:01:37Z",
+   "title": "A sharp bound for Erdős Problem 458 in prime gaps of length at most 106"
+  },
+  {
+   "doi": "10.5281/zenodo.25413682",
+   "updated": "2026-12-19T10:01:09Z",
+   "title": "Weighted local heights and exceptional prime gaps in Erdős Problem 458"
+  },
+  {
+   "doi": "10.5281/zenodo.25406045",
+   "updated": "2026-12-19T05:30:18Z",
+   "title": "Direction One v39: Structural Interval of Parity Loss -- Selberg Factor-2 Lower Bound and the Goldbach Dilution Ratio"
+  },
+  {
+   "doi": "10.5281/zenodo.24888745",
+   "updated": "2026-12-07T02:59:12Z",
+   "title": "Twin Primes: The Prime Clock Correlated With Itself — What the Zeros Decide About Pairs of Primes, and Why One Gap Is Harder Than All of Them"
+  },
+  {
+   "doi": "10.5281/zenodo.25448995",
+   "updated": "2026-12-20T13:22:03Z",
+   "title": "Goldbach's Conjecture: A Historical, Analytical, and Heuristic Review of Additive Prime Theory"
+  },
+  {
+   "doi": "10.5281/zenodo.25382729",
+   "updated": "2026-12-18T18:47:56Z",
+   "title": "Variational Linear-Sieve Weights for Chen's (1+alpha) Problem Under Elliott-Halberstam, Ford-Maynard Polytope Thresholds for Binary Goldbach, and Non-Archimedean Obstructions to theta = 5/8"
+  },
+  {
+   "doi": "10.5281/zenodo.24603387",
+   "updated": "2026-12-14T10:36:14Z",
+   "title": "The global 1+2 Goldbach conjecture"
+  },
+  {
+   "doi": "10.5281/zenodo.22238816",
+   "updated": "2026-12-13T21:36:33Z",
+   "title": "Goldbach's conjecture is true for sufficiently large numbers"
+  },
+  {
+   "doi": "10.5281/zenodo.25162687",
+   "updated": "2026-12-13T17:58:49Z",
+   "title": "A lower explicit threshold for Chen's theorem under GRH"
+  },
+  {
+   "doi": "10.5281/zenodo.25132275",
+   "updated": "2026-12-12T17:33:21Z",
+   "title": "Existence of Twin Primes in Triadic Shells and Complete Blocking Criteria: Structural Constraints of Variable 3PQ Crossing Centers and Conditional Reductions"
+  },
+  {
+   "doi": "10.5281/zenodo.25094151",
+   "updated": "2026-12-11T14:46:57Z",
+   "title": "Formalizing Asymmetric Chen–Goldbach and Shifted Twin-Prime Theorems in Lean 4: Conditional (1 ± (1 + ε)) under Elliott–Halberstam and Unconditional (1 ± 1.88) via Pure Bombieri–Vinogradov"
+  },
+  {
+   "doi": "10.5281/zenodo.25084298",
+   "updated": "2026-12-11T09:47:58Z",
+   "title": "Des décompositions de Chen aux décompositions de Goldbach : une conjecture expérimentale"
+  },
+  {
+   "doi": "10.5281/zenodo.24910539",
+   "updated": "2026-12-07T00:24:40Z",
+   "title": "Chen primes in short intervals (x, x+x^0.969]"
+  },
+  {
+   "doi": "10.5281/zenodo.24900190",
+   "updated": "2026-12-06T21:28:47Z",
+   "title": "Chen primes in (n, 2n] and (n, 1.01n] unconditionally for n ≥ exp(1.36·10^9)"
+  },
+  {
+   "doi": "10.5281/zenodo.24868074",
+   "updated": "2026-12-06T18:19:10Z",
+   "title": "Chen primes in (n − n^{0.985}, n] for every n ≥ 2, uniformly in the shift"
+  },
+  {
+   "doi": "10.5281/zenodo.24900191",
+   "updated": "2026-12-06T17:49:32Z",
+   "title": "Every interval (n, 2n] with n ≥ exp(exp(31.2)) and every interval (n, 1.01n] with n ≥ exp(exp(32.8)) contains a Chen prime"
+  },
+  {
+   "doi": "10.5281/zenodo.24898837",
+   "updated": "2026-12-06T16:52:59Z",
+   "title": "Chen primes in (n − n^0.99, n] for every n ≥ 2 and in (n, 1.01n] for every n ≥ 5584 under GRH: explicit short-interval bounds uniform in the even shift"
+  },
+  {
+   "doi": "10.5281/zenodo.24893903",
+   "updated": "2026-12-06T15:05:30Z",
+   "title": "Under GRH for Dirichlet L-functions, every interval (n, 1.01n] with n ≥ 5584 contains a Chen prime: uniform short-interval lower bounds for primes with a prescribed even shift"
+  },
+  {
+   "doi": "10.5281/zenodo.24868464",
+   "updated": "2026-12-05T17:13:28Z",
+   "title": "Chen primes in (n − n^{0.99}, n] for every n ≥ 2, uniformly in the shift"
+  },
+  {
+   "doi": "10.5281/zenodo.24867985",
+   "updated": "2026-12-05T16:44:34Z",
+   "title": "Chen primes in (n, 1.001n] for n ≥ 143,928 and in (n − n/log n, n] for every n ≥ 2"
+  },
+  {
+   "doi": "10.48550/arxiv.2612.04463",
+   "updated": "2026-12-04T05:24:29Z",
+   "title": "An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers"
+  },
+  {
+   "doi": "10.5281/zenodo.24705497",
+   "updated": "2026-12-01T03:44:18Z",
+   "title": "The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight"
+  },
+  {
+   "doi": "10.5281/zenodo.24739367",
+   "updated": "2026-12-02T06:06:11Z",
+   "title": "An explicit threshold for 1+1.70 in Goldbach's problem and a bound for all even integers"
+  },
+  {
+   "doi": "10.5281/zenodo.24727767",
+   "updated": "2026-12-01T18:57:21Z",
+   "title": "Under GRH, Every Interval (X/1.01, X) with log X ≥ 399 Contains at Least 3X/(40000 log² X) Chen Primes"
+  },
+  {
+   "doi": "10.5281/zenodo.24677873",
+   "updated": "2026-12-01T17:38:03Z",
+   "title": "The parity barrier on the eight-level wheel: why the waves alone cannot prove the conjectures of Goldbach and of the twin primes, and what must be added"
+  },
+  {
+   "doi": "10.5281/zenodo.25397401",
+   "updated": "2026-12-18T21:31:21Z",
+   "title": "The Function D: A Zeta Function of Differences. Sequences Without Rules and the Surprise of Prime Gaps"
+  },
+  {
+   "doi": "10.5281/zenodo.25339883",
+   "updated": "2026-12-17T22:05:53Z",
+   "title": "Omitted sets, admissible tuples and multiple total domination in unitary Cayley graphs"
+  },
+  {
+   "doi": "10.5281/zenodo.24190359",
+   "updated": "2026-12-16T14:55:21Z",
+   "title": "Breaking the Parity Barrier: Non-Symmetric Sieve Weights with Directional Phase Shift (v2, 2026)"
+  },
+  {
+   "doi": "10.48550/arxiv.2101.00839",
+   "updated": "2026-12-16T06:21:21Z",
+   "title": "The Maynard--Tao and Green--Tao theorems for affine curves over $\\mathbb F_q$"
+  },
+  {
+   "doi": "10.5281/zenodo.25155120",
+   "updated": "2026-12-13T13:09:35Z",
+   "title": "The Elliott–Halberstam Conjecture and the Level of Distribution"
+  },
+  {
+   "doi": "10.5281/zenodo.24768959",
+   "updated": "2026-12-13T01:13:10Z",
+   "title": "Uncertainty Relations in Twin-Prime Frameworks: Exact Robertson-Heisenberg Isolation for the Discrete Dirac Operator and Four Structural Trade-Offs"
+  },
+  {
+   "doi": "10.5281/zenodo.24963672",
+   "updated": "2026-12-08T04:44:56Z",
+   "title": "Zero-Float Four-Rung Winged-Kite Tower for Open Erdős Problem #302 (<0.848766) and Signed Two-Exponential Sieve Bounds for Prime Gaps H_2 <= 135,460 through H_5 <= 68,282,223,834 in Pure Seeded Omega and Lean 4"
+  },
+  {
+   "doi": "10.5281/zenodo.24962668",
+   "updated": "2026-12-08T03:33:47Z",
+   "title": "Zero-Float Winged-Kite Tower for Open Erdős Problem #302 (<0.85) and Unconditional Prime Gaps H_2 <= 170,640, H_3 <= 14,529,488 in Pure Seeded Omega and Lean 4"
+  },
+  {
+   "doi": "10.5281/zenodo.24943288",
+   "updated": "2026-12-07T15:40:20Z",
+   "title": "Unconditional 3-Prime Gaps H_2<=182,468 via Exact BigInt M_{16000,0}>8 (2.21x Smaller k than Polymath8b), Open Erdos #302 Below 0.850720, Polymath8b 4-Channel M_{50,1/25}=4.005404, Live 48-SM GB10 (994.169 TF/s), and 101 Zero-Sorry Mathlib4/Lean 4 Theorems in Pure Seeded Omega"
+  },
+  {
+   "doi": "10.5281/zenodo.24908228",
+   "updated": "2026-12-07T07:31:26Z",
+   "title": "Towards bounded prime gaps ≤ 182 without hypothesis A4: conditional reduction and certified Kronecker bands"
+  },
+  {
+   "doi": "10.20347/wias.preprint.2657",
+   "updated": "2026-12-17T23:09:32Z",
+   "title": "Millions of Perrin pseudoprimes including a few giants"
+  },
+  {
+   "doi": "10.5281/zenodo.25298049",
+   "updated": "2026-12-16T15:39:00Z",
+   "title": "A New Primality Test: Layered Pseudoprimes from k-Bonacci Root Power Sums"
+  },
+  {
+   "doi": "10.5281/zenodo.24982369",
+   "updated": "2026-12-08T17:45:31Z",
+   "title": "Lehmer's totient problem: index three needs thousands of prime factors, the case 3 | n needs billions, and why the Carmichael numbers stop short"
+  },
+  {
+   "doi": "10.5281/zenodo.24884025",
+   "updated": "2026-12-06T02:53:40Z",
+   "title": "Smallest base-2 overpseudoprimes with 8, 9 and 10 prime factors (OEIS A353409): values, code and evidence"
+  },
+  {
+   "doi": "10.5281/zenodo.24788841",
+   "updated": "2026-12-03T16:10:41Z",
+   "title": "A LIFTED FERMAT-QUOTIENT L-SERIES CHARACTERIZATION OF PRIMES AND CARMICHAEL NUMBERS"
+  },
+  {
+   "doi": "10.4230/lipics.isaac.2026.35",
+   "updated": "2026-12-02T07:26:09Z",
+   "title": "A Computational Perspective on Carmichael Numbers"
+  },
+  {
+   "doi": "10.48550/arxiv.2611.40082",
+   "updated": "2026-12-01T10:15:31Z",
+   "title": "Simultaneous Fermat pseudoprimes with two prime factors: rank-dependent logarithmic savings and sifted base-3 proportions"
+  },
+  {
+   "doi": "10.5281/zenodo.24673236",
+   "updated": "2026-12-01T05:19:23Z",
+   "title": "Two 37-Digit 20-Base Strong Pseudoprimes: Kernel-Verified Certificates, Order Criteria, and Exact Sieve Laws"
+  },
+  {
+   "doi": "10.5281/zenodo.25458494",
+   "updated": "2026-12-20T18:01:39Z",
+   "title": "Prime pairs with matching Legendre symbols"
+  },
+  {
+   "doi": "10.5281/zenodo.25457800",
+   "updated": "2026-12-20T17:11:14Z",
+   "title": "Riemann Zeta Zeros, Simple Zeros and the Weil Explicit Formula: Conditional Law IX with Constant 4π, Pair Correlation Barrier and Prime Pairs, OEIS A401172 (Version 22, NovaraX)"
+  },
+  {
+   "doi": "10.5281/zenodo.25424286",
+   "updated": "2026-12-19T17:23:04Z",
+   "title": "GRACE: An Independently Developed Non-LLM Developmental Pure-Reasoning AI. Maximal packings of prime pairs. Unused primes under two simultaneous score thresholds"
+  },
+  {
+   "doi": "10.5281/zenodo.25419820",
+   "updated": "2026-12-19T14:27:33Z",
+   "title": "GRACE: An Independently Developed Non-LLM Developmental Pure-Reasoning AI. Packing prime pairs with protected sums. A log-free bound for the uncovered primes"
+  },
+  {
+   "doi": "10.5281/zenodo.25418379",
+   "updated": "2026-12-19T13:26:44Z",
+   "title": "Integer Sequences Associated with the Shift Machine for the Second Goldbach Layer"
+  },
+  {
+   "doi": "10.5281/zenodo.25417592",
+   "updated": "2026-12-19T12:57:02Z",
+   "title": "Goldbach Layer Iteration"
+  },
+  {
+   "doi": "10.5281/zenodo.22667574",
+   "updated": "2026-12-19T12:49:58Z",
+   "title": "The Goldbach Conjecture: A Categorical Structural Resolution by Odd-Square Paving and Paired Prime Spectra"
+  },
+  {
+   "doi": "10.5281/zenodo.25415303",
+   "updated": "2026-12-19T10:42:41Z",
+   "title": "GRACE: An Independently Developed Non-LLM Developmental Pure-Reasoning AI. Eight-variable bounds for prime pairs. Distinct sums between consecutive squares"
+  },
+  {
+   "doi": "10.5281/zenodo.25394530",
+   "updated": "2026-12-18T18:17:37Z",
+   "title": "Pmin and Qmax Formulas for Goldbach Prime Pairs"
+  },
+  {
+   "doi": "10.5281/zenodo.25365396",
+   "updated": "2026-12-18T02:07:07Z",
+   "title": "GRACE: An Independently Developed Non-LLM Developmental Pure-Reasoning AI and Endpoint Sampling for Prime Pairs"
+  },
+  {
+   "doi": "10.5281/zenodo.24682553",
+   "updated": "2026-12-17T20:51:35Z",
+   "title": "Goldbach representations with a summand at most X^(0.37+ε) for almost all even integers in (X,X+X^(3/4)]"
+  },
+  {
+   "doi": "10.5281/zenodo.25339930",
+   "updated": "2026-12-17T18:27:39Z",
+   "title": "Prime pairs with ultrafriable differences and maximal concentration of inverse powers"
+  },
+  {
+   "doi": "10.5281/zenodo.25012471",
+   "updated": "2026-12-17T08:41:57Z",
+   "title": "Note (version 7): A Shift Conjecture for the Second Goldbach Layer — Formal Statement, Modular Structure, Hardest Classes, Model Tests, and the Link to Small Prime Gaps"
+  },
+  {
+   "doi": "10.5281/zenodo.25314953",
+   "updated": "2026-12-17T04:24:37Z",
+   "title": "Henriksson-Prime-pairs-from-random-walks-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25313943",
+   "updated": "2026-12-17T03:23:57Z",
+   "title": "Henriksson-Prime-pairs-and-polynomial-norms-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25312567",
+   "updated": "2026-12-17T02:30:24Z",
+   "title": "Henriksson-Factorial-cumulants-and-prime-pairs-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25432385",
+   "updated": "2026-12-19T23:21:27Z",
+   "title": "Central Möbius Divisor Sums and the Square-Root Transition in Goldbach's Problem"
+  },
+  {
+   "doi": "10.48550/arxiv.2612.29402",
+   "updated": "2026-12-18T06:38:19Z",
+   "title": "Arbitrarily long geometric progressions in the shifted primes"
+  },
+  {
+   "doi": "10.5281/zenodo.25332635",
+   "updated": "2026-12-17T14:54:19Z",
+   "title": "Part IV: Twin Primes and Binary Goldbach over Finite Fields, Odd-Characteristic Shifted-Prime Mobius Cancellation, Exponential Chowla, and Cartier Slices"
+  },
+  {
+   "doi": "10.5281/zenodo.21534151",
+   "updated": "2026-12-17T15:14:16Z",
+   "title": "Conjetura de los primos gemelos y Polignac en el submodelo TPNI: hexágono vertical y forma parabólica. Teoremas 1-6"
+  },
+  {
+   "doi": "10.5281/zenodo.25286331",
+   "updated": "2026-12-16T11:09:18Z",
+   "title": "Part IV: Fixed Odd-Characteristic Shifted-Prime Mobius Cancellation, Characteristic-Three Goldbach Approximations, Pure-1D Exponential Chowla, and Cartier Slices"
+  },
+  {
+   "doi": "10.5281/zenodo.25262978",
+   "updated": "2026-12-16T01:14:48Z",
+   "title": "Six shifted primes for every positive rational"
+  },
+  {
+   "doi": "10.48550/arxiv.2603.11196",
+   "updated": "2026-12-14T05:45:40Z",
+   "title": "Arithmetic limiting laws over shifted primes: Hausdorff dimension zero, Fourier decay, and absolute continuity"
+  },
+  {
+   "doi": "10.5281/zenodo.25149909",
+   "updated": "2026-12-13T09:44:40Z",
+   "title": "Sieve Parity Barrier & Simultaneous Primality in Bateman-Horn Conjecture Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements."
+  },
+  {
+   "doi": "10.5281/zenodo.25143473",
+   "updated": "2026-12-13T05:12:30Z",
+   "title": "Lower bounds for a two-frequency sieve on shifted primes: finite computations for the index of 2"
+  },
+  {
+   "doi": "10.48550/arxiv.2612.15815",
+   "updated": "2026-12-11T05:18:34Z",
+   "title": "Two-point Chowla and multiplicative functions at shifted primes"
+  },
+  {
+   "doi": "10.5281/zenodo.24986378",
+   "updated": "2026-12-08T20:31:56Z",
+   "title": "Shifted primes: further consequences of a bilinear hypothesis"
+  },
+  {
+   "doi": "10.5281/zenodo.24986032",
+   "updated": "2026-12-08T20:29:13Z",
+   "title": "Multiplicative functions on shifted primes under a bilinear hypothesis"
+  },
+  {
+   "doi": "10.48550/arxiv.2601.10113",
+   "updated": "2026-12-08T10:58:40Z",
+   "title": "Shifted bilinear sums of Salié sums and the distribution of modular square roots of shifted primes"
+  },
+  {
+   "doi": "10.48550/arxiv.2612.10726",
+   "updated": "2026-12-08T10:25:32Z",
+   "title": "Quantitative polynomial Szemerédi theorems along shifted primes with nil-Bohr restrictions"
+  },
+  {
+   "doi": "10.5281/zenodo.24961489",
+   "updated": "2026-12-08T02:40:50Z",
+   "title": "Kloosterman and Hyper-Kloosterman Sums at Shifted Primes: Horizontal Moments and Gaussian Laws"
+  },
+  {
+   "doi": "10.5281/zenodo.24890209",
+   "updated": "2026-12-07T02:59:17Z",
+   "title": "Polignac's Conjecture: Every Even Gap, How Often and Where First — A Census of Prime Gaps to 10^12, the Exact Law of Small Gaps, and a Model That Reaches the Largest"
+  },
+  {
+   "doi": "10.5281/zenodo.24901152",
+   "updated": "2026-12-06T18:33:40Z",
+   "title": "The second moment of Kloosterman sums at shifted primes as a function of the numerator"
+  },
+  {
+   "doi": "10.5281/zenodo.24897842",
+   "updated": "2026-12-06T16:26:18Z",
+   "title": "Absolute and mixed horizontal moments of Kloosterman and hyper-Kloosterman sums at shifted primes"
+  },
+  {
+   "doi": "10.5281/zenodo.24544191",
+   "updated": "2026-12-05T13:14:06Z",
+   "title": "Prime-power multiplicity of shifted primes in short windows, II: beyond the exponent one third"
+  },
+  {
+   "doi": "10.5281/zenodo.24836930",
+   "updated": "2026-12-04T16:25:44Z",
+   "title": "Goldbach representations at the e^γ ln ln m scale: primorial domination, double-exponential tails, and shifted-prime moments"
+  },
+  {
+   "doi": "10.5281/zenodo.24812355",
+   "updated": "2026-12-04T04:41:44Z",
+   "title": "From the Geometry of the Parity Barrier to the Generative Geometry of Mathematical Obstructions: Universal Tree Structures, Diophantine Rigidity, Information Geometry, Spontaneous Symmetry Breaking, Global Arithmetic Networks, and Quadratic Automorphic Constraints (Papers 09–15)"
+  },
+  {
+   "doi": "10.5281/zenodo.25451099",
+   "updated": "2026-12-20T12:35:44Z",
+   "title": "[Series 6]Ontological Tracing of Mathematical Conundrums within the Dao‑Data‑Field Ontology: P versus NP and the Goldbach Conjecture"
+  },
+  {
+   "doi": "10.5281/zenodo.25447588",
+   "updated": "2026-12-20T11:15:06Z",
+   "title": "centered.triangle.log.saving: Barriers, Almost-All Theorem AA, and Experimental Archive for Average Goldbach Representations"
+  },
+  {
+   "doi": "10.5281/zenodo.25260444",
+   "updated": "2026-12-16T00:30:41Z",
+   "title": "Multiplicative Stability of the Goldbach Confinement Operator: Asymptotics, Normalization Dependence, and a Prime-Entanglement Perspective"
+  },
+  {
+   "doi": "10.5281/zenodo.25428394",
+   "updated": "2026-12-19T20:20:02Z",
+   "title": "Breaking Grimmelt's 7/120 Short-Interval Binary Goldbach Threshold via Fixed-Modulus Harman–Watt–Wong Type-I_2, Zero-q-Loss Chen–Gupta–Li Collapse, and Multilinear Buchstab Sieving"
+  },
+  {
+   "doi": "10.5281/zenodo.25368161",
+   "updated": "2026-12-20T07:02:51Z",
+   "title": "Standalone Lean 4 Equivalence Proof of Goldbach's Conjecture via Uniform 1/p Fluctuation Sync (JSP-000008)"
+  },
+  {
+   "doi": "10.5281/zenodo.25433649",
+   "updated": "2026-12-20T01:59:35Z",
+   "title": "On Goldbach Partitions P+Q = 6K with P² + Q² + PQ prime"
+  },
+  {
+   "doi": "10.5281/zenodo.25435129",
+   "updated": "2026-12-20T01:42:09Z",
+   "title": "Goldbach's Conjecture — Towards the Inconsistency of Arithmetic"
+  },
+  {
+   "doi": "10.5281/zenodo.25421401",
+   "updated": "2026-12-19T22:55:08Z",
+   "title": "Three labels in a Goldbach factorization graph"
+  },
+  {
+   "doi": "10.5281/zenodo.25420986",
+   "updated": "2026-12-19T22:47:08Z",
+   "title": "Branching and multiplicative independence in Goldbach factorization graphs"
+  },
+  {
+   "doi": "10.5281/zenodo.25311285",
+   "updated": "2026-12-17T00:59:01Z",
+   "title": "Goldbach Proofs: Open Conjecture Platform"
+  },
+  {
+   "doi": "10.5281/zenodo.25423772",
+   "updated": "2026-12-19T17:03:02Z",
+   "title": "Goldbach H1 in Lean 4 — a weighted Möbius bound for the short-divisor reduction"
+  },
+  {
+   "doi": "10.5281/zenodo.25377854",
+   "updated": "2026-12-18T10:28:30Z",
+   "title": "Direction One v38: Unconditional Dilution Law -- Goldbach Sieve Upper Bound and the Quantitative Parity-Loss Constant"
+  },
+  {
+   "doi": "10.5281/zenodo.25165521",
+   "updated": "2026-12-15T08:42:23Z",
+   "title": "Factorization of Prime and Almost-Prime Gaps at the Random-Pairing Fluctuation Scale"
+  },
+  {
+   "doi": "10.5281/zenodo.25133131",
+   "updated": "2026-12-14T12:19:59Z",
+   "title": "Distribution and Divisibility Thresholds for a Truncated Selberg Sieve Sum"
+  },
+  {
+   "doi": "10.5281/zenodo.25140036",
+   "updated": "2026-12-13T01:25:49Z",
+   "title": "Fourth Character Moments and Spectral Delocalization in a Conditional Framework for the Binary Goldbach Problem"
+  },
+  {
+   "doi": "10.5281/zenodo.25344637",
+   "updated": "2026-12-17T22:35:54Z",
+   "title": "Algebraic Analysis of Quadratic Sequences with Constant Second Differences and Twin Prime Distribution"
+  },
+  {
+   "doi": "10.5281/zenodo.25343618",
+   "updated": "2026-12-17T20:55:14Z",
+   "title": "Teoría Simétrica de las Particiones de Goldbach: anatomía experimental de la barrera de paridad en coordenadas simétricas"
+  },
+  {
+   "doi": "10.5281/zenodo.25265024",
+   "updated": "2026-12-17T18:05:56Z",
+   "title": "Connexion between Riemann and Twin Primes, and XXX Twin Prime little Conjectures"
+  },
+  {
+   "doi": "10.5281/zenodo.25336249",
+   "updated": "2026-12-17T17:20:46Z",
+   "title": "From the Cosmic Spiral to Controlled Spectral Diagnostics: Twin-Prime Artifacts, Dirichlet Character Parity, Anomaly Audits, and Spacing Statistics for ζ(s) and L(s, χ4)"
+  },
+  {
+   "doi": "10.5281/zenodo.25324417",
+   "updated": "2026-12-17T10:42:14Z",
+   "title": "Henriksson-Twin-Primes-and-Three-Residue-Classes-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25323689",
+   "updated": "2026-12-17T10:21:42Z",
+   "title": "Henriksson-Polynomial-Zeros-and-Twin-Primes-v1"
+  },
+  {
+   "doi": "10.48550/arxiv.2612.25640",
+   "updated": "2026-12-17T05:49:41Z",
+   "title": "On the Proof of the Twin Prime Conjecture"
+  },
+  {
+   "doi": "10.5281/zenodo.20623675",
+   "updated": "2026-12-17T05:38:24Z",
+   "title": "DRAFT A Proof of the Twin Prime Conjecture Based on the Circle Method and Fourier Analysis"
+  },
+  {
+   "doi": "10.5281/zenodo.25221910",
+   "updated": "2026-12-17T03:52:15Z",
+   "title": "Lean4-Formalized A Proof of the Strong Goldbach Conjecture 1+1 and the Hardy–Littlewood Asymptotic for All Sufficiently Large Even Integers under the Riemann Hypothesis"
+  },
+  {
+   "doi": "10.5281/zenodo.24840706",
+   "updated": "2026-12-16T10:38:48Z",
+   "title": "Goldbach Conjecture: Symmetric Coordinate Pairing, 210-Wheel Filtering, and Forward Counting-Sieve Audit"
+  },
+  {
+   "doi": "10.5281/zenodo.24836964",
+   "updated": "2026-12-16T10:38:30Z",
+   "title": "Twin Prime Conjecture"
+  },
+  {
+   "doi": "10.6084/m9.figshare.35341870.v1",
+   "updated": "2026-12-16T08:06:03Z",
+   "title": "Untitled Linear Algebraic Containers and Lucas Sequences: Algorithms for Giant Twin Prime Search and Cryptographic Generation (2048–4096 bits)"
+  },
+  {
+   "doi": "10.5281/zenodo.25255126",
+   "updated": "2026-12-16T19:25:47Z",
+   "title": "The largest prime gap from the eight-level base table: the tail of the gap lengths from the holes of the wheels, the expected maximal gap, and Cramér's constant"
+  },
+  {
+   "doi": "10.5281/zenodo.24704768",
+   "updated": "2026-12-18T01:07:07Z",
+   "title": "Al-Noor Model: 4D Dynamical Modeling of the Riemann Zeta Function and Self-Generated Gravitational Wells from Prime Gap Interference"
+  },
+  {
+   "doi": "10.5281/zenodo.25349427",
+   "updated": "2026-12-17T21:58:43Z",
+   "title": "Prime gaps of at most six under the Elliott–Halberstam conjecture"
+  },
+  {
+   "doi": "10.17613/r3cwx-d8b81",
+   "updated": "2026-12-17T17:18:53Z",
+   "title": "Uniform Random Partitions into Perfect-Power Numbers of Pieces: Harmonic Sums, Apéry's Constant, Prime Gaps, and Dirichlet L-Functions"
+  },
+  {
+   "doi": "10.5281/zenodo.25337633",
+   "updated": "2026-12-17T17:17:48Z",
+   "title": "Prime-Gaps-at-Cubes-v2"
+  },
+  {
+   "doi": "10.5281/zenodo.25325311",
+   "updated": "2026-12-17T13:29:54Z",
+   "title": "Prime-gaps-from-pair-correlation-at-cubes-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.24571699",
+   "updated": "2026-12-16T20:30:42Z",
+   "title": "Unbroken Ground and the Undefeated One: On the Philosophy of Prime Gaps"
+  },
+  {
+   "doi": "10.5281/zenodo.25301525",
+   "updated": "2026-12-16T17:35:26Z",
+   "title": "A Conditional Pattern in First Occurrences of Prime Gaps"
+  },
+  {
+   "doi": "10.5281/zenodo.25299615",
+   "updated": "2026-12-16T16:56:23Z",
+   "title": "The Tame Depth of the Prime Gap Difference Triangle: An Experimental Note (v1.0)"
+  },
+  {
+   "doi": "10.5281/zenodo.25277594",
+   "updated": "2026-12-16T08:32:48Z",
+   "title": "Reinventing the Wheel on Purpose: An AI Replication Study of Granville's Refined Goldbach Conjecture"
+  },
+  {
+   "doi": "10.5281/zenodo.25310894",
+   "updated": "2026-12-17T00:36:51Z",
+   "title": "Henriksson-Zeta-and-prime-pairs-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25301078",
+   "updated": "2026-12-16T18:25:35Z",
+   "title": "Zeta-zero gaps and prime pairs: a conditional bound with an exponent below 1"
+  },
+  {
+   "doi": "10.5281/zenodo.25036905",
+   "updated": "2026-12-16T16:52:15Z",
+   "title": "Structural Positioning Framework of Even Prime Pairs and High‑Order Measurement Based on Unit‑1 Carrier System and Circular Symmetry Generation Rule"
+  },
+  {
+   "doi": "10.5281/zenodo.18263783",
+   "updated": "2026-12-19T12:49:59Z",
+   "title": "The Goldbach Conjecture: A Structural Criterion for Its Resolution by Odd-Square Paving and Paired Prime Spectra (Lean-Verified)"
+  },
+  {
+   "doi": "10.5281/zenodo.25410534",
+   "updated": "2026-12-19T08:36:29Z",
+   "title": "Direction One v40: Structural Interval of Parity Loss -- Selberg Factor-2 Lower Bound and the Goldbach Dilution Ratio"
+  },
+  {
+   "doi": "10.5281/zenodo.25409012",
+   "updated": "2026-12-19T07:40:41Z",
+   "title": "Des ponts géométriques vers Goldbach ? I. Les ellipses de Claude"
+  },
+  {
+   "doi": "10.5281/zenodo.25409063",
+   "updated": "2026-12-19T07:30:19Z",
+   "title": "Shinsuke-Hamaji/goldbach-twinprime-proof-lean4: Constructive Reduction of Goldbach's Conjecture via Uniform \\(1/p\\) Fluctuation Sync in Standalone Lean 4"
+  },
+  {
+   "doi": "10.5281/zenodo.25197652",
+   "updated": "2026-12-19T01:39:59Z",
+   "title": "A Strengthened Binary Goldbach Theorem"
+  },
+  {
+   "doi": "10.5281/zenodo.25398574",
+   "updated": "2026-12-18T21:23:20Z",
+   "title": "Fixed-Modulus Gallagher Duality for Short-Interval Goldbach Representations and Bilinear Type-II Limits of Guth-Maynard Large-Value Estimates"
+  },
+  {
+   "doi": "10.5281/zenodo.25364972",
+   "updated": "2026-12-18T03:04:24Z",
+   "title": "Alcanzabilidad Aditiva en Dos Pasos y Selección Modular Espectral sobre Haces de Contacto Finitos de Cayley–Goldbach"
+  },
+  {
+   "doi": "10.5281/zenodo.25362486",
+   "updated": "2026-12-17T23:46:12Z",
+   "title": "Henriksson-Rational-Sampling-and-Binary-Goldbach-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25343575",
+   "updated": "2026-12-17T20:13:29Z",
+   "title": "The Legendre sieve for Goldbach pairs: the truncation constant e^gamma/2, a hyperbola expectation, and where the unproved error sits"
+  },
+  {
+   "doi": "10.5281/zenodo.25323050",
+   "updated": "2026-12-17T15:08:00Z",
+   "title": "goldbach-anderson-lean: formalización en Lean 4"
+  },
+  {
+   "doi": "10.5281/zenodo.25324281",
+   "updated": "2026-12-17T10:33:39Z",
+   "title": "Henriksson-Short-Translations-and-Binary-Goldbach-v1"
+  },
+  {
+   "doi": "10.5281/zenodo.25318506",
+   "updated": "2026-12-17T07:16:23Z",
+   "title": "Stereographic Projection Proof of the Generalized Goldbach Conjecture"
+  },
+  {
+   "doi": "10.5281/zenodo.25261190",
+   "updated": "2026-12-16T00:18:00Z",
+   "title": "On the Decidability of the Strong Goldbach Conjecture and the Unsoundness of ZFC and PA"
+  },
+  {
+   "doi": "10.5281/zenodo.25175970",
+   "updated": "2026-12-16T21:27:58Z",
+   "title": "Short-Interval Parity Paradox in Strong Goldbach Conjecture Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements."
+  },
+  {
+   "doi": "10.5281/zenodo.24994764",
+   "updated": "2026-12-16T08:29:00Z",
+   "title": "Goldbach Lab Suite: Code and Data for Fixed-Shift Correlations of the Goldbach Singular Series"
+  }
+ ]
+}

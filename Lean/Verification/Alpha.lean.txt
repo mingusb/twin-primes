@@ -1,0 +1,34 @@
+import Lean
+open Lean
+def nameEq (n m : Name) : Bool :=
+ n == m || (n.hasMacroScopes && m.hasMacroScopes && n.eraseMacroScopes == m.eraseMacroScopes)
+partial def generatedOnly (a b : Expr) : Bool :=
+ if Expr.equal a b then true
+ else match a,b with
+ | .app f x, .app g y => generatedOnly f g && generatedOnly x y
+ | .lam n t e info, .lam m t' e' info' | .forallE n t e info,.forallE m t' e' info' =>
+    nameEq n m && info == info' && generatedOnly t t' && generatedOnly e e'
+ | .letE n t e x d,.letE m t' e' x' d' =>
+    nameEq n m && d == d' && generatedOnly t t' && generatedOnly e e' && generatedOnly x x'
+ | .mdata x a',.mdata y b' => x == y && generatedOnly a' b'
+ | .proj n i x,.proj n' i' y => n == n' && i == i' && generatedOnly x y
+ | _,_ => false
+def main (args : List String) : IO Unit := do
+  let [oldDir,newDir,rows] := args | throw (IO.userError "paths")
+  initSearchPath (← findSysroot)
+  let path ← searchPathRef.get
+  searchPathRef.set (System.FilePath.mk oldDir :: path)
+  let old ← importModules #[{module := "Solution".toName}] {}
+  searchPathRef.set (System.FilePath.mk newDir :: path)
+  let fresh ← importModules #[{module := "Solution".toName}] {}
+  let mut changes := 0
+  for r in (← IO.FS.readFile rows).trimAscii.toString.splitOn "\n" do
+    let n := (r.splitOn "\t").getLast!.toName
+    let some a := old.find? n | throw (IO.userError s!"unknown {n}")
+    let some b := fresh.find? n | throw (IO.userError s!"missing {n}")
+    let some x := a.value? (allowOpaque:=true) | throw (IO.userError s!"no old term {n}")
+    let some y := b.value? (allowOpaque:=true) | throw (IO.userError s!"no term {n}")
+    let ok := Expr.equal a.type b.type && Expr.eqv x y && generatedOnly x y
+    IO.println s!"{n}\tgenerated binder names only = {ok}\talpha = {Expr.eqv x y}"
+    if !ok then changes := changes+1
+  if changes > 0 then throw (IO.userError s!"{changes} actual changes")

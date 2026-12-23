@@ -1,0 +1,7 @@
+[[method]]
+name = "2 and 7"
+source = "SieveExchange.residues, divisibility by 2 and 7"
+module = "SieveExchange"
+entry = "SieveExchange.residues"
+kind = "column"
+args = [7]

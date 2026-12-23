@@ -1,0 +1,386 @@
+{
+  "axes": {
+    "allRows": 49,
+    "sliderGrid": "7756763289881415286189672776960000000000000000000",
+    "ticks": 6148,
+    "controlMap": {
+      "exp": {
+        "ticks": 67,
+        "distinct": 67,
+        "changes": [
+          "slots",
+          "bill",
+          "maxPrice",
+          "I11",
+          "I13"
+        ],
+        "routes": []
+      },
+      "stages": {
+        "ticks": 25,
+        "distinct": 25,
+        "changes": [
+          "slots",
+          "bill",
+          "maxPrice",
+          "I13",
+          "I20"
+        ],
+        "routes": []
+      },
+      "price": {
+        "ticks": 40,
+        "distinct": 40,
+        "changes": [
+          "bill"
+        ],
+        "routes": []
+      },
+      "k": {
+        "ticks": 12,
+        "distinct": 12,
+        "changes": [
+          "viaP",
+          "viaT",
+          "residual",
+          "I7",
+          "I8",
+          "I9",
+          "I19"
+        ],
+        "routes": []
+      },
+      "pcap": {
+        "ticks": 20,
+        "distinct": 20,
+        "changes": [
+          "P",
+          "viaP",
+          "residual"
+        ],
+        "routes": []
+      },
+      "tcap": {
+        "ticks": 20,
+        "distinct": 20,
+        "changes": [
+          "T",
+          "viaT",
+          "residual"
+        ],
+        "routes": []
+      },
+      "twins": {
+        "ticks": 31,
+        "distinct": 31,
+        "changes": [
+          "V",
+          "viaP",
+          "viaT",
+          "residual"
+        ],
+        "routes": []
+      },
+      "scoreChange": {
+        "ticks": 121,
+        "distinct": 121,
+        "changes": [
+          "maxPrice",
+          "safeMass",
+          "adjust",
+          "prime",
+          "smooth",
+          "E16",
+          "E17",
+          "E18",
+          "I10",
+          "I12",
+          "I21"
+        ],
+        "routes": []
+      },
+      "weightChange": {
+        "ticks": 121,
+        "distinct": 121,
+        "changes": [
+          "maxPrice",
+          "safeMass",
+          "adjust",
+          "smooth",
+          "E17",
+          "I10",
+          "I12",
+          "I21"
+        ],
+        "routes": []
+      },
+      "credits": {
+        "ticks": 101,
+        "distinct": 101,
+        "changes": [
+          "head",
+          "remaining",
+          "amount",
+          "keep",
+          "narrow",
+          "E21",
+          "E22",
+          "E23"
+        ],
+        "routes": [
+          "rejection"
+        ]
+      },
+      "credit3": {
+        "ticks": 101,
+        "distinct": 101,
+        "changes": [
+          "head",
+          "remaining",
+          "amount",
+          "keep",
+          "narrow",
+          "E21",
+          "E22",
+          "E23"
+        ],
+        "routes": [
+          "rejection"
+        ]
+      },
+      "ceilingShift": {
+        "ticks": 121,
+        "distinct": 121,
+        "changes": [
+          "head",
+          "remaining",
+          "cap",
+          "multiplier",
+          "E20",
+          "I14"
+        ],
+        "routes": [
+          "rejection",
+          "filter consistency"
+        ]
+      },
+      "m": {
+        "ticks": 15,
+        "distinct": 15,
+        "changes": [
+          "head",
+          "remaining"
+        ],
+        "routes": [
+          "rejection"
+        ]
+      },
+      "loss": {
+        "ticks": 141,
+        "distinct": 141,
+        "changes": [
+          "remaining",
+          "trialLoss"
+        ],
+        "routes": [
+          "rejection"
+        ]
+      },
+      "width": {
+        "ticks": 200,
+        "distinct": 200,
+        "changes": [
+          "sum",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "routes": []
+      },
+      "overlap": {
+        "ticks": 101,
+        "distinct": 101,
+        "changes": [
+          "sum",
+          "E2",
+          "E3"
+        ],
+        "routes": []
+      },
+      "tail": {
+        "ticks": 101,
+        "distinct": 101,
+        "changes": [
+          "sum",
+          "E2"
+        ],
+        "routes": []
+      },
+      "cut": {
+        "ticks": 2000,
+        "distinct": 2000,
+        "changes": [
+          "E8",
+          "I4"
+        ],
+        "routes": []
+      },
+      "list": {
+        "ticks": 134,
+        "distinct": 134,
+        "changes": [
+          "E7",
+          "E8"
+        ],
+        "routes": []
+      },
+      "bulk": {
+        "ticks": 9,
+        "distinct": 9,
+        "changes": [
+          "I2",
+          "I4"
+        ],
+        "routes": []
+      },
+      "scale": {
+        "ticks": 100,
+        "distinct": 100,
+        "changes": [
+          "E9"
+        ],
+        "routes": []
+      },
+      "j": {
+        "ticks": 86,
+        "distinct": 86,
+        "changes": [
+          "I15"
+        ],
+        "routes": []
+      },
+      "errors": {
+        "ticks": 1000,
+        "distinct": 1000,
+        "changes": [
+          "I18"
+        ],
+        "routes": []
+      },
+      "debit": {
+        "ticks": 1000,
+        "distinct": 1000,
+        "changes": [
+          "I18"
+        ],
+        "routes": []
+      },
+      "v": {
+        "ticks": 481,
+        "distinct": 481,
+        "changes": [
+          "correction"
+        ],
+        "routes": []
+      }
+    },
+    "directOrWindow": [
+      "ceilingShift",
+      "credit3",
+      "credits",
+      "loss",
+      "m"
+    ],
+    "computedRows": 28,
+    "otherRows": [
+      "E1",
+      "E5",
+      "E6",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E19",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "I1",
+      "I3",
+      "I5",
+      "I6",
+      "I16",
+      "I17"
+    ],
+    "scope": "Each slider tick against the default worksheet, plus the interaction checks in enumeration.json. Fixed rows may supply constants or definitions. The E26 correction is separate from its reference row."
+  },
+  "pins": {
+    "textFields": [
+      "a",
+      "l",
+      "c",
+      "windowR",
+      "directR",
+      "Ah",
+      "Ad",
+      "An",
+      "Af",
+      "As",
+      "Aw",
+      "Bh",
+      "Bd",
+      "Bf",
+      "Bs",
+      "Bw",
+      "Cerror",
+      "Cd",
+      "Cf",
+      "Cs",
+      "Cw",
+      "Cmiddle"
+    ],
+    "roundTrips": 44,
+    "rejectionMasks": 272,
+    "scope": "All sixteen combinations of four fixed or free pins at direct, fifteen fixed multipliers and free multiplier. Uses the displayed coefficients and R=0.4."
+  },
+  "menu": {
+    "slots": [
+      "A",
+      "M or off",
+      "B",
+      "C",
+      "N"
+    ],
+    "sizes": [
+      33,
+      11,
+      22,
+      450,
+      6
+    ],
+    "combinations": "21562200",
+    "uniqueSizes": [
+      33,
+      11,
+      22,
+      396,
+      4
+    ],
+    "points": "12649824",
+    "pools": 413,
+    "positiveWithoutSeparation": 0,
+    "zeroWitness": {
+      "T": 0,
+      "N": 0,
+      "D": 0,
+      "F": "67034643/62500000"
+    },
+    "withAssumed80Percent": "12644884",
+    "lowestStrictFarThreshold": "7972433329/9972500000",
+    "highestStrictFarThreshold": "528535801/593458646",
+    "scope": "Finite unsigned menus after intersecting the proved N and C triple caps. Includes explicitly hypothetical combinations. The all-far allocation covers the entire menu without any sign, score or far input. The 80% column tests one hypothetical A share."
+  }
+}

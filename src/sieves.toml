@@ -1,0 +1,16 @@
+# SieveExchange.joint_success certifies this example in the appendix.
+[[method]]
+name = "2 and 3"
+source = "SieveExchange.residues, divisibility by 2 and 3"
+module = "SieveExchange"
+entry = "SieveExchange.residues"
+kind = "column"
+args = [3]
+
+[[method]]
+name = "2 and 5"
+source = "SieveExchange.residues, divisibility by 2 and 5"
+module = "SieveExchange"
+entry = "SieveExchange.residues"
+kind = "column"
+args = [5]

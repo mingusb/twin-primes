@@ -1,0 +1,8 @@
+module
+public import ChenGridPrelude
+@[expose] public section
+namespace Calculator.ChenGrid
+set_option maxHeartbeats 400000000
+set_option maxRecDepth 8192
+theorem quotientBlock8 : subtotal 160 (fun i => slab 896 i false) 4 = 3803084156608849 := by decide +kernel
+end Calculator.ChenGrid

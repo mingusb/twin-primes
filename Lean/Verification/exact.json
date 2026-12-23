@@ -1,0 +1,18 @@
+{
+ "cited_theorems": 2034,
+ "original_source_declarations_in_kernel_closure": 65826,
+ "unchanged_strict": 65819,
+ "compiler_generated_binder_name_changes_only": [
+  "PrimeWindows.Gap.Frequency.earned",
+  "PrimeWindows.Gap.Frequency.Selective.common_grants",
+  "PrimeWindows.Gap.Frequency.joint",
+  "Calculator.Added.choice",
+  "Strip.relative_error",
+  "GapTwo.Switch.estimate",
+  "PrimeWindows.Gap.Frequency.Common"
+ ],
+ "other_changes": 0,
+ "changed_proposition_types": 0,
+ "changed_export_bytes": 8,
+ "axiom_audit": "identical names, module origins, type sizes and axioms on all 2034 cited theorems"
+}

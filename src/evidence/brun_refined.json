@@ -1,0 +1,40 @@
+{
+  "date_utc": "2026-12-20",
+  "lean": "4.36.0",
+  "prerequisite": "brun_replay.json",
+  "sha256": {
+    "FineKernel.lean": "f6ec3f3de9d63602addb270535f0edf96f005c6fead3e6cab974e8a38f43edb8",
+    "FineLog.lean": "1f1724cb94fcf3f6a138e5f4c82325539bb34c45a549ea5cb9bcdf5df3803a7a",
+    "FineCover.lean": "ff9cd1182136390043a105f1f6c1a73487fbe7a7f7481c54a833dbec4f7111ca",
+    "FineTotal.lean": "677f0b505fd971374d5403b7cdbadcfd210b6b606e6cf0c6238cb3b989b122da",
+    "FineResult.lean": "a9cf605623ac755e2d76202f5664f3cffb431f89a769d38921e8b8459ded1977",
+    "FinePart0.lean": "4ca039d04afbe9b7c799b3d576febde28e03ba8a55081c74efb55a9f1e33c958",
+    "FinePart1.lean": "574699b8bc7976346a0dee35854c305cec5bc0520c69d659d2a687f7f753c89c",
+    "FinePart2.lean": "af243e1d44386fcbce0c089ebd47ace8d9af7dd21f2a9e10196642fb3e12abbb"
+  },
+  "checks": {
+    "build": 8,
+    "leanchecker": 8,
+    "lean4lean": 8
+  },
+  "lean4lean_declarations": {
+    "FineCover": 11,
+    "FineKernel": 13,
+    "FineLog": 17,
+    "FinePart0": 74,
+    "FinePart1": 74,
+    "FinePart2": 74,
+    "FineResult": 5,
+    "FineTotal": 113
+  },
+  "total_declarations": 381,
+  "axioms": {
+    "Table19.fineFull1": [],
+    "PrimeWindows.Brun.refined_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "note": "Same checked Table19 data and BrunResult. The empirical inputs and the analytic tail are hypotheses."
+}

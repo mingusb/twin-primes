@@ -1,0 +1,85 @@
+# One table per observation. The order controls the incremental audit.
+# yes / no rows add signed integer points. Omitted types earn 0. None abstains.
+# Types: prime, close, wide, three, four. Groups: composite, two, many.
+# Exclusions take precedence over exploratory votes. The original +19/-1 test is reported separately.
+
+[cutoff]
+exclude_yes = ["wide","many"]
+exclude_no = ["prime","close"]
+test = "strict"
+yes = { prime = 1, close = 1 }
+no = { wide = 1, many = 1 }
+
+[base2]
+exclude_no = ["prime"]
+test = "fermat"
+args = [2]
+yes = { prime = 1 }
+no = { composite = 1 }
+
+[square]
+exclude_yes = ["prime","wide","three"]
+test = "square"
+yes = { close = 1, four = 1 }
+
+[small_divisor]
+exclude_yes = ["prime","close"]
+exclude_no = ["many"]
+test = "small"
+yes = { wide = 1, many = 1 }
+no = { prime = 1, two = 1 }
+
+[first_remainder]
+exclude_no = ["prime","two"]
+test = "cofactor"
+args = [1, 2]
+yes = { wide = 1 }
+no = { many = 1 }
+
+[second_remainder]
+exclude_no = ["prime","two","three"]
+test = "cofactor"
+args = [2, 2]
+yes = { three = 1 }
+no = { four = 1 }
+
+[cube]
+exclude_yes = ["prime","two","four"]
+test = "cube"
+yes = { three = 1 }
+
+[first_extra]
+exclude_no = ["prime","two"]
+test = "cofactor"
+args = [1, "3..13"]
+yes = { wide = 1 }
+no = { many = 1 }
+
+[second_split]
+exclude_yes = ["prime","two"]
+exclude_no = ["prime","close","four"]
+test = "cofactor_small"
+args = []
+yes = { many = 1 }
+no = { wide = 1, three = 1 }
+
+[strong0]
+exclude_no = ["prime"]
+test = "strong"
+args = [0, "2..3"]
+yes = { prime = 1 }
+no = { composite = 1 }
+
+[strong1]
+exclude_no = ["prime","two"]
+test = "strong"
+args = [1, "2..5"]
+yes = { wide = 1 }
+no = { many = 1 }
+
+[strong2]
+exclude_no = ["prime","two","three"]
+test = "strong"
+args = [2, "2..5"]
+yes = { three = 1 }
+no = { four = 1 }

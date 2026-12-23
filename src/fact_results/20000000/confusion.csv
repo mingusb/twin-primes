@@ -1,0 +1,6 @@
+actual,voted_prime,voted_close,voted_wide,voted_three,voted_four,tie,conflict
+prime,89346,0,0,0,0,0,0
+close,0,1769,0,0,0,0,0
+wide,0,0,114491,0,0,0,0
+three,0,0,0,29883,0,0,0
+four,0,0,0,0,911,0,0

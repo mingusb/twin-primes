@@ -1,0 +1,12 @@
+{
+  "status": 0,
+  "elapsed": 140.58,
+  "sha256_binary": "8612b5b98e21d4db0a5606b47dfc39e970afdde8fd8f365e2ee681821affa0f0",
+  "cmd": [
+    "con-ron",
+    "--verified",
+    "--jobs=26",
+    "--progress=45s",
+    "all.ndjson"
+  ]
+}

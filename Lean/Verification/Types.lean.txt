@@ -1,0 +1,27 @@
+import Lean
+import Solution
+
+open Lean Elab Command
+set_option maxHeartbeats 0
+set_option pp.universes false
+set_option pp.proofs true
+set_option pp.explicit false
+set_option pp.fullNames true
+set_option pp.funBinderTypes true
+set_option pp.piBinderTypes true
+
+run_cmd do
+  let some src ← IO.getEnv "PAPER_THEOREMS" | throwError "PAPER_THEOREMS required"
+  let out ← IO.FS.Handle.mk (src ++ ".jsonl") .write
+  for line in (← IO.FS.readFile src).splitOn "\n" do
+    if line.isEmpty then continue
+    let [modName, key] := line.splitOn "\t" | throwError "expected module and name"
+    let n := key.toName
+    let c ← getConstInfo n
+    unless c.isTheorem do throwError "expected theorem {n}"
+    let ty ← liftTermElabM do
+      let fmt ← Meta.ppExpr c.type
+      return fmt.pretty 110
+    let row := Json.mkObj [("module",toJson modName), ("name",toJson key), ("type",toJson ty)]
+    out.putStrLn row.compress
+  out.flush

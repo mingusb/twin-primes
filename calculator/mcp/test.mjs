@@ -1,0 +1,345 @@
+import assert from 'node:assert/strict';
+import {connect,ask} from './client.mjs';
+import {catalog} from './api.mjs';
+const c=await connect();
+try{
+  const tools=(await c.listTools()).tools;
+  assert.deepEqual(tools.map(t=>t.name),catalog.map(t=>t.name));
+  assert(tools.every(t=>t.annotations.readOnlyHint&&!t.annotations.openWorldHint));
+  const qt=await ask(c,'twin_moments',{quarticA:'0.01',quarticPpm:'6'});
+  assert.equal(qt.quartic.status,'sufficient');assert.equal(qt.quartic.infinitudeProved,false);
+  assert.equal(qt.quartic.rawFour.exact,'1389/12500000000');
+  assert(Number(qt.quartic.four.approx)<0.000000110292);
+  assert(Number(qt.quartic.targetPpm.approx)>5.52835&&Number(qt.quartic.targetPpm.approx)<5.52836);
+  assert(Number(qt.quartic.margin.approx)>9.409e-9);
+  assert(qt.proof.some(f=>f.endsWith('ShapeEquation.lean')));
+  const quarticFour=await ask(c,'twin_moments',{quarticA:'1',quarticPpm:'40000'});
+  assert.equal(quarticFour.quartic.status,'sufficient');
+  assert(Number(quarticFour.quartic.previousPpm.approx)>68510);
+  assert(Number(quarticFour.quartic.targetPpm.approx)<37194.3);
+  assert(Number(quarticFour.quartic.reduction.approx)>0.457);
+  assert(Number(quarticFour.quartic.margin.approx)>0.00455);
+  const moving=await ask(c,'twin_moments',{quarticC:'0.0556',quarticR:'1/4'});
+  assert.equal(moving.quartic.status,'sufficient');
+  assert.equal(moving.quartic.limit.exact,'1/12500');
+  const strict=await ask(c,'twin_moments',{quarticC:'0.05556'});
+  assert.equal(strict.quartic.status,'inconclusive');
+  await assert.rejects(ask(c,'twin_moments',{quarticA:'0',quarticR:'0.25'}));
+  const partial=await ask(c,'twin_moments',{fixedParts:'-0.73 -0.73 ?'});
+  assert.equal(partial.fixed.needed.exact,'-29488983/40000000');
+  assert.equal(partial.fixed.status,'partial');
+  assert(!partial.fixed.infinitudeProved);
+  assert.equal(partial.fixed.next.bound.exact,'-10089/8900');
+  const pairOnly=await ask(c,'twin_moments',{fixedParts:'? -.73 -.73'});
+  assert.equal(pairOnly.fixed.route,'paired');
+  assert.equal(pairOnly.fixed.margin.exact,'3592/41369');
+  assert.equal(pairOnly.fixed.score,null);
+  assert.equal(pairOnly.fixed.infinitudeProved,false);
+  const clumpCut=await ask(c,'twin_moments',{fixedSignal:'-1.23445'});
+  assert.equal(clumpCut.fixed.status,'positive');
+  const fixedEdge=await ask(c,'twin_moments',{fixedM:3,fixedTrial:'-0.62777845'});
+  assert.equal(fixedEdge.fixed.status,'positive');
+  await assert.rejects(ask(c,'twin_moments',{fixedParts:'?',fixedTrial:'0'}));
+  const turn=await ask(c,'twin_moments',{turnFactors:'13',turnBits:12,turnTrial:'0.001'});
+  assert.equal(turn.rotated.point.exact,'-1');
+  assert.equal(turn.rotated.row.firstReward,25);
+  assert.deepEqual([turn.rotated.certify,turn.rotated.measure],[39,78]);
+  assert.equal(turn.rotated.status,'sufficient');
+  assert(!turn.rotated.infinitudeProved);
+  await assert.rejects(ask(c,'twin_moments',{turnStep:5}));
+  const cycle=await ask(c,'twin_moments',{screenBound:'-0.56',screenTotal:'14',screenRows:'-2 0 -1'});
+  assert.equal(cycle.screen.range.lo.exact,'1');assert.equal(cycle.screen.range.hi.exact,'1');
+  assert.deepEqual(cycle.screen.essential,[1,2,3]);
+  assert.equal(cycle.screen.test.margin.exact,'7/5000');
+  assert(!cycle.screen.infinitudeProved&&!cycle.screen.test.infinitudeProved);
+  const split=await ask(c,'twin_moments',{divisorFunds:'-1',divisorBill:'-1.01',divisorTarget:'0.0099',divisorPower:3});
+  assert(split.divisor.clears&&!split.divisor.infinitudeProved);
+  assert.equal(split.divisor.threshold.exact,'-10099/10000');
+  assert.equal(split.divisor.margin.exact,'1/100');
+  assert.equal(split.divisor.slack.exact,'1/10000');
+  assert.equal(split.divisor.mixedThreshold,null);
+  const plan=await ask(c,'twin_moments',{X:'1e12',error:'1/20'});
+  assert.equal(plan.sums,7);
+  assert.equal(plan.plan.minimum,7);
+  assert.equal(plan.plan.ambiguous,6);
+  assert.equal(plan.primeCap.exact,'51282051282');
+  assert.equal(plan.centredRecovery,true);
+  assert.equal(plan.nearestInteger,true);
+  assert.equal(plan.observations,null);
+  const polynomial=await ask(c,'twin_moments',{X:'1024',order:3,rate:'1/2',sums:['6','2.75','1.6875','1.296875']});
+  assert.equal(polynomial.observations.minPairs.exact,'1');
+  assert.equal(polynomial.observations.maxPairs.exact,'1');
+  assert.equal(polynomial.observations.firstColumn[1].exact,'-1/2');
+  assert.equal(polynomial.observations.checks,10);
+  const gain=await ask(c,'twin_moments',{X:'524288',order:3,rate:'1/2',error:'0.05',sums:['2049','129','9','1.5']});
+  assert.deepEqual(gain.observations.adaptive.cancels,[5,6]);
+  assert.equal(gain.observations.minPairs.exact,'1');
+  const demo=await ask(c,'twin_moments',{X:'1024',order:2,rate:'1/2',
+    sums:['68','243/8','971/64'],deficit:'0.014',factorIndex:2});
+  assert.equal(demo.observations.constraints.lowerGain.exact,'20/21');
+  assert.equal(demo.observations.lowerBy.cancelled.exact,'112');
+  assert.equal(demo.observations.minPairs.exact,'1');
+  assert.equal(demo.observations.maxPairs.exact,'2');
+  assert.equal(demo.late.clears,true);
+  assert.equal(demo.late.threshold.exact,'8788456847210989/446461850419200000');
+  const late=await ask(c,'twin_moments',{lateTerms:1,lateScale:'1/2',deficit:'4119/256000'});
+  assert.equal(late.late.status,'sufficient');
+  assert.equal(late.late.margin.exact,'0');
+  const paired=await ask(c,'twin_moments',{lateDrop:'0.04',deficit:'0.03'});
+  assert.equal(paired.late.saving.exact,'733/32000');
+  assert.equal(paired.late.switchAt.exact,'1373/16000');
+  assert.equal(paired.late.method,'paired');
+  assert.equal(paired.late.clears,true);
+  assert.equal(paired.infinitudeProved,false);
+  const s=await ask(c,'twin_moments',{siftFull:'0.2',siftTotal:'0.44'});
+  assert.equal(s.sift.cap.exact,'8/25');
+  assert.equal(s.sift.lower.exact,'1453/62500');
+  assert(s.sift.clears && !s.sift.infinitudeProved);
+  const mix=await ask(c,'twin_moments',{siftFull:'0.2',siftDrops:['1/2 0.20']});
+  assert(mix.sift.strict&&mix.sift.clears&&!mix.sift.witness);
+  assert.equal(mix.sift.active[0],'mixed');
+  const tight=await ask(c,'twin_moments',{siftTotal:'0.343248'});
+  assert(!tight.sift.clears);
+  const drop=await ask(c,'twin_moments',{compositeDrop:'0.12'});
+  assert.equal(drop.composite.clears,true);
+  assert.equal(drop.composite.gain.exact,'4');
+  const impossible=await ask(c,'twin_moments',{compositeDrop:'0.078'});
+  assert.equal(impossible.composite.status,'impossible');
+  assert.equal(impossible.composite.margin,null);
+  const cross=await ask(c,'twin_moments',{scoreBounds:['1 1/2 0.03 0.1','1 1/4 0.01 0.02']});
+  assert.equal(cross.scoreSweep.best,1);
+  assert.equal(cross.scoreSweep.partner,2);
+  assert.equal(cross.scoreSweep.needsPair,true);
+  assert.equal(cross.scoreSweep.infinitudeProved,false);
+  const mixed=await ask(c,'twin_moments',{scoreBounds:['1 1/2 0.03','3 1/2 0.00003'],scoreTarget:'0.000040824125'});
+  assert.equal(mixed.scoreSweep.status,'outside');
+  const sweep=await ask(c,'twin_moments',{compositeBounds:['1/4 0.05','1/2 0.12','1 0.50']});
+  assert.equal(sweep.compositeSweep.best,3);
+  assert.equal(sweep.compositeSweep.winner,true);
+  const outside=await ask(c,'twin_moments',{compositeBounds:['1/8 0.03','1/4 0.063']});
+  assert.equal(outside.compositeSweep.status,'outside');
+  await assert.rejects(ask(c,'twin_moments',{lateDrop:'0'}),/strictly positive/);
+  assert.equal(demo.infinitudeProved,false);
+  assert.equal(demo.adjacent.coefficient.exact,'21453/125000');
+  const exact=await ask(c,'twin_moments',{order:0,rate:'1/16',primeCap:'1',sums:['1']});
+  assert.equal(exact.observations.rounded.exact,'1');
+  await assert.rejects(ask(c,'twin_moments',{order:128}));
+  for(const [key,cut,pass] of [['noPositionCut',1845876176n,'beatsLow'],['newUpperCut',7794515295843n,'beatsHigh']]){
+    for(const i of [0n,1n]){
+      const r=await ask(c,'twin_census',{a:String(cut/10n),b:String(cut%10n+i)});
+      assert.equal(r[key].exact,String(cut));
+      assert.equal(r[pass],i===0n);
+      assert.equal(r.exactLower,null);
+    }
+  }
+  const ext=await ask(c,'twin_census',{});
+  assert.match(ext.exactLower.approx,/^1\.84180170532689612/);
+  assert.match(ext.exactUpper.approx,/^2\.07599605158321040/);
+  const baseCensus=await ask(c,'twin_census',{extension:'none',tailModel:'prior'});
+  assert(!baseCensus.beatsLow);
+  assert.equal(baseCensus.newUpperCut.exact,'1485526895');
+  assert.equal(baseCensus.credit.exact,'0');
+  const total=await ask(c,'twin_census',{extension:'total',pairs:'41389777370',tailModel:'integral'});
+  assert(total.beatsLow&&total.blockLower.approx<ext.blockLower.approx);
+  assert(total.blockUpper.approx>ext.blockUpper.approx);
+  await assert.rejects(ask(c,'twin_census',{extension:'total',pairs:'60000000000001'}));
+  for(const [four,ends,k] of [[false,false,2850],[false,true,4564],[true,false,88801],[true,true,142215]]){
+    for(const i of [0,1]){
+      const test=await ask(c,'twin_census',{a:'1',b:String(k+i-10),ends,four});
+      assert.equal(test.lowerCut.exact,String(k));
+      assert.equal(test.passes.E1,i===0);
+      assert(!test.provedInputs);
+    }
+  }
+  for(const [key,k] of [['E2',1485526895],['strongerE2',526895]]) for(const i of [0,1]){
+    const test=await ask(c,'twin_census',{a:String(Math.floor(k/10)),b:String(k%10+i)});
+    assert.equal(test.passes[key],i===0);
+    assert.equal(test[key==='E2'?'upperCut':'tighterCut'].exact,String(k));
+  }
+  await assert.rejects(ask(c,'twin_census',{a:'-1'}));
+  for(const [digits,four,k] of [[[10,12,12],false,274],[[12,12,12],false,1147],[[11,11,11],true,71183],[[9,11,10],true,10811]]){
+    for(const bump of [0,1]){
+      const r=await ask(c,'twin_census',{digits,b:String(k+bump),four});
+      assert.equal(r.lowerCut.exact,String(k));
+      assert.equal(r.passes.E1,bump===0);
+      assert.equal(r.passes.positionE2,null);
+    }
+  }
+  for(const [digits,val] of [[[7,8,9],true],[[7,8,8],false],[[10,12,12],true]]){
+    const r=await ask(c,'twin_census',{digits});
+    assert.equal(r.passes.positionE2,val);
+  }
+  await assert.rejects(ask(c,'twin_census',{digits:[34,33,35]}));
+  const full=await ask(c,'twin_autosweep',{assumeIds:['E20']});
+  assert.equal(full.sweep.results.length,49);
+  assert.equal(full.combined.after.firstMultiplier.exact,'9');
+  assert.equal(full.combined.provedFloor.exact,'0');
+  const base=await ask(c,'twin_calculate',{includePrefixes:true});
+  const research=await ask(c,'twin_research');
+  assert.equal(Object.keys(base.rows).length,49);
+  assert.equal(Object.keys(research.controls).length,25);
+  assert.equal(base.prefixes.length,25);
+  assert.equal(base.extras.selection.unconditionalFloor.exact,'3509');
+  assert.equal(base.extras.selection.conditionalFloor.exact,'5596');
+  assert.equal(base.rows.E8.guaranteed.exact,'3509');
+  assert.equal(base.rows.E8.conditional.exact,'5596');
+  assert.equal(base.rows.E9.guaranteed.exact,'510');
+  assert.equal(base.rows.E9.conditional.exact,'324');
+  assert.match(base.rows.E9.guaranteedSource,/recurrence\/SixGrid\.lean$/);
+  const scaled=await ask(c,'twin_calculate',{inputs:{scale:7,cut:2000000}});
+  assert.equal(scaled.rows.E9.guaranteed.exact,'3570');
+  assert.equal(scaled.rows.E9.conditional.exact,'2268');
+  assert.equal(scaled.rows.E8.guaranteed.exact,'7013');
+  assert.match(base.rows.E8.guaranteedSource,/recurrence\/Certified\.lean$/);
+  assert.equal(base.extras.slots.exact,'380250');
+  assert.equal(base.extras.filter.prefixCount.exact,'3016650');
+  assert.equal(base.extras.filter.type,'joint');
+  assert.deepEqual(base.extras.paperComparisons.map(p=>p.mode),['prime','both']);
+  for(const [i,p] of base.extras.paperComparisons.entries()){
+    assert.equal(p.provenInputs,false);
+    assert.deepEqual(p.release,['c']);
+    const trial=await ask(c,'twin_calculate',{pins:p.pins});
+    for(const name of ['E20','E21','E22','E23']){
+      assert.equal(trial.rows[name].trial.exact,p[name].exact,name+' '+p.mode);
+    }
+    assert.equal(p.pins.l,['1.288202979676815','1.288597718360015'][i]);
+  }
+  assert.equal(base.prefixes[7].retained,'3016650');
+  assert.equal(base.prefixes[8].retained,'380250');
+  assert(Number(base.rows.I17.trial.approx)>0);
+  const near={method:'direct',pins:{l:'1.2881656798',r:'0.353001361058443553879382676097'}};
+  const edge=await ask(c,'twin_targets',near);
+  assert.equal(edge.feasible,null);
+  assert.equal(edge.precisionLimited,true);
+  assert(!edge.feasibility.includes('No simultaneous'));
+  const pair=await ask(c,'twin_compare',{scenarios:[near,{inputs:{list:167,cut:2000000}}]});
+  assert.equal(pair.comparisons[0].feasible,null);
+  assert.equal(pair.comparisons[0].precisionLimited,true);
+  assert.equal(pair.comparisons[1].rows.E8.status,'unproved selection');
+  assert.match(pair.comparisons[1].rows.I4.title,/2,000,000/);
+  assert.match(pair.comparisons[1].rows.I4.assumptions,/154/);
+  assert((await ask(c,'twin_sweep',{...near,axis:'tail',maxPoints:3})).points.every(p=>p.precisionLimited&&p.feasible===null));
+  const details=await ask(c,'twin_bounds',{details:true});
+  assert(details.rows.every(r=>r.assumptions&&r.family));
+  assert(details.rows.filter(r=>['I4','I5','I6','I7','I8','I9','I19'].includes(r.id)).every(r=>r.assumptions.includes('154')));
+  const tie=await ask(c,'twin_strategy',{bounds:{h:'1',d:'1.9',s:'−1',w:'-2',f:'0',n:'0'}});
+  assert.deepEqual(tie.tight,['momentLimit']);
+  assert.equal(tie.need.dWeight.exact,'2');
+  assert.equal(tie.need.hWeight.exact,'0');
+  const both=await ask(c,'twin_strategy',{bounds:{f:'0.79'},second:{}});
+  assert.equal(both.combined.minimum.exact,'3759/1000000');
+  assert.equal(both.combined.coverage.forms.length,22);
+  assert.equal(both.combined.chen.closeOverGBelow.exact,'21/100');
+  assert.equal(both.combined.chen.gOverMAbove.exact,'381/1000');
+  const trial=await ask(c,'twin_strategy',{bounds:{f:'0.8002'},second:{}});
+  assert.equal(trial.combined.chen.trialMargin.exact,'96453/5000000000');
+  assert.equal(trial.combined.minimum.exact,'0');
+  for(const bounds of [{},{f:'1'}]){
+    const r=await ask(c,'twin_strategy',{bounds,second:{}});
+    assert.equal(r.combined.chen.closeOverGBelow,null);
+    assert.equal(r.combined.chen.gOverMAbove,null);
+    assert.equal(r.combined.chen.trialMargin?.exact??null,bounds.f?'-8001/100000':null);
+  }
+  assert.deepEqual(both.combined.coverage.decisive,[3]);
+  assert.equal(both.combined.coverage.subsets.distinct,64);
+  assert.deepEqual(both.combined.coverage.subsets.minimal[0].needs,['Af','Bh','Bd','n']);
+  const bigger=await ask(c,'twin_targets',{pins:{m:10,r:'0.4'}});
+  assert.equal(bigger.trial.arithmeticFits,false);
+  assert.equal(bigger.trial.infinitude.arithmeticFits,true);
+  assert.equal(bigger.trial.infinitude.limit.exact,'353237808272697/100000000000000');
+  const equal=await ask(c,'twin_targets',{pins:{m:10,r:'3.53237808272697'}});
+  assert.equal(equal.trial.infinitude.arithmeticFits,false);
+  assert.equal(both.combined.gain.exact,both.combined.minimum.exact);
+  assert.equal(both.combined.alone.A.exact,'0');
+  assert.equal(both.combined.alone.B.exact,'0');
+  assert.deepEqual(TwinScenario.decode(new URL(both.link).hash).second,{});
+  const bare=await ask(c,'twin_strategy',{third:{}});
+  assert.equal(bare.levels.menu.firstOrdinary,'0.610977757');
+  assert.equal(bare.levels.menu.rows.at(-1).first,'0.613017171');
+  assert.equal(bare.levels.trials.length,7);
+  assert(bare.levels.trials.every(t=>t.status==='allows-zero'&&t.minimum.exact==='0'));
+  const four=await ask(c,'twin_strategy',{bounds:{f:'0.8'},third:{middle:5,error:'-0.01',s:'0.1'}});
+  assert.deepEqual(four.levels.order,['A','M','B','C']);
+  assert(four.levels.trials[6].active.includes('C.sign'));
+  assert.equal(four.levels.provedTwinFloor.exact,'0');
+  assert.equal(TwinScenario.decode(four.link.slice(four.link.indexOf('#'))).third.error,'-0.01');
+  await assert.rejects(ask(c,'twin_strategy',{third:{middle:11}}));
+  await assert.rejects(ask(c,'twin_strategy',{third:{error:'1/0'}}));
+  const refined=await ask(c,'twin_strategy',{bounds:{f:'.80'},second:{}});
+  assert.equal(refined.combined.prices[0].trial.exact,'0');
+  assert.equal(refined.combined.prices.at(-1).trial.approx,'0.0001358844');
+  const signed=await ask(c,'twin_strategy',{second:{s:'1/8'}});
+  assert.equal(signed.combined.minimum.exact,'113/160000');
+  await assert.rejects(ask(c,'twin_strategy',{second:{n:'0.1'}}));
+  const standard=await ask(c,'twin_strategy');
+  assert.equal(standard.status,'allows-zero');
+  assert.equal(standard.targets.f.exact,'20899/28900');
+  assert.equal(standard.minimum.exact,'0');
+  const plus=await ask(c,'twin_strategy',{bounds:{f:'18/25'}});
+  assert.equal(plus.minimum.exact,'91/100000');
+  assert.equal(plus.status,'positive');
+  assert.equal(plus.proved,false);
+  assert.equal(TwinScenario.decode(new URL(plus.link).hash).research.f,'18/25');
+  const prop=await ask(c,'twin_strategy',{model:'proposal',bounds:{s:'0'}});
+  assert.equal(prop.minimum.approx,'0.035655');
+  const clash=await ask(c,'twin_strategy',{pins:{a:'0.001'},bounds:{s:'-1'}});
+  assert.equal(clash.status,'contradiction');
+  for(const bounds of [{h:'0'},{n:'-1'},{f:'1.01'},{s:'-2'},{w:'NaN'},{extra:'1'}])
+    await assert.rejects(ask(c,'twin_strategy',{bounds}));
+  await assert.rejects(ask(c,'twin_targets',{inputs:{list:166}}),/166/);
+  assert.equal(base.targets.trial.r,null);
+  assert(base.targets.trial.lowerStrict);
+  assert.equal(base.targets.proved,false);
+  assert.equal(base.targets.trial.conjecturalComparison.lower.exact,'20/3');
+  assert.equal(base.targets.trial.conjecturalComparison.conflicts,true);
+  assert.equal(base.targets.trial.arithmeticFits,true);
+  for(const method of ['direct','window']) {
+    assert.equal((await ask(c,'twin_targets',{method,pins:{r:'0'}})).feasible,false);
+    assert.equal((await ask(c,'twin_targets',{method,pins:{a:'0.5',l:'2',c:'.3',r:'.1'}})).feasible,false);
+  }
+  assert.equal(base.targets.joint.r.approx,'0.34716');
+  assert.equal(base.targets.trial.strictLimit.exact,'173582255471597859/500000000000000000');
+  assert.equal((await ask(c,'twin_bounds',{query:'Brun',details:true})).rows[0].id,'E1');
+  const joint=await ask(c,'twin_targets',{pins:{r:'0.40'}});
+  assert.equal(joint.joint.m,11);
+  assert.equal(joint.trial.arithmeticFits,false);
+  assert.equal(joint.feasible,true);
+  assert.equal(joint.link.split('#')[0],new URL('../../docs/index.html',import.meta.url).href);
+  const restored=TwinScenario.decode(new URL(joint.link).hash);
+  assert.equal(String(restored.pins.r),'2/5');
+  const fixed={a:'3.1858547324',c:'0.353001361058',m:10};
+  const blocker=await ask(c,'twin_targets',{pins:{...fixed,r:base.targets.trial.strictLimit.exact}});
+  assert(!blocker.feasible);
+  assert.match(blocker.feasibility,/No simultaneous/);
+  const checkM=await ask(c,'twin_compare',{scenarios:[{pins:{r:'0.40'}},{pins:{m:11,r:'0.40'}}]});
+  assert.deepEqual(checkM.comparisons.map(t=>[t.scale,t.jointScale,t.trialFits]),[[10,11,false],[11,11,true]]);
+  assert.deepEqual(checkM.comparisons[0].jointThreshold,checkM.comparisons[1].threshold);
+  const series=await ask(c,'twin_sweep',{axis:'m',pins:{r:'0.40'}});
+  assert.equal(series.points.length,15);
+  for(const p of series.points){
+    assert.equal(p.input,p.scale);
+    assert.equal(p.threshold.exact,String(Twin.F.headroom(p.input,base.targets.trial.a.exact,base.targets.trial.c.exact)));
+  }
+  const pinned=await ask(c,'twin_calculate',{pins:{m:11,r:'0.40'}});
+  assert.equal(pinned.extras.sliderReadouts.loss,'0.4');
+  assert.equal(pinned.extras.trialLoss.exact,'2/5');
+  assert.equal(base.extras.trialLoss,null);
+  await assert.rejects(ask(c,'twin_sweep',{method:'direct',axis:'loss'}));
+  assert(blocker.minimalReleases.some(g=>g[0]==='r'));
+  const plain=await ask(c,'twin_targets',{method:'direct',pins:{c:'0.353001359',r:'0.353001359'}});
+  assert(!plain.feasible);
+  const combo=await ask(c,'twin_compare',{ids:['E20','E21','E22','E23'],scenarios:[{pins:{a:'3.229',l:'1.238'}},{pins:{a:'3.203',l:'1.2759'}}]});
+  assert.equal(combo.comparisons[0].threshold.approx,String(Twin.run({assume:{a:'3.229',l:'1.238'}}).head.str(12)).replace('−','-'));
+  assert.equal(combo.comparisons[1].threshold.approx,Twin.run({assume:{a:'3.203',l:'1.2759'}}).head.str(12));
+  for(const axis of Object.keys(research.controls)){
+    const result=await ask(c,'twin_sweep',{axis,maxPoints:3,ids:['I10','I14']});
+    assert.equal(result.points.length,3,axis);
+    assert.equal(result.points.at(0).input,research.controls[axis].minimum);
+    assert.equal(result.points.at(-1).input,research.controls[axis].maximum);
+  }
+  for(const args of [{pins:{l:'-1'}},{pins:{m:99}},{inputs:{k:1.1}},{inputs:{list:0}},{pins:{r:'NaN'}},{method:'direct',pins:{m:5}}])
+    await assert.rejects(ask(c,'twin_targets',args));
+  await assert.rejects(ask(c,'twin_sweep',{axis:'__proto__'}));
+  await assert.rejects(ask(c,'twin_compare',{scenarios:[]}));
+  console.log('PASS · 9 local MCP tools · 49 rows · 25 slider sweeps · historical comparisons · strict pins · invalid inputs');
+}finally{await c.close();}

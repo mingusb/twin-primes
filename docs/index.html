@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Pin estimates and calculate sufficient targets for infinitely many twin primes. Explore all 49 bounds and their Lean proofs on one page.">
+  <title>Twin-prime bounds · Cognatory</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="worksheet.css">
+  <link rel="stylesheet" href="research.css">
+  <link rel="stylesheet" href="auto.css">
+  <link rel="stylesheet" href="moments.css">
+  <script defer src="data.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="solver.js"></script>
+  <script defer src="scenario.js"></script>
+  <script defer src="research.js"></script>
+  <script defer src="joint.js"></script>
+  <script defer src="surface.js"></script>
+  <script defer src="surfaceui.js"></script>
+  <script defer src="levelsui.js"></script>
+  <script defer src="jointui.js"></script>
+  <script defer src="moments.js"></script>
+  <script defer src="momentui.js"></script>
+  <script defer src="researchui.js"></script>
+  <script defer src="autosweep.js"></script>
+  <script defer src="autoui.js"></script>
+  <script defer src="worksheet.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="./" aria-label="Cognatory, home"><img src="icon.svg" alt="" width="34" height="34">Cognatory<span> / &nbsp; Number theory</span></a>
+  <nav><a href="https://github.com/mingusb/twin-primes/blob/main/PrimeWindows-Research.pdf" target="_blank" rel="noopener">Paper ↗</a>
+    <a href="https://github.com/mingusb/twin-primes/blob/main/PrimeWindows-Appendix.pdf" target="_blank" rel="noopener">Appendix ↗</a>
+    <a href="https://github.com/mingusb/twin-primes" target="_blank" rel="noopener">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="mast"><div><div class="kicker"><i></i> Interactive research note</div>
+  <h1>A Calculator for Twin-Prime Bounds</h1>
+  <p>Test what would force infinitely many twin primes. <a href="#paperLab">Compare the paper’s two estimates ↓</a> &nbsp; <a href="#momentQuartic">Try the twin-prime score ↓</a> &nbsp; <a href="https://github.com/mingusb/twin-primes/blob/main/research/gap-two/Scoring.pdf" target="_blank" rel="noopener">One-page rule ↗</a> &nbsp; <a href="#moments">Try the all-factor equation ↓</a></p></div>
+  <a href="#allBounds" id="mapLink">Browse all 49 bounds ↓</a></div>
+  <div class="tabbar" id="tabs" aria-label="Calculations"></div>
+  <noscript>Enable JavaScript to run the local calculator. The paper and appendix are also available above.</noscript>
+  <section id="overview" aria-label="Twin prime worksheet">
+    <section id="autoSearch" aria-label="Search both benchmark tables"></section>
+    <section id="research" aria-label="Choose a research direction"></section>
+    <section class="goal" aria-labelledby="goalHeading">
+      <div class="goalBody">
+        <div class="goalHead">
+          <h2 id="goalHeading">Rejection targets</h2>
+          <div class="switch" aria-label="Sufficient condition">
+            <button data-method="window" aria-pressed="true">Window</button>
+            <button data-method="direct" aria-pressed="false">Direct</button>
+          </div>
+        </div>
+        <p id="goalQuestion"></p>
+        <div class="targetGrid">
+          <div class="targetLabels"><span>Quantity</span><span>Trial · edit to pin</span><span>Example set</span></div>
+          <div id="pinRows"></div>
+        </div>
+        <p id="inputError" role="alert" hidden></p>
+        <div id="pinTools">
+          <button id="example">Try R = 0.40</button>
+          <button id="useTarget">Pin targets</button>
+          <button id="unpin">Release pins</button>
+          <button id="resetSheet">↺ Reset all</button>
+        </div>
+      </div>
+      <div class="forecast" id="forecast">
+        <div class="topline"><span class="label" id="metricLabel">Rejection target</span><span class="chip">E25 · Open</span></div>
+        <div id="verdict" role="status" aria-live="polite" aria-atomic="true"></div>
+        <div id="diagnosis"></div>
+        <div id="budgetPlot"></div>
+        <div id="whyOpen"></div>
+      </div>
+    </section>
+    <div class="inspector">
+      <button id="rangeDetails" aria-expanded="false" aria-controls="intervals">Allowable ranges <span id="lockCount"></span></button>
+      <button id="reasonDetails" aria-expanded="false" aria-controls="rationale">How the proof works</button>
+      <button id="copyTrial">Copy scenario link</button>
+      <div id="intervals" hidden></div><div id="rationale" hidden></div>
+    </div>
+    <section id="paperLab" aria-labelledby="routeTitle">
+      <div class="paperTop"><div><div class="kicker"><i></i> From the paper · E20–E23</div>
+      <h3 id="routeTitle">What changes when one estimate is weaker?</h3></div>
+      <a href="https://github.com/mingusb/twin-primes/blob/main/paper/status.pdf" target="_blank" rel="noopener">19 proof checks ↗</a></div>
+      <p>Both calculations remove the same repeated charges. The first tests triple products with a prime neighbor. The second needs an estimate that also covers some composite neighbors. Both depend on unproved distribution bounds.</p>
+      <div id="routeOptions"></div>
+      <p class="routeNote" id="routeInfo" aria-live="polite">Choose a calculation to pin E20 and E21. E22 and E23 will follow. This replaces any E22 pin, preserves the rejection input and leaves the gap multiplier unchanged.</p>
+    </section>
+    <section id="moments" aria-label="All-factor equation"></section>
+    <div class="boundsHead" id="allBounds">
+      <div><div class="kicker"><i></i> Live worksheet</div><h2>All 49 bounds</h2></div>
+      <div class="boundsTools">
+        <button id="changedOnly" aria-pressed="false">Changed (0)</button>
+        <label for="findBound" class="sr">Search all bounds</label>
+        <input type="search" id="findBound" autocomplete="off" placeholder="Find a bound or ID">
+        <a href="#goalHeading">Targets ↑</a>
+      </div>
+    </div>
+    <p class="intro">Every row shows its trial value. Changes are relative to the starting values. Select a row for its assumptions, links and Lean source.</p>
+    <div id="catalog"></div>
+    <div id="noBounds" hidden>No matching rows. <button id="clearBound">Show all 49</button></div>
+  </section>
+  <section class="desk" hidden aria-label="Experiment">
+    <aside>
+      <div class="toolbar"><span class="label">Inputs</span><button class="reset" id="reset">↺ Reset all</button></div>
+      <h2 id="heading"></h2><p id="question"></p><div id="controls"></div>
+      <div id="presets"></div>
+      <div class="note"><b id="mode">Illustrative inputs</b><span id="scope"></span></div>
+    </aside>
+    <div class="panel">
+      <div class="topline"><span class="label" id="resultLabel"></span><span class="chip" id="tag"></span></div>
+      <div id="answer" aria-live="polite"></div>
+      <div id="chart"></div>
+      <div id="facts"></div>
+      <div id="explain"></div>
+    </div>
+  </section>
+  <section class="census" hidden aria-labelledby="cenTitle" id="census">
+    <div class="kicker">E1 · E2 &nbsp; / &nbsp; Sensitivity to errors</div>
+    <h2 id="cenTitle">How far could the counts be off?</h2>
+    <p>Start counting again at each power of ten. At every block boundary, compare the number of twin pairs actually seen so far with the reported count. Enter a bound on the largest discrepancy in each range, in pairs.</p>
+    <div class="cenControls">
+      <label>10¹⁷ up to 10¹⁸<input id="cenA" inputmode="numeric" value="0" maxlength="40"></label>
+      <label>10¹⁸ up to 10¹⁹<input id="cenB" inputmode="numeric" value="2850" maxlength="40"></label>
+      <div><label><input type="checkbox" id="cenEnds"> Exact totals at both ends</label>
+      <label><input type="checkbox" id="cenFour"> Four levels of compensated summation</label></div>
+      <button id="cenReset">Restore example</button>
+    </div>
+    <section class="newBlocks" aria-labelledby="cenBlockTitle">
+      <h3 id="cenBlockTitle">What do the extra counts and the tighter tail buy?</h3>
+      <p>For the lower bound, count pairs past 10¹⁹. For the upper bound, choose a bound on the rest of the infinite sum. Both calculations below use the discrepancies above. Neither needs sums of pair positions.</p>
+      <div class="newOptions">
+        <label>Additional twin pairs through 10¹⁹ + 6 × 10¹³
+          <select id="cenExtension"><option value="blocks">20 block counts</option><option value="total">One lower bound on the count</option><option value="none">No extra counts</option></select>
+        </label>
+        <label id="cenPairsWrap" hidden>At least this many pairs<input id="cenPairs" inputmode="numeric" maxlength="14" value="41389777370"></label>
+        <label>Upper bound on the weighted tail
+          <select id="cenTail"><option value="product">Integral and finite prime product</option><option value="integral">Tighter integral alone</option><option value="prior">Earlier estimate</option></select>
+        </label>
+      </div>
+      <div id="cenIndependent" aria-live="polite"></div>
+      <p>These are implications. The census and the starting sum through 10¹⁷ are separate inputs. Lean proves both weight estimates. The explicit formula and both bounds on sums over zeros remain inputs. A negative limit means that the test cannot certify the target even at zero discrepancy.</p>
+    </section>
+    <h3>What if only leading digits of the position sums survive?</h3>
+    <p>The following tests retain the earlier cutoff and tail. They use the first two boxes, the checkboxes and the precision below.</p>
+    <div class="digitSettings">
+      <label>Precision of the three sums of pair positions
+        <select id="cenDigits">
+          <option value="">Full precision · reported position sums</option>
+          <option value="10,12,12">34 digits · both bounds</option>
+          <option value="9,11,10">30 digits · lower bound under four levels</option>
+          <option value="7,8,9">24 digits · upper bound with exact counts</option>
+          <option value="12,12,12">12 digits each</option>
+          <option value="other">Choose the three precisions</option>
+        </select>
+      </label>
+      <div id="digitSliders" hidden><label>Through 10¹⁷ <output for="sig17" id="ds17"></output><input type="range" id="sig17" min="0" max="31" value="10"></label><label>Through 10¹⁸ <output for="sig18" id="ds18"></output><input type="range" id="sig18" min="0" max="33" value="12"></label><label>Through 10¹⁹ <output for="sig19" id="ds19"></output><input type="range" id="sig19" min="0" max="35" value="12"></label></div>
+    </div>
+    <div id="cenResponse" aria-live="polite"></div>
+    <p><b>Assumptions behind these tests.</b> E1 counts discrepancies in either direction. Choose a precision to retain only leading digits of the three cumulative sums of the primes in each pair, counting shared primes twice. The calculation lets each sum vary over its full rounding interval. The starting sum for E1 must be at least 1.834700669441, or 1.83470066944120276 under the four-level model. E2 counts only underestimates and assumes a starting sum at most 1.834700669442 and a weighted series at most 0.2344526767. The tightest E2 test also uses the position digits and requires exact block counts. The calculator cannot determine the actual errors.</p>
+  </section>
+  <section class="trace" hidden>
+    <div class="trail" id="trail"></div>
+    <details id="detail"><summary>Equation and assumptions</summary><div id="math"></div></details>
+  </section>
+  <section id="directory" hidden>
+    <div class="kicker"><i></i> Proof directory</div>
+    <div class="dirhead"><h2>Explore the linked bounds</h2>
+    <label class="search">Find a row<input id="query" type="search" placeholder="Try I13 or Brun" autocomplete="off"></label></div>
+    <div class="reference"><div><div id="filter" aria-label="Row filter"></div><div id="rows"></div></div>
+      <article id="card"></article></div>
+  </section>
+  <footer><div><b>Brian Mingus</b> · Cognatory, LLC<br>December 2026</div>
+    <div id="meta"></div><a href="#">Back to top ↑</a></footer>
+</main>
+</body>
+</html>

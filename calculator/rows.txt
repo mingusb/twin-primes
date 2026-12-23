@@ -1,0 +1,49 @@
+E1|Brun’s constant · lower bound|≥ 1.84180170074071|With the twenty extra blocks, the paper gets 1.84180170074071 from counts and 1.84180170532689 using positions as well. The starting sum and input counts remain data. Change the count in the Brun panel.
+E2|Brun’s constant · upper bound|< 2.07599605616941|Using the Euler product gives 2.07599605616941 from counts or 2.07599605158322 with positions. The explicit formula, the two energy bounds and the data are inputs. The Brun panel lets you change the tail model.
+E3|Uncovered reciprocal sum|≤ 1.84155896095|The finite sum less the overlap with the weighted series. Both calculations must use the same weights and cutoff.
+E4|Partial sum uncertainty|≤ 3.15349 × 10⁻⁸|The difference between upper and lower estimates of the partial sum through 10¹⁹. Moving the upper endpoint requires evidence.
+E5|Twins through 10¹⁹|7,237,518,093,734,545|Chaffin’s recorded pair count. The check on the table adds the supplied counts.
+E6|Recurring prime gap|≤ 156|Song and Yue report this bound. Lean verifies the pattern and the comparison given explicit estimates. The full distribution estimates for primes are external.
+E7|List length for 34 marks|181 integers|Given 181 distinct integers, one can select 34 missing at least one residue modulo each prime. At 38 and 50 marks the proved list lengths are 207 and 291.
+E8|Distinct recurring gap sizes|≥ 3,509 proved · ≥ 5,596 with the 34-shift estimate|Lean proves that at least 3,509 distinct prime gap sizes through one million occur after arbitrarily large prime gaps. The 34-mark argument gives 5,596 using the weighted estimate of Song and Yue.
+E9|Gap divisible by 6a|≤ 510a proved · ≤ 324a with the 34-shift estimate|For every positive integer a, some multiple of 6a through 510a occurs immediately after arbitrarily long gaps. The 34-mark estimate lowers the limit to 324a.
+E10|Long gap before the pair|> c log x|For each sufficiently small positive c, the stated estimate for weighted samples would force many occurrences after a gap exceeding c log x.
+E11|31-smooth gap|≤ 2,880|All differences in the stored pattern meet this factor restriction. Recurrence requires the progression estimates in the paper.
+E12|37-smooth gap|≤ 1,320|All differences in the stored pattern meet this factor restriction. Recurrence requires the progression estimates in the paper.
+E13|41-smooth gap|≤ 1,080|All differences in the stored pattern meet this factor restriction. Recurrence requires the progression estimates in the paper.
+E14|43-smooth gap|≤ 456|All differences in the stored pattern meet this factor restriction. Recurrence requires the progression estimates in the paper.
+E15|47-smooth gap|≤ 336|All differences in the stored pattern meet this factor restriction. Recurrence requires the progression estimates in the paper.
+E16|Original score margin|> 26.01468994 ppm|The original integral score exceeds one by this many parts per million. Applying it to primes needs bounds on the corresponding sums.
+E17|Adjusted score margin|> 26.05122716 ppm|A reduced denominator gives a larger score. I10 and I21 use the same numerator and cost bounds. Applying them to primes needs additional estimates.
+E18|Fraction of margin lost|< 0.99996808629|This is the fraction of the initial excess removed by the original corrections. It describes the computed score.
+E19|Marked factors|odd d ≤ 2x²⁄⁷|The outer sum over odd d needs a uniform estimate against the permitted weights. A bound for prime d alone does not supply it.
+E20|Twin count ceiling|≤ 3.185136280952299|The grouped calculation gives 3.185724292952299 under the original signed estimates and 3.185136280952299 under the stronger estimates. Both need a distribution bound on groups of products. The unpinned slider tests a separate estimate at K.
+E21|Almost-prime supply|≥ 1.288597718360015|The prime-neighbor estimate gives 1.288202979676815. With both deductions it gives 1.288597718360015. Both require estimates for the signed sum, single factors, triple products and remaining products. Choose either paper calculation above.
+E22|Partners with r⁴ ≤ q³|≥ 0.353433399618458|Use E21 and the exclusion bound for the cutoff 3/4. With only the prime-neighbor estimate the conditional coefficient is 0.353038660935258. With both deductions it is 0.353433399618458.
+E23|Partners with r ≤ q⁰·⁶⁷⁴⁴|≥ 0.008048576575688|Use E21 and the exclusion bound for 3372/5000. The prime-neighbor and two-deduction coefficients are 0.007653837892488 and 0.008048576575688. These estimates are conditional.
+E24|Two-base error growth|O(N¹³⁄²¹ / log N)|Composite partners that pass base 2 and base 3 on the restricted population. A bound for the rejected candidates is also needed.
+E25|Infinitely many twins|Open|The total number of rejected candidates plus false positives must be less than the allowance at arbitrarily large scales. No such bound is supplied here.
+E26|Base 2 error ceiling|≤ x¹⁻ˢ⁄⁽²ᵘ⁾ / (25 (log x)²)|Counts composites passing the base 2 test. Here u = log log x, v = log u ≥ 4096 and s = v + log(v / 1024) − ¼.
+E27|Range of allowed bases|2 ≤ A ≤ exp((log x / 20)²)|The same upper estimate holds throughout this range. Testing additional bases changes the rejected population too.
+E28|Growth of base 2 errors|x¹⁻ᵒ⁽¹⁾|Carmichael numbers alone force this order of growth for unrestricted base 2 errors. No fixed power saving follows.
+I1|Coincidences modulo 31|≥ 4 of 561|A constraint on pairs of the 34 marks. Shared residues affect smoothness and the count of permitted starts.
+I2|Recurring sizes through 208|≥ 6|If short gaps eventually disappear, several longer sizes must recur. The starting count feeds the growth rule.
+I3|Starts of gap 156 modulo 73|71 classes|All permitted residue classes must occur in sufficiently late intervals under the gap hypothesis.
+I4|Recurring sizes through 10⁶|≥ 14,286|Extend the six-size lower bound by adding blocks of width 210 with a final partial block.
+I5|Classes of starts of gap 156|≥ 75,276|The combined modulus Q equals 73 times the product of all primes through 31. Each occupied class needs a different start.
+I6|Block and residue labels|≥ 591,387,840|Each label specifies a block of possible gap sizes and a residue for its right endpoint. Distinct labels identify disjoint sets of pairs.
+I7|Starts with gap ≤ 10⁶|≥ 591,463,116|Count starts from the occupied classes and all copies of the longer labeled gaps. These two sets are disjoint.
+I8|Starts with gap > 10⁶|≥ 591,387,840|Each labeled occurrence has a distinct preceding prime separated from it by more than one million.
+I9|Excluded starts in one class|≥ 1,182,850,955|Count both sets, leaving one class free. This lowers a count ceiling. Converting it to a bound on the weight requires a price per start.
+I10|Required weight on gap 156|> 24.559730 ppm|If gaps through 154 eventually disappear, the isolated pairs must carry this much normalized weight under the stated estimates.
+I11|Isolated start capacity|1 + ⌊(x − 1)/(157 + R)⌋|Each retained pair excludes other primes in its neighborhood. This limits the number of pairs in (x, 2x].
+I12|Full auxiliary square|> 5,502.96253 ppm|The lower bound applies to one auxiliary method that preserves the full double integral. Its cost exceeds the available budget.
+I13|Starts after sieving 34 marks|O(x / log³⁴ x)|A bound on the count left in one class. The smaller-prime filter reduces the leading term and adds a boundary cost per surviving class.
+I14|First possible scale multiplier|10|The first integer m ≥ 2 for which m times E22 exceeds E20. The difference is measured in units of H(y) for large y, before rejections.
+I15|Explicit two-base errors|5 × 2¹³ʲ / (16j)|The parameter j equals the ceiling of log base 2 of N divided by 21. This bound starts at j = 15.
+I16|Many-base error growth|O(N³⁄⁷ log log N)|Test the first 7 times the ceiling of (log₂ N)/7 primes. A stronger screen can also reject more candidates.
+I17|False-pair rate at 2⁴⁰⁹⁶|4 / (5 × 2⁶⁴)|The fraction is an upper bound in one specified finite range. Its denominator refers to N.
+I18|Disjoint screening errors|E × D|A single error can appear in at most one of the disjoint windows. E is the number of errors and D bounds their cost.
+I19|Repetitions per label|Any fixed K ≥ 1|Choose K first. Then all labels have at least K distinct witnesses in every sufficiently late interval. The threshold can depend on K.
+I20|Small-prime thinning|> 1,150,392×|The factor compares leading coefficients only. The calculator retains the cost of each residue class and also tries all smaller prefixes.
+I21|Smooth price target|≤ 24.55710854 ppm|The separation hypothesis forces more than this budget. To contradict it we need a matching upper bound. Multiply a bound for the smooth weight on isolated pairs by a count covering those pairs. Applying the approximation once on all two-hit translates gives this target. A uniform bound on the actual product remains missing.

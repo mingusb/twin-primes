@@ -1,0 +1,28 @@
+{
+  "unit": "parts per million above one prime per translate, lower endpoints",
+  "published_ratio": "6.605938307",
+  "retain_integral_precision": "7.927064329",
+  "tighten_mask_and_insertion": "10.292347164",
+  "sensitivity_only": {
+    "assumption": "1.00001 inflation valid for the six finite errors",
+    "ordinary_base_upper": "0.954996334451916000",
+    "score_if_valid": "18.706164487"
+  },
+  "mass_upper": [
+    "0.0000031931030358885837",
+    "0.0000011279184680946186",
+    "0.0000027271802591239289",
+    "0.0000283440449470439891",
+    "0.0000023069403294676023"
+  ],
+  "unrestricted_lower": "0.9555166247379004251380",
+  "linear_upper": "0.0001297564027196175686",
+  "difference_coefficient_upper": "1.041280833214481661",
+  "inner_upper": "0.968588566000000000",
+  "outer_upper": "2.071446247082542422",
+  "quadratic_upper": "0.0000105465907643626133",
+  "truncation_upper": "0.0000058733765454545455",
+  "ordinary_correction_upper": "0.0003562429334990121210",
+  "numerator_lower": "0.9553704483678709904108",
+  "denominator_upper": "0.9553606154647490121210"
+}

@@ -1,0 +1,30 @@
+{
+  "revision": "fd7bc2cac0e0518406be9eb6f07b29cb5239b0e3",
+  "source_url": "https://github.com/JENW1N/erdos1057-lean",
+  "source_order_sha256": "61ebbe8773c130b16c973816ec81005affb3f3806ee954fe0cadaa3c26b2cfcd",
+  "version": "4.35.0-rc2",
+  "compiler_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "date_utc": "2026-12-20",
+  "external_modules": 320,
+  "additional_modules": [
+    "AuditModular",
+    "ApplyModular"
+  ],
+  "compiled": 322,
+  "leanchecker": 322,
+  "receipt_list_sha256": "ce74c0475cc4f362a996ec35fc24048608b64f17fc59597e43f0e499deb96d88",
+  "sha256": {
+    "AuditModular.lean": "5a61721049e202a9674a50304e3f65e8092b4e6a22971df39cb0476ebedb2c18",
+    "ApplyModular.lean": "e1c38a93d685700d3395e17af23c4e602a3caf1cba0ced9942093e9ccbfa74fb",
+    "CarmichaelGate.lean": "8d7db513ad1dd3f9b970c3e29a6114261916afca31a3b6d1fea4a358d42ca851"
+  },
+  "external_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "conclusions": [
+    "SingleBase.Gate.checked_limit",
+    "SingleBase.Gate.checked_obstruction"
+  ]
+}

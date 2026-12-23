@@ -1,0 +1,354 @@
+{
+  "source": "https://hexagonmath.org/pdf/2612.03065",
+  "sha256": "3b63319e1be55cb39dedd54f00bed8d746ea7407eb48270a195aec107638fcd8",
+  "domain": "each x < n <= 2x, test arguments through 2x + 156",
+  "units": "costs, caps, credit, excess and differences in ppm of full weight",
+  "scope": "finite experiment, long double arithmetic, interior errors measured independently",
+  "registry": {
+    "methods": 23,
+    "observations": 10266,
+    "bases": 10028,
+    "preliminary_factors": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29
+    ],
+    "extra_factors": [
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149,
+      151,
+      157,
+      163,
+      167,
+      173,
+      179,
+      181,
+      191,
+      193,
+      197,
+      199,
+      211,
+      223,
+      227,
+      229,
+      233,
+      239,
+      241,
+      251,
+      257,
+      263,
+      269
+    ],
+    "types": {
+      "cofactor": 37,
+      "cofactor_small": 1,
+      "cube": 1,
+      "divisor": 48,
+      "euler": 12,
+      "fermat": 10028,
+      "four_witness": 10,
+      "lucas": 6,
+      "repeat": 48,
+      "small": 1,
+      "square": 1,
+      "strict": 1,
+      "strong": 10,
+      "subdivisor": 48,
+      "triple_divisor": 14
+    }
+  },
+  "bands": [
+    {
+      "x": 10000000,
+      "parameters": {
+        "period": 210,
+        "primes": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "nonzero_grid_roots": 12,
+        "roots_in_mask": 3,
+        "components": 98,
+        "coordinates": 34,
+        "list_probes": 48
+      },
+      "reference": {
+        "positive_bump": 9799999,
+        "twins": 48427,
+        "close_156": 606027,
+        "consecutive_156": 1,
+        "full_excess": 4971518.99827502,
+        "signed_excess": -999949.73526211,
+        "consecutive_cost": 0.00790309,
+        "scalar_cost": 1.436e-05,
+        "empty_credit": 14279.13484875,
+        "full_after_subtraction": 4985798.12522068,
+        "count_cap_given_prime_starts": 171376.906132
+      },
+      "tests": {
+        "untested": {
+          "composites": 9394115,
+          "blanks": 0,
+          "both": 10000000,
+          "credit": 0.0,
+          "end_cap": 1000000.0,
+          "end_minus_credit": 1000000.0
+        },
+        "primes_through_29": {
+          "composites": 973461,
+          "blanks": 5000000,
+          "both": 724091,
+          "credit": 5926.53154359,
+          "end_cap": 232613.62770626,
+          "end_minus_credit": 226687.09616268
+        },
+        "extra_cube_divisors": {
+          "composites": 409235,
+          "blanks": 5003008,
+          "both": 297139,
+          "credit": 6242.17060387,
+          "end_cap": 95114.6368399,
+          "end_minus_credit": 88872.46623603
+        },
+        "base_2": {
+          "composites": 107,
+          "blanks": 5092812,
+          "both": 105840,
+          "credit": 14267.31391643,
+          "end_cap": 33747.15500249,
+          "end_minus_credit": 19479.84108606,
+          "isolated_cap": 102.31667973,
+          "isolated_minus_credit": -14164.9972367
+        },
+        "bases_2_3": {
+          "composites": 18,
+          "blanks": 5092891,
+          "both": 105814,
+          "credit": 14278.20646484,
+          "end_cap": 33742.95992413,
+          "end_minus_credit": 19464.75345929,
+          "isolated_cap": 23.2157202,
+          "isolated_minus_credit": -14254.99074464
+        },
+        "all_fermat": {
+          "composites": 0,
+          "blanks": 5092906,
+          "both": 105805,
+          "credit": 14279.13484875,
+          "end_cap": 33741.0974358,
+          "end_minus_credit": 19461.96258705,
+          "isolated_cap": 0.00790309,
+          "isolated_minus_credit": -14279.12694566
+        }
+      }
+    },
+    {
+      "x": 20000000,
+      "parameters": {
+        "period": 2310,
+        "primes": [
+          2,
+          3,
+          5,
+          7,
+          11
+        ],
+        "nonzero_grid_roots": 20,
+        "roots_in_mask": 7,
+        "components": 98,
+        "coordinates": 34,
+        "list_probes": 48
+      },
+      "reference": {
+        "positive_bump": 19599999,
+        "twins": 89346,
+        "close_156": 1163037,
+        "consecutive_156": 2,
+        "full_excess": 5035634.9607478,
+        "signed_excess": -997050.02640816,
+        "consecutive_cost": 1.2426096,
+        "scalar_cost": 0.00060734,
+        "empty_credit": 34967.98815519,
+        "full_after_subtraction": 5070601.70629339,
+        "count_cap_given_prime_starts": 174459.43031347
+      },
+      "tests": {
+        "untested": {
+          "composites": 18837104,
+          "blanks": 0,
+          "both": 20000000,
+          "credit": 0.0,
+          "end_cap": 1000000.0,
+          "end_minus_credit": 1000000.0
+        },
+        "primes_through_29": {
+          "composites": 1995913,
+          "blanks": 10000000,
+          "both": 1448161,
+          "credit": 26110.07696813,
+          "end_cap": 264889.86150666,
+          "end_minus_credit": 238779.78453853
+        },
+        "extra_cube_divisors": {
+          "composites": 827235,
+          "blanks": 10007324,
+          "both": 570916,
+          "credit": 26454.70454514,
+          "end_cap": 104371.79373147,
+          "end_minus_credit": 77917.08918633
+        },
+        "base_2": {
+          "composites": 142,
+          "blanks": 10222564,
+          "both": 195031,
+          "credit": 34964.55731869,
+          "end_cap": 35690.73151729,
+          "end_minus_credit": 726.1741986,
+          "isolated_cap": 103.29297758,
+          "isolated_minus_credit": -34861.26434111
+        },
+        "bases_2_3": {
+          "composites": 26,
+          "blanks": 10222646,
+          "both": 194989,
+          "credit": 34967.30812299,
+          "end_cap": 35687.43925604,
+          "end_minus_credit": 720.13113305,
+          "isolated_cap": 26.72827728,
+          "isolated_minus_credit": -34940.57984571
+        },
+        "all_fermat": {
+          "composites": 0,
+          "blanks": 10222664,
+          "both": 194975,
+          "credit": 34967.98815519,
+          "end_cap": 35685.31548544,
+          "end_minus_credit": 717.32733025,
+          "isolated_cap": 1.2426096,
+          "isolated_minus_credit": -34966.74554559
+        }
+      }
+    },
+    {
+      "x": 40000000,
+      "parameters": {
+        "period": 30030,
+        "primes": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13
+        ],
+        "nonzero_grid_roots": 28,
+        "roots_in_mask": 12,
+        "components": 98,
+        "coordinates": 34,
+        "list_probes": 48
+      },
+      "reference": {
+        "positive_bump": 39199999,
+        "twins": 164697,
+        "close_156": 2235693,
+        "consecutive_156": 14,
+        "full_excess": 4771764.93303564,
+        "signed_excess": -997962.14191768,
+        "consecutive_cost": 0.66590326,
+        "scalar_cost": 0.00039093,
+        "empty_credit": 20503.6052366,
+        "full_after_subtraction": 4792267.87236898,
+        "count_cap_given_prime_starts": 169639.58347853
+      },
+      "tests": {
+        "untested": {
+          "composites": 37764419,
+          "blanks": 0,
+          "both": 40000000,
+          "credit": 0.0,
+          "end_cap": 1000000.0,
+          "end_minus_credit": 1000000.0
+        },
+        "primes_through_29": {
+          "composites": 4082173,
+          "blanks": 20000001,
+          "both": 2896302,
+          "credit": 9767.15866822,
+          "end_cap": 259546.19516714,
+          "end_minus_credit": 249779.03649891
+        },
+        "extra_cube_divisors": {
+          "composites": 1735592,
+          "blanks": 20014826,
+          "both": 1136661,
+          "credit": 10130.53757344,
+          "end_cap": 101898.50760082,
+          "end_minus_credit": 91767.97002738
+        },
+        "base_2": {
+          "composites": 214,
+          "blanks": 20522353,
+          "both": 359976,
+          "credit": 20501.27100285,
+          "end_cap": 32205.14847041,
+          "end_minus_credit": 11703.87746756,
+          "isolated_cap": 86.33522593,
+          "isolated_minus_credit": -20414.93577692
+        },
+        "bases_2_3": {
+          "composites": 33,
+          "blanks": 20522491,
+          "both": 359921,
+          "credit": 20503.34748455,
+          "end_cap": 32203.78236247,
+          "end_minus_credit": 11700.43487792,
+          "isolated_cap": 20.42110375,
+          "isolated_minus_credit": -20482.92638079
+        },
+        "all_fermat": {
+          "composites": 0,
+          "blanks": 20522507,
+          "both": 359913,
+          "credit": 20503.6052366,
+          "end_cap": 32203.7271489,
+          "end_minus_credit": 11700.1219123,
+          "isolated_cap": 0.66590326,
+          "isolated_minus_credit": -20502.93933334
+        }
+      }
+    }
+  ]
+}

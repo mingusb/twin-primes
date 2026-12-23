@@ -1,0 +1,69 @@
+import Lean
+import Lean4Lean.ForEachExprV
+open Lean
+def refs (e : Expr) : IO (Array Name) := do
+  let used ← IO.mkRef ({} : NameSet)
+  e.forEachV fun v => do
+    match v with
+    | .const n _ | .proj n _ _ => used.modify (·.insert n)
+    | _ => pure ()
+  return (← used.get).toList.toArray
+def main (args : List String) : IO Unit := do
+  let [manifest,mods,oldDir,unifiedDir,logFile] := args | throw (IO.userError "rows modules old new log")
+  initSearchPath (← findSysroot)
+  let path ← searchPathRef.get
+  let mut localMods : NameSet := {}
+  for m in (← IO.FS.readFile mods).trimAscii.toString.splitOn "\n" do
+    localMods := localMods.insert m.toName
+  searchPathRef.set (System.FilePath.mk oldDir :: path)
+  let old ← importModules #[{module := "Solution".toName}] {}
+  searchPathRef.set (System.FilePath.mk unifiedDir :: path)
+  let fresh ← importModules #[{module := "Solution".toName}] {}
+  let mut todo := #[]
+  for row in (← IO.FS.readFile manifest).trimAscii.toString.splitOn "\n" do
+    let [_,n] := row.splitOn "\t" | throw (IO.userError "incorrect manifest")
+    todo := todo.push n.toName
+  let mut head := 0
+  let mut done : NameSet := {}
+  let mut checked := 0
+  let mut mismatch := 0
+  let log ← IO.FS.Handle.mk logFile .write
+  while head < todo.size do
+    let n := todo[head]!
+    head := head+1
+    if done.contains n then continue
+    done := done.insert n
+    let some oi := old.getModuleIdxFor? n | throw (IO.userError s!"missing {n} in original")
+    let mod := old.header.moduleNames[oi.toNat]!
+    if !localMods.contains mod then continue
+    let some x := old.find? n | throw (IO.userError s!"unknown {n}")
+    checked := checked+1
+    let mut deps ← refs x.type
+    let mut value := none
+    match x with
+    | .thmInfo d => value := some d.value
+    | .defnInfo d => value := some d.value
+    | .opaqueInfo d => value := some d.value
+    | .inductInfo d => deps := deps ++ d.ctors.toArray ++ d.all.toArray
+    | .recInfo d =>
+      deps := deps ++ d.all.toArray
+      for r in d.rules do
+        deps := deps.push r.ctor ++ (← refs r.rhs)
+    | _ => pure ()
+    if let some e := value then deps := deps ++ (← refs e)
+    todo := todo ++ deps
+    let some y := fresh.find? n | log.putStrLn s!"{mod}\tMISSING\t{n}"; mismatch := mismatch+1; continue
+    if !(Expr.equal x.type y.type) || x.levelParams != y.levelParams then
+      log.putStrLn s!"{mod}\tTYPE\t{n}";mismatch := mismatch+1
+    let check := match x,y with
+      | .thmInfo a,.thmInfo b => Expr.equal a.value b.value
+      | .defnInfo a,.defnInfo b => Expr.equal a.value b.value && a.safety == b.safety
+      | .opaqueInfo a,.opaqueInfo b => Expr.equal a.value b.value
+      | .inductInfo a,.inductInfo b => a.ctors == b.ctors && a.all == b.all && a.numParams == b.numParams && a.numIndices == b.numIndices
+      | .recInfo a,.recInfo b => a.rules.length == b.rules.length && (a.rules.zip b.rules).all (fun (s,t) => s.ctor == t.ctor && Expr.equal s.rhs t.rhs)
+      | .ctorInfo a,.ctorInfo b => a.induct == b.induct
+      | _,_ => false
+    if !check then
+      log.putStrLn s!"{mod}\tVALUE\t{n}";mismatch := mismatch+1
+  IO.println s!"{checked} local declarations, {mismatch} mismatches"
+  if mismatch > 0 then throw (IO.userError "changes detected")

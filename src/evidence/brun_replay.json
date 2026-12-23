@@ -1,0 +1,39 @@
+{
+  "generated_modules": 124,
+  "sources_sha256": "a55300d4d1e38c16cc66caa2e09928032e49539828312f5f07584552b524aaf5",
+  "checks": {
+    "build": 124,
+    "leanchecker": 124,
+    "lean4lean": 124
+  },
+  "packet_declarations": 27198,
+  "sha256": {
+    "blocks.xz": "f4d044da832be3dff4b86b73972ff231c7a8a740c6f9dcc766ddb155892bb748",
+    "BrunKernel.lean": "ef258ba94cd61287ad4ca480f07ae88209356a031f297171018c725f24654130",
+    "Table19.lean": "311b97d475571b986e571d931e754a6e6c64bca3990c7fad07bef7410caa224c",
+    "BrunResult.lean": "99e79a341e54474826066e66f8a4f140751b1ddb01e60eca3f8119ed2bbad00d",
+    "TableCredit.lean": "e63030a4cf417f5a1a78542422589223e3ace2581a37f7df2083af9c85cc3c57",
+    "UpperResult.lean": "12e076a957ec094bf1e934c256d8e9f77d178338d657b99117d760bc5d971e4b"
+  },
+  "date_utc": "2026-12-20",
+  "lean": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean4lean_commit": "d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436",
+  "rows": 3960007,
+  "applications": {
+    "BrunResult": {
+      "leanchecker": "pass",
+      "lean4lean": 2
+    },
+    "TableCredit": {
+      "leanchecker": "pass",
+      "lean4lean": 335
+    },
+    "UpperResult": {
+      "leanchecker": "pass",
+      "lean4lean": 2
+    }
+  },
+  "source_order": "TallyS*.lean sorted by module name followed by Table19.lean, sha256sum format, LF",
+  "scope": "Checks the calculation from the supplied data. UpperResult uses the analytic estimate recorded in PrimeWindows.Brun.TailInput."
+}

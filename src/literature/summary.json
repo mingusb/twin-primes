@@ -1,0 +1,97 @@
+{
+  "arxiv": {
+    "flags": 153,
+    "latest_change": "2026-12-18",
+    "matched_in_bulk_openalex": 46,
+    "matched_in_live_openalex": 40,
+    "sets": {
+      "cs:cs:DM": {
+        "matched": 3,
+        "start": "2026-10-01",
+        "unique": 929,
+        "until": "2026-12-20"
+      },
+      "math:math:CO": {
+        "matched": 32,
+        "start": "2026-10-01",
+        "unique": 6090,
+        "until": "2026-12-20"
+      },
+      "math:math:GM": {
+        "matched": 13,
+        "start": "2026-10-01",
+        "unique": 276,
+        "until": "2026-12-20"
+      },
+      "math:math:LO": {
+        "matched": 3,
+        "start": "2026-10-01",
+        "unique": 1019,
+        "until": "2026-12-20"
+      },
+      "math:math:NT": {
+        "matched": 123,
+        "start": "2026-10-01",
+        "unique": 3511,
+        "until": "2026-12-20"
+      }
+    },
+    "tag_counts": {
+      "distribution": 9,
+      "ferm": 15,
+      "gap": 36,
+      "other": 29,
+      "shifted": 32,
+      "sieve": 17,
+      "sign": 24,
+      "twins": 15
+    },
+    "unique": 10650
+  },
+  "bulk": {
+    "abstract_hits": 6808,
+    "available": 257920577,
+    "crosschecked_rows": 135988006,
+    "lexical_union": 161183,
+    "malformed": 1,
+    "null_title": 1687430,
+    "only_abstract": 3255,
+    "rows": 464765485,
+    "screened": 3180675,
+    "shards": 1898,
+    "title_hits": 157928
+  },
+  "deduplication": "OpenAlex ID, exact normalized DOI, arXiv ID. A preprint and journal version may remain distinct.",
+  "live": {
+    "checked": "2026-12-20T02:06:07.572877+00:00",
+    "end": "2026-12-20",
+    "matches": {
+      "near": 690,
+      "orders": 110,
+      "sift": 191,
+      "sign": 201,
+      "test": 41,
+      "twins": 452
+    },
+    "start": "2026-10-15",
+    "unique": 1381
+  },
+  "merge": {
+    "by_group": {
+      "background": 3650,
+      "off topic": 52,
+      "test or estimate": 2728,
+      "twin-prime term": 4664,
+      "wide only": 151575,
+      "withdrawn or retracted": 32
+    },
+    "total": 162701
+  },
+  "provisional": false,
+  "snapshot": "2026-10-14",
+  "supplement": {
+    "lexical_hits": 261,
+    "titles": 405006,
+    "total": 405491
+  }
+}

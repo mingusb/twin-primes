@@ -1,0 +1,120 @@
+{
+  "status": "finite implications",
+  "assumptions": [
+    "DHL 34",
+    "no infinitely recurring consecutive gap at most 154"
+  ],
+  "excluded": [],
+  "sets": 24,
+  "profile": {
+    "156": {
+      "minimum": 1,
+      "example": [
+        156
+      ],
+      "tests": 1
+    },
+    "162": {
+      "minimum": 2,
+      "example": [
+        156,
+        162
+      ],
+      "tests": 3
+    },
+    "174": {
+      "minimum": 3,
+      "example": [
+        156,
+        158,
+        160
+      ],
+      "tests": 4
+    },
+    "184": {
+      "minimum": 4,
+      "example": [
+        156,
+        160,
+        162,
+        164
+      ],
+      "tests": 12
+    },
+    "186": {
+      "minimum": 5,
+      "example": [
+        156,
+        158,
+        160,
+        162,
+        164
+      ],
+      "tests": 15
+    },
+    "208": {
+      "minimum": 6,
+      "example": [
+        156,
+        158,
+        160,
+        162,
+        164,
+        190
+      ],
+      "tests": 24
+    }
+  },
+  "conflict": false,
+  "six_gap_witness": [
+    "fiveBy186Row1",
+    "fiveBy186Row2",
+    "fiveBy186Row3",
+    "fiveBy186Row4",
+    "sixBy208Row5",
+    "sixBy208Row6",
+    "fiveBy186Row5",
+    "fiveBy186Row6",
+    "fiveBy186Row7",
+    "sixBy208Row10",
+    "fiveBy186Row8",
+    "sixBy208Row12",
+    "fiveBy186Row11",
+    "sixBy208Row14",
+    "sixBy208Row15",
+    "sixBy208Row16",
+    "sixBy208Row17",
+    "sixBy208Row18",
+    "sixBy208Row19",
+    "sixBy208Row20",
+    "sixBy208Row21",
+    "sixBy208Row22"
+  ],
+  "single_extra_exclusions": {
+    "156": null,
+    "158": 6,
+    "160": 6,
+    "162": 6,
+    "164": 6,
+    "166": 6,
+    "168": 6,
+    "170": 6,
+    "172": 6,
+    "174": 6,
+    "176": 6,
+    "178": 6,
+    "180": 6,
+    "182": 6,
+    "184": 6,
+    "186": 6,
+    "188": 6,
+    "190": 6,
+    "192": 6,
+    "194": 6,
+    "196": 6,
+    "198": 6,
+    "200": 6,
+    "204": 6,
+    "208": 6
+  }
+}

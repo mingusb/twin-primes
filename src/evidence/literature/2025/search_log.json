@@ -1,0 +1,1040 @@
+{
+ "imported_from_2026": [
+  {
+   "file": "raw/mathnt0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:30:36.197832+00:00",
+   "status": 200,
+   "bytes": 1654128
+  },
+  {
+   "file": "raw/mathnt1000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=1000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:30:40.686726+00:00",
+   "status": 200,
+   "bytes": 1629635
+  },
+  {
+   "file": "raw/mathnt2000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=2000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:30:46.051692+00:00",
+   "status": 200,
+   "bytes": 1621081
+  },
+  {
+   "file": "raw/mathnt3000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=3000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:30:50.838863+00:00",
+   "status": 200,
+   "bytes": 1607013
+  },
+  {
+   "file": "raw/mathnt4000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=4000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:30:55.551905+00:00",
+   "status": 200,
+   "bytes": 1626633
+  },
+  {
+   "file": "raw/mathnt5000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=5000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:31:00.724333+00:00",
+   "status": 200,
+   "bytes": 1556612
+  },
+  {
+   "file": "raw/mathnt6000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=6000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:31:06.037958+00:00",
+   "status": 200,
+   "bytes": 1545682
+  },
+  {
+   "file": "raw/mathnt7000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=7000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:31:11.292901+00:00",
+   "status": 200,
+   "bytes": 1532233
+  },
+  {
+   "file": "raw/extra0_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22twin+prime%22+OR+abs%3A%22twin+prime%22+OR+ti%3A%22twin+primes%22+OR+abs%3A%22twin+primes%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:32:52.532665+00:00",
+   "status": 200,
+   "bytes": 317341
+  },
+  {
+   "file": "raw/extra1_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22prime+gaps%22+OR+abs%3A%22prime+gaps%22+OR+ti%3A%22prime+gap%22+OR+abs%3A%22prime+gap%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:32:56.343846+00:00",
+   "status": 200,
+   "bytes": 168623
+  },
+  {
+   "file": "raw/extra2_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22gaps+between+primes%22+OR+abs%3A%22gaps+between+primes%22+OR+ti%3A%22polignac%22+OR+abs%3A%22polignac%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:00.004926+00:00",
+   "status": 200,
+   "bytes": 165398
+  },
+  {
+   "file": "raw/extra3_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=ti%3Apseudoprimes+OR+abs%3Apseudoprimes+OR+ti%3Apseudoprime+OR+abs%3Apseudoprime&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:03.624094+00:00",
+   "status": 200,
+   "bytes": 66024
+  },
+  {
+   "file": "raw/extra4_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Carmichael+numbers%22+OR+abs%3A%22Carmichael+numbers%22+OR+ti%3A%22Brun+constant%22+OR+abs%3A%22Brun+constant%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:07.243492+00:00",
+   "status": 200,
+   "bytes": 110045
+  },
+  {
+   "file": "raw/extra5_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Brun%27s+constant%22+OR+all%3A%22Chen%27s+theorem%22+OR+all%3A%22Chen+primes%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:11.096509+00:00",
+   "status": 200,
+   "bytes": 62718
+  },
+  {
+   "file": "raw/extra6_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22prime+pairs%22+OR+abs%3A%22prime+pairs%22+OR+ti%3A%22prime+tuples%22+OR+abs%3A%22prime+tuples%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:15.090040+00:00",
+   "status": 200,
+   "bytes": 190475
+  },
+  {
+   "file": "raw/extra7_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Maynard+Tao%22+OR+all%3A%22admissible+tuples%22+OR+all%3A%22bounded+gaps%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:19.680991+00:00",
+   "status": 200,
+   "bytes": 246423
+  },
+  {
+   "file": "raw/extra8_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Chen+prime%22+OR+all%3A%22prime+k-tuples%22+OR+all%3A%22prime+triplets%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:23.650434+00:00",
+   "status": 200,
+   "bytes": 83481
+  },
+  {
+   "file": "raw/extra9_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Brun+constant%22+OR+all%3A%22Brun+constants%22+OR+all%3A%22prime+pair+conjecture%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:27.234881+00:00",
+   "status": 200,
+   "bytes": 22357
+  },
+  {
+   "file": "raw/extra10_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22twin-prime%22+OR+all%3A%22twin-primes%22+OR+all%3A%22Hardy+Littlewood+prime%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:32.042146+00:00",
+   "status": 200,
+   "bytes": 319332
+  },
+  {
+   "file": "raw/extra11_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22gap+between+primes%22+OR+all%3A%22gaps+between+consecutive+primes%22+OR+all%3A%22gaps+in+primes%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:37.647062+00:00",
+   "status": 200,
+   "bytes": 181448
+  },
+  {
+   "file": "raw/extra12_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22shifted+primes%22+OR+all%3A%22well-factorable%22+OR+all%3A%22shifted+prime%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:41.839018+00:00",
+   "status": 200,
+   "bytes": 153074
+  },
+  {
+   "file": "raw/extra13_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Fermat+test%22+OR+all%3A%22almost+prime+pairs%22+OR+all%3A%22prime+and+an+almost+prime%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:45.520955+00:00",
+   "status": 200,
+   "bytes": 25065
+  },
+  {
+   "file": "raw/extra14_0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%22linear+sieve%22+OR+all%3A%22parity+barrier%22+OR+all%3A%22sieve+weights%22&start=0&max_results=200&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:33:49.387331+00:00",
+   "status": 200,
+   "bytes": 99427
+  }
+ ],
+ "fetches": [
+  {
+   "file": "raw/mathnt8000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=8000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:05.731324+00:00",
+   "status": 200,
+   "bytes": 1533778
+  },
+  {
+   "file": "raw/mathnt9000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=9000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:10.201681+00:00",
+   "status": 200,
+   "bytes": 1500744
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-12?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-12?show=2000",
+   "datetime": "2026-12-20T18:51:12.384761+00:00",
+   "status": 200,
+   "bytes": 467191
+  },
+  {
+   "file": "raw/mathnt10000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=10000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:13.941362+00:00",
+   "status": 500,
+   "bytes": 913
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-11?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-11?show=2000",
+   "datetime": "2026-12-20T18:51:17.033260+00:00",
+   "status": 200,
+   "bytes": 395319
+  },
+  {
+   "file": "raw/mathnt10000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=10000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:19.303920+00:00",
+   "status": 500,
+   "bytes": 913
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-10?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-10?show=2000",
+   "datetime": "2026-12-20T18:51:21.046577+00:00",
+   "status": 200,
+   "bytes": 529867
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-09?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-09?show=2000",
+   "datetime": "2026-12-20T18:51:25.346112+00:00",
+   "status": 200,
+   "bytes": 479823
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-08?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-08?show=2000",
+   "datetime": "2026-12-20T18:51:29.521209+00:00",
+   "status": 200,
+   "bytes": 460898
+  },
+  {
+   "file": "raw/mathnt10000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&start=10000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:29.591222+00:00",
+   "status": 500,
+   "bytes": 913
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-07?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-07?show=2000",
+   "datetime": "2026-12-20T18:51:33.578022+00:00",
+   "status": 200,
+   "bytes": 425782
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-06?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-06?show=2000",
+   "datetime": "2026-12-20T18:51:37.441674+00:00",
+   "status": 200,
+   "bytes": 366104
+  },
+  {
+   "file": "raw/mathnt20000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT+AND+submittedDate%3A%5B199001010000+TO+202508202359%5D&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:39.224684+00:00",
+   "status": 200,
+   "bytes": 1628513
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-05?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-05?show=2000",
+   "datetime": "2026-12-20T18:51:41.414887+00:00",
+   "status": 200,
+   "bytes": 416873
+  },
+  {
+   "file": "raw/mathnt21000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT+AND+submittedDate%3A%5B199001010000+TO+202508202359%5D&start=1000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:43.812400+00:00",
+   "status": 200,
+   "bytes": 1596286
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-04?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-04?show=2000",
+   "datetime": "2026-12-20T18:51:45.652497+00:00",
+   "status": 200,
+   "bytes": 425533
+  },
+  {
+   "file": "raw/mathnt22000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT+AND+submittedDate%3A%5B199001010000+TO+202508202359%5D&start=2000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:48.854577+00:00",
+   "status": 200,
+   "bytes": 1491761
+  },
+  {
+   "file": "raw/general0.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.GM&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:49.460240+00:00",
+   "status": 200,
+   "bytes": 1712357
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-03?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-03?show=2000",
+   "datetime": "2026-12-20T18:51:50.222123+00:00",
+   "status": 200,
+   "bytes": 421164
+  },
+  {
+   "file": "raw/mathnt23000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT+AND+submittedDate%3A%5B199001010000+TO+202508202359%5D&start=3000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:54.054041+00:00",
+   "status": 200,
+   "bytes": 1489047
+  },
+  {
+   "file": "raw/general1000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.GM&start=1000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:54.933236+00:00",
+   "status": 200,
+   "bytes": 1434267
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-02?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-02?show=2000",
+   "datetime": "2026-12-20T18:51:55.302136+00:00",
+   "status": 200,
+   "bytes": 383094
+  },
+  {
+   "file": "raw/mathnt24000.xml",
+   "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.NT+AND+submittedDate%3A%5B199001010000+TO+202508202359%5D&start=4000&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending",
+   "datetime": "2026-12-20T18:51:59.005510+00:00",
+   "status": 200,
+   "bytes": 1497235
+  },
+  {
+   "file": "raw/officiallist_math.NT_2025-01?show=2000.html",
+   "url": "https://arxiv.org/list/math.NT/2025-01?show=2000",
+   "datetime": "2026-12-20T18:52:00.057821+00:00",
+   "status": 200,
+   "bytes": 347584
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=twin+prime&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=twin+prime&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross0.json",
+   "datetime": "2026-12-20T18:52:04.535715+00:00",
+   "status": 200,
+   "bytes": 28126
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22twin+prime%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22twin+prime%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data0.json",
+   "datetime": "2026-12-20T18:52:08.681366+00:00",
+   "status": 200,
+   "bytes": 645581
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=twin+primes&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=twin+primes&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross1.json",
+   "datetime": "2026-12-20T18:52:11.265641+00:00",
+   "status": 200,
+   "bytes": 21657
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22twin+primes%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22twin+primes%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data1.json",
+   "datetime": "2026-12-20T18:52:12.524652+00:00",
+   "status": 200,
+   "bytes": 471852
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=bounded+prime+gaps&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=bounded+prime+gaps&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross2.json",
+   "datetime": "2026-12-20T18:52:15.141539+00:00",
+   "status": 200,
+   "bytes": 21753
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22bounded+prime+gaps%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22bounded+prime+gaps%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data2.json",
+   "datetime": "2026-12-20T18:52:15.768597+00:00",
+   "status": 200,
+   "bytes": 23737
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=Brun+constant&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=Brun+constant&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross3.json",
+   "datetime": "2026-12-20T18:52:18.232145+00:00",
+   "status": 200,
+   "bytes": 18989
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22Brun+constant%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22Brun+constant%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data3.json",
+   "datetime": "2026-12-20T18:52:18.849291+00:00",
+   "status": 200,
+   "bytes": 214
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=Chen+primes+sieve&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=Chen+primes+sieve&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross4.json",
+   "datetime": "2026-12-20T18:52:21.139862+00:00",
+   "status": 200,
+   "bytes": 20995
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22Chen+primes+sieve%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22Chen+primes+sieve%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data4.json",
+   "datetime": "2026-12-20T18:52:21.826675+00:00",
+   "status": 200,
+   "bytes": 218
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=Fermat+pseudoprimes&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=Fermat+pseudoprimes&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross5.json",
+   "datetime": "2026-12-20T18:52:23.824512+00:00",
+   "status": 200,
+   "bytes": 36462
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22Fermat+pseudoprimes%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22Fermat+pseudoprimes%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data5.json",
+   "datetime": "2026-12-20T18:52:24.429105+00:00",
+   "status": 200,
+   "bytes": 1582
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=Polignac+numbers&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=Polignac+numbers&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross6.json",
+   "datetime": "2026-12-20T18:52:26.673592+00:00",
+   "status": 200,
+   "bytes": 20643
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22Polignac+numbers%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22Polignac+numbers%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data6.json",
+   "datetime": "2026-12-20T18:52:27.294084+00:00",
+   "status": 200,
+   "bytes": 217
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=admissible+tuples+primes&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=admissible+tuples+primes&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross7.json",
+   "datetime": "2026-12-20T18:52:29.507374+00:00",
+   "status": 200,
+   "bytes": 23729
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22admissible+tuples+primes%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22admissible+tuples+primes%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data7.json",
+   "datetime": "2026-12-20T18:52:30.157735+00:00",
+   "status": 200,
+   "bytes": 225
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=Chen+theorem+Goldbach&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=Chen+theorem+Goldbach&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross8.json",
+   "datetime": "2026-12-20T18:52:32.524043+00:00",
+   "status": 200,
+   "bytes": 21956
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22Chen+theorem+Goldbach%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22Chen+theorem+Goldbach%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data8.json",
+   "datetime": "2026-12-20T18:52:33.276779+00:00",
+   "status": 200,
+   "bytes": 222
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=distribution+primes+well-factorable&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=distribution+primes+well-factorable&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross9.json",
+   "datetime": "2026-12-20T18:52:35.476401+00:00",
+   "status": 200,
+   "bytes": 23297
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22distribution+primes+well-factorable%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22distribution+primes+well-factorable%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data9.json",
+   "datetime": "2026-12-20T18:52:36.911208+00:00",
+   "status": 200,
+   "bytes": 236
+  },
+  {
+   "url": "https://api.crossref.org/works?query.title=Carmichael+numbers&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "final": "https://api.crossref.org/works?query.title=Carmichael+numbers&filter=from-pub-date%3A2025-01-01%2Cuntil-pub-date%3A2025-12-31&rows=55&select=title%2Cauthor%2CDOI%2Cpublished%2Ccontainer-title",
+   "file": "raw/cross10.json",
+   "datetime": "2026-12-20T18:52:39.115063+00:00",
+   "status": 200,
+   "bytes": 20552
+  },
+  {
+   "url": "https://api.datacite.org/dois?query=titles.title%3A%22Carmichael+numbers%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "final": "https://api.datacite.org/dois?query=titles.title%3A%22Carmichael+numbers%22+AND+publicationYear%3A2025&page%5Bsize%5D=160&sort=-updated",
+   "file": "raw/data10.json",
+   "datetime": "2026-12-20T18:52:39.789933+00:00",
+   "status": 200,
+   "bytes": 24259
+  },
+  {
+   "file": "raw/2504.15658v2.txt",
+   "url": "https://arxiv.org/pdf/2504.15658v2",
+   "datetime": "2026-12-20T18:51:52.642818+00:00",
+   "status": 200,
+   "bytes": 166335,
+   "sha256": "2f35c1b48bf36a8be743abf189f6986e94a28b8b877b101d22c167e0f630bef9"
+  },
+  {
+   "file": "raw/2505.00653v2.txt",
+   "url": "https://arxiv.org/pdf/2505.00653v2",
+   "datetime": "2026-12-20T18:51:56.210530+00:00",
+   "status": 200,
+   "bytes": 903575,
+   "sha256": "41b245da964447b1e303004b5cad8c777eb036e763fb94485d81d02206cdc2e6"
+  },
+  {
+   "file": "raw/2405.05727v4.txt",
+   "url": "https://arxiv.org/pdf/2405.05727v4",
+   "datetime": "2026-12-20T18:52:00.654696+00:00",
+   "status": 200,
+   "bytes": 447639,
+   "sha256": "5f6304d76de666d56cc811fcc2d114be2317b19599d0ebf8ec87c77bdd2b1a8c"
+  },
+  {
+   "file": "raw/2505.07630v1.txt",
+   "url": "https://arxiv.org/pdf/2505.07630v1",
+   "datetime": "2026-12-20T18:52:04.474670+00:00",
+   "status": 200,
+   "bytes": 183673,
+   "sha256": "d8c9a21229dcbd0e5d1d05f9647a0752d143e577c70f4fc8d4f4c261d2be0e35"
+  },
+  {
+   "file": "raw/2511.12944v3.txt",
+   "url": "https://arxiv.org/pdf/2511.12944v3",
+   "datetime": "2026-12-20T18:52:08.164648+00:00",
+   "status": 404,
+   "bytes": 6235,
+   "sha256": "08380dfe5f59dc3ddc8f6b7fc1fbf4c5e18ae038b13fe613e0e992da430a636d"
+  },
+  {
+   "file": "raw/2511.14810v1.txt",
+   "url": "https://arxiv.org/pdf/2511.14810v1",
+   "datetime": "2026-12-20T18:52:11.525783+00:00",
+   "status": 200,
+   "bytes": 262085,
+   "sha256": "f1cb715cfc986ee4223157068ff741394c39b45e14c82aacbe95ffc360a403ca"
+  },
+  {
+   "file": "raw/2405.19063v3.txt",
+   "url": "https://arxiv.org/pdf/2405.19063v3",
+   "datetime": "2026-12-20T18:52:14.948503+00:00",
+   "status": 200,
+   "bytes": 279902,
+   "sha256": "d647614df18640e77156c0b2c89cce15024ee4db30aead5b205d565d05f47e12"
+  },
+  {
+   "file": "raw/2309.00425v3.txt",
+   "url": "https://arxiv.org/pdf/2309.00425v3",
+   "datetime": "2026-12-20T18:52:18.416192+00:00",
+   "status": 200,
+   "bytes": 668988,
+   "sha256": "d356514b423fbd799642e53ed92cad434b084da3630f444a2cc90c084e9ea399"
+  },
+  {
+   "file": "raw/2402.00748v2.txt",
+   "url": "https://arxiv.org/pdf/2402.00748v2",
+   "datetime": "2026-12-20T18:52:22.171775+00:00",
+   "status": 200,
+   "bytes": 444302,
+   "sha256": "b1b4fa7b1864030ddb49733a1be79fa62adbb07637b9daef239d94fa2ba98ee7"
+  },
+  {
+   "file": "raw/2207.09452v6.txt",
+   "url": "https://arxiv.org/pdf/2207.09452v6",
+   "datetime": "2026-12-20T18:52:25.707228+00:00",
+   "status": 200,
+   "bytes": 912565,
+   "sha256": "8f0cc00f2ca74e5420e72495be87920d0183df1e9eff70fccdae9f74f20145a5"
+  },
+  {
+   "file": "raw/2512.22798v1.txt",
+   "url": "https://arxiv.org/pdf/2512.22798v1",
+   "datetime": "2026-12-20T18:52:29.644205+00:00",
+   "status": 200,
+   "bytes": 761793,
+   "sha256": "4c0c262be45a5e9aef81d7dc6934638dbaf8bbfe66840f9c4d8eba42fead1d3f"
+  },
+  {
+   "file": "raw/2508.02769v3.txt",
+   "url": "https://arxiv.org/pdf/2508.02769v3",
+   "datetime": "2026-12-20T18:52:33.680256+00:00",
+   "status": 200,
+   "bytes": 505316,
+   "sha256": "895112307a77b35ce68387f3603d8fb02dcffc9ad05da46c8c50223469061230"
+  },
+  {
+   "file": "raw/2512.03288v1.txt",
+   "url": "https://arxiv.org/pdf/2512.03288v1",
+   "datetime": "2026-12-20T18:52:38.160145+00:00",
+   "status": 200,
+   "bytes": 2600326,
+   "sha256": "22c827555823f9c932f59d1cb8c56d8c9902276213c90d339896bae8022c53b8"
+  },
+  {
+   "file": "raw/2512.01680v1.txt",
+   "url": "https://arxiv.org/pdf/2512.01680v1",
+   "datetime": "2026-12-20T18:52:42.041366+00:00",
+   "status": 200,
+   "bytes": 452467,
+   "sha256": "59ea82fe708f670f22a77d4d3e3b12f0d7193982011527800b4ed5efd0a8ad7c"
+  },
+  {
+   "file": "raw/2411.19762v2.txt",
+   "url": "https://arxiv.org/pdf/2411.19762v2",
+   "datetime": "2026-12-20T18:52:45.964604+00:00",
+   "status": 200,
+   "bytes": 708104,
+   "sha256": "cd7fbdbed5bb77f438715edad3df3398037a90978d9d839ad8160684486d005d"
+  },
+  {
+   "file": "raw/2507.10780v4.txt",
+   "url": "https://arxiv.org/pdf/2507.10780v4",
+   "datetime": "2026-12-20T18:52:49.815781+00:00",
+   "status": 200,
+   "bytes": 391547,
+   "sha256": "ad7299eb2f075aab396847fdfa1ea2045e1418db109799d236a442c17b9eea35"
+  },
+  {
+   "file": "raw/2503.17330v1.txt",
+   "url": "https://arxiv.org/pdf/2503.17330v1",
+   "datetime": "2026-12-20T18:52:53.612676+00:00",
+   "status": 200,
+   "bytes": 324637,
+   "sha256": "b320e14069d0202bb6b289ab6ce8f350b7d554730be31840074da58b5c5d64a2"
+  },
+  {
+   "file": "raw/2504.09056v2.txt",
+   "url": "https://arxiv.org/pdf/2504.09056v2",
+   "datetime": "2026-12-20T18:52:57.407788+00:00",
+   "status": 200,
+   "bytes": 515088,
+   "sha256": "544b346a8dfddc05af56790cff657a7ce9cf93295781422792d8d47d902b6aba"
+  },
+  {
+   "file": "raw/2510.16632v1.txt",
+   "url": "https://arxiv.org/pdf/2510.16632v1",
+   "datetime": "2026-12-20T18:53:01.601695+00:00",
+   "status": 200,
+   "bytes": 377153,
+   "sha256": "71509375199513b9c4446985d0104f3b68239c1f67ab3f582c862024cd074932"
+  },
+  {
+   "file": "raw/2507.03107v2.txt",
+   "url": "https://arxiv.org/pdf/2507.03107v2",
+   "datetime": "2026-12-20T18:53:06.294356+00:00",
+   "status": 200,
+   "bytes": 433171,
+   "sha256": "ace3f5062e83788df6fc7b5c7146fa61c23d50742ba1090cea1dac931cf31420"
+  },
+  {
+   "file": "raw/2207.02378v2.txt",
+   "url": "https://arxiv.org/pdf/2207.02378v2",
+   "datetime": "2026-12-20T18:53:10.137226+00:00",
+   "status": 200,
+   "bytes": 171135,
+   "sha256": "06cb12615e5a6a71b1841a4a14ff2acdb506efd1863268d6744245ba252b6d05"
+  },
+  {
+   "file": "raw/2505.17375v1.txt",
+   "url": "https://arxiv.org/pdf/2505.17375v1",
+   "datetime": "2026-12-20T18:53:13.720583+00:00",
+   "status": 200,
+   "bytes": 462161,
+   "sha256": "c61f023dd46c6dbc363cb7d1dfa980c5feee881ea704f3a1cd623c66e85c10b3"
+  },
+  {
+   "file": "raw/2508.16400v1.txt",
+   "url": "https://arxiv.org/pdf/2508.16400v1",
+   "datetime": "2026-12-20T18:53:17.298674+00:00",
+   "status": 200,
+   "bytes": 795500,
+   "sha256": "634b5a8001655a9e7a155803d6df51c0447eddce9233d49657d4b3c087c77ebb"
+  },
+  {
+   "file": "raw/2506.09903v1.txt",
+   "url": "https://arxiv.org/pdf/2506.09903v1",
+   "datetime": "2026-12-20T18:53:21.242199+00:00",
+   "status": 200,
+   "bytes": 346256,
+   "sha256": "78f9789c4319cf509d0d9b385240084362794be44a70bd33887d17ddca26af26"
+  },
+  {
+   "file": "raw/2502.20470v1.txt",
+   "url": "https://arxiv.org/pdf/2502.20470v1",
+   "datetime": "2026-12-20T18:53:26.294296+00:00",
+   "status": 200,
+   "bytes": 5517636,
+   "sha256": "055638d86159583a7c2edb214e19087219cc741f114b30db0d14bbfdb2bf59a8"
+  },
+  {
+   "file": "raw/2512.00071v1.txt",
+   "url": "https://arxiv.org/pdf/2512.00071v1",
+   "datetime": "2026-12-20T18:53:29.919828+00:00",
+   "status": 200,
+   "bytes": 496438,
+   "sha256": "80dae4e3d08e9dd1f3d09c750457c8640d3f72038c6caaeb33fde5ad3fd85f64"
+  },
+  {
+   "file": "raw/2508.06463v1.txt",
+   "url": "https://arxiv.org/pdf/2508.06463v1",
+   "datetime": "2026-12-20T18:53:51.696836+00:00",
+   "status": 200,
+   "bytes": 561400,
+   "sha256": "7ad32b89c0f6c36db6724d35d164dea092b3440eb02f3156c1618353103a0507"
+  },
+  {
+   "file": "raw/2505.09629v3.txt",
+   "url": "https://arxiv.org/pdf/2505.09629v3",
+   "datetime": "2026-12-20T18:53:55.227021+00:00",
+   "status": 200,
+   "bytes": 326694,
+   "sha256": "aaf6e3ee7ce2595e737d7c5d04c1bea165a0850e9f6b6f8f00624cd9a10f1964"
+  },
+  {
+   "file": "raw/2507.17986v1.txt",
+   "url": "https://arxiv.org/pdf/2507.17986v1",
+   "datetime": "2026-12-20T18:53:58.714675+00:00",
+   "status": 200,
+   "bytes": 377123,
+   "sha256": "1d907fe364e9ca11cf30c7458ffe9062d8cf12cd115f1f1517c099b88be826ae"
+  },
+  {
+   "file": "raw/1909.07975v7.txt",
+   "url": "https://arxiv.org/pdf/1909.07975v7",
+   "datetime": "2026-12-20T18:54:02.329196+00:00",
+   "status": 200,
+   "bytes": 303367,
+   "sha256": "897ec2409d11135be2571690bcbea70186aa247b1fcb8431ced789109be676b6"
+  },
+  {
+   "file": "raw/2508.18285v3.txt",
+   "url": "https://arxiv.org/pdf/2508.18285v3",
+   "datetime": "2026-12-20T18:54:06.021075+00:00",
+   "status": 200,
+   "bytes": 521973,
+   "sha256": "8e892c0037cfe528cbf28c07db7a16ee1226087bf5d10d6886f9397339657003"
+  },
+  {
+   "file": "raw/2508.06005v3.txt",
+   "url": "https://arxiv.org/pdf/2508.06005v3",
+   "datetime": "2026-12-20T18:54:09.908562+00:00",
+   "status": 200,
+   "bytes": 658878,
+   "sha256": "15e2cf703e59f4ccc3947d04b35edda02a660a1649f6334bc02dc351b4bd3c07"
+  },
+  {
+   "file": "raw/2512.16557v1.txt",
+   "url": "https://arxiv.org/pdf/2512.16557v1",
+   "datetime": "2026-12-20T18:54:13.869710+00:00",
+   "status": 200,
+   "bytes": 303209,
+   "sha256": "51e26384f4b3a3ccf13e9d3547dce96bbb62c897ff21a95fcbf89db5f7df4859"
+  },
+  {
+   "file": "raw/2510.14167v1.txt",
+   "url": "https://arxiv.org/pdf/2510.14167v1",
+   "datetime": "2026-12-20T18:54:17.368239+00:00",
+   "status": 200,
+   "bytes": 380956,
+   "sha256": "580b0da64103962a36456a39d1967340541ce639271fcad7da668b47509243aa"
+  },
+  {
+   "file": "raw/2404.01003v4.txt",
+   "url": "https://arxiv.org/pdf/2404.01003v4",
+   "datetime": "2026-12-20T18:54:20.897686+00:00",
+   "status": 200,
+   "bytes": 829262,
+   "sha256": "d21357faca8178bf638284c642e6c3d6dcf0a481cc641caa673dac91c65f7555"
+  },
+  {
+   "file": "raw/2504.13195v3.txt",
+   "url": "https://arxiv.org/pdf/2504.13195v3",
+   "datetime": "2026-12-20T18:54:24.751298+00:00",
+   "status": 200,
+   "bytes": 367676,
+   "sha256": "00b5f1e38483ce06614a873d54e621d1d19ce63b42b87936af71bc205ec1fd6c"
+  },
+  {
+   "file": "raw/2311.18701v2.txt",
+   "url": "https://arxiv.org/pdf/2311.18701v2",
+   "datetime": "2026-12-20T18:54:28.312438+00:00",
+   "status": 200,
+   "bytes": 530178,
+   "sha256": "d29cf8afdcb92bad97aa8f8d1966943744214c42215b15cde0a8e12751b922be"
+  },
+  {
+   "file": "raw/2109.02851.txt",
+   "url": "https://arxiv.org/pdf/2109.02851",
+   "datetime": "2026-12-20T18:54:31.919317+00:00",
+   "status": 200,
+   "bytes": 437189,
+   "sha256": "9abce2d677b1811028c9d39b3f6441183fdc488c1c79e95a1cf489c43d0f07f0"
+  },
+  {
+   "file": "raw/2511.16452v1.txt",
+   "url": "https://arxiv.org/pdf/2511.16452v1",
+   "datetime": "2026-12-20T18:54:35.521615+00:00",
+   "status": 200,
+   "bytes": 508079,
+   "sha256": "89eb9c8385ea736cc8175eab40958caa6e4c2e79aeb918098c47ff565d851705"
+  },
+  {
+   "file": "raw/2505.00653v1.txt",
+   "url": "https://arxiv.org/pdf/2505.00653v1",
+   "datetime": "2026-12-20T18:54:39.257194+00:00",
+   "status": 200,
+   "bytes": 601912,
+   "sha256": "38c8e08ce7ee4b1c84dface21e91588b142e979cecd74976bc5cc461c4c55334"
+  },
+  {
+   "file": "raw/2508.02690v2.txt",
+   "url": "https://arxiv.org/pdf/2508.02690v2",
+   "datetime": "2026-12-20T18:54:43.116821+00:00",
+   "status": 200,
+   "bytes": 744953,
+   "sha256": "ab3c270d2f421d2b12235c977964a0c3b0dbe4e35702187c6bcccbc82fd36ac1"
+  },
+  {
+   "file": "raw/2512.24230v1.txt",
+   "url": "https://arxiv.org/pdf/2512.24230v1",
+   "datetime": "2026-12-20T18:54:46.850531+00:00",
+   "status": 200,
+   "bytes": 394770,
+   "sha256": "6c9348ac6d79ad733b067253c56a6a6238c8bc1230999665219e3ce3bca0c3ad"
+  },
+  {
+   "file": "raw/2404.04239v2.txt",
+   "url": "https://arxiv.org/pdf/2404.04239v2",
+   "datetime": "2026-12-20T18:54:50.499762+00:00",
+   "status": 200,
+   "bytes": 1082478,
+   "sha256": "edad29cd0daa1cddcc61265803261ca246136f0ef8427deab9548f4518fa67a6"
+  }
+ ],
+ "github": [
+  {
+   "mode": "repositories",
+   "q": "\"twin primes\" language:Lean created:2025-01-01..2025-12-31 is:public",
+   "n": 25,
+   "data": [
+    [
+     "https://github.com/kewowski/twin-primes-proof",
+     null,
+     "kewowski/twin-primes-proof"
+    ]
+   ],
+   "error": null,
+   "ctx": null
+  },
+  {
+   "mode": "repositories",
+   "q": "\"twin prime\" language:Lean created:2025-01-01..2025-12-31 is:public",
+   "n": 25,
+   "data": [
+    [
+     "https://github.com/kewowski/twin-primes-proof",
+     null,
+     "kewowski/twin-primes-proof"
+    ]
+   ],
+   "error": null,
+   "ctx": null
+  },
+  {
+   "mode": "repositories",
+   "q": "\"prime gaps\" language:Lean created:2025-01-01..2025-12-31 is:public",
+   "n": 25,
+   "data": [
+    [
+     "https://github.com/kewowski/lean-bounded-prime-gaps",
+     null,
+     "kewowski/lean-bounded-prime-gaps"
+    ]
+   ],
+   "error": null,
+   "ctx": null
+  },
+  {
+   "mode": "repositories",
+   "q": "\"Brun constant\" created:2025-01-01..2025-12-31 is:public",
+   "n": 25,
+   "data": [
+    [
+     "https://github.com/ghostkyle24/deyvson-bruno-constantino-martins",
+     null,
+     "ghostkyle24/deyvson-bruno-constantino-martins"
+    ]
+   ],
+   "error": null,
+   "ctx": null
+  },
+  {
+   "mode": "repositories",
+   "q": "\"Chen primes\" created:2025-01-01..2025-12-31 is:public",
+   "n": 25,
+   "data": [],
+   "error": null,
+   "ctx": null
+  },
+  {
+   "mode": "repositories",
+   "q": "\"Carmichael numbers\" language:Lean created:2025-01-01..2025-12-31 is:public",
+   "n": 25,
+   "data": [],
+   "error": null,
+   "ctx": null
+  }
+ ],
+ "web_run": [
+  {
+   "id": 25,
+   "req": {
+    "search_query": [
+     {
+      "q": "site:arxiv.org 2025 \"twin primes\" \"Chen's theorem\" improved bounds before:2026-01-01 after:2024-12-31"
+     },
+     {
+      "q": "site:arxiv.org \"2025\" \"Brun's constant\" twin prime upper bound"
+     },
+     {
+      "q": "\"bounded gaps between primes\" new 2025 Polignac primes 2025 site:arxiv.org"
+     },
+     {
+      "q": "\"twin prime\" 2025 \"Chen\" \"Lichtman\" \"Pascadi\" before:2026-01-01"
+     }
+    ],
+    "response_length": "medium"
+   }
+  },
+  {
+   "id": 26,
+   "req": {
+    "search_query": [
+     {
+      "q": "Li Pomerance \"Fermat pseudoprimes\" 10.4064/aa250411-9-10 2025 bound x base Acta Arithmetica"
+     },
+     {
+      "q": "\"A modification of the linear sieve\" \"twin primes\" theorem 2025 3.391"
+     },
+     {
+      "q": "\"primes\" \"twin prime\" \"3.203\" 2025 Passe 3.20 upper bound 2025"
+     },
+     {
+      "q": "\"Theorem\" \"twin primes\" 2025 \"1.2759\" Chen primes lower bound"
+     }
+    ],
+    "response_length": "medium"
+   }
+  },
+  {
+   "id": 27,
+   "req": {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/abs/2505.00653v2"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2405.05727v4"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2504.15658v2"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2505.07630v1"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2511.12944v3"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2512.03288v1"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2511.14810v1"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2508.06463v1"
+     }
+    ],
+    "response_length": "short"
+   }
+  }
+ ],
+ "github_files": [
+  {
+   "repo": "kewowski/twin-primes-proof",
+   "path": "README.md",
+   "sha": "e87685eba79a3ee594928a8f59f5b8f505af4e97",
+   "url": "https://github.com/kewowski/twin-primes-proof/blob/main/README.md",
+   "err": null
+  },
+  {
+   "repo": "kewowski/lean-bounded-prime-gaps",
+   "path": "README.md",
+   "sha": "dfa49b09d670947b609fc5cc82bd3f2cb91cc463",
+   "url": "https://github.com/kewowski/lean-bounded-prime-gaps/blob/main/README.md",
+   "err": null
+  },
+  {
+   "repo": "kewowski/twin-primes-proof",
+   "path": "TwinPrimes/Main.lean",
+   "sha": "93f41b8a66f24767e7424897b2681227786dca84",
+   "url": "https://github.com/kewowski/twin-primes-proof/blob/main/TwinPrimes/Main.lean",
+   "err": null
+  },
+  {
+   "repo": "kewowski/twin-primes-proof",
+   "path": "TwinPrimes/Contradiction.lean",
+   "sha": "c999300c34d8c66eb91ad01100e18a25351466ce",
+   "url": "https://github.com/kewowski/twin-primes-proof/blob/main/TwinPrimes/Contradiction.lean",
+   "err": null
+  },
+  {
+   "repo": "kewowski/twin-primes-proof",
+   "path": "TwinPrimes/TwinWeight.lean",
+   "sha": "b35706036790a9396294dd835990722507f1b5af",
+   "url": "https://github.com/kewowski/twin-primes-proof/blob/main/TwinPrimes/TwinWeight.lean",
+   "err": null
+  }
+ ]
+}

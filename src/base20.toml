@@ -1,0 +1,7 @@
+# An additional observation. Loading this file leaves facts.toml unchanged.
+[fermat20]
+test = "fermat"
+args = [20]
+yes = {prime = 1}
+no = {composite = 1}
+exclude_no = ["prime"]

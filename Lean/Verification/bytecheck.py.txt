@@ -1,0 +1,32 @@
+import mmap,json,subprocess,os,hashlib
+from pathlib import Path as P
+os.chdir(P(__file__).resolve().parent.parent)
+a=P('merged/all.ndjson');b=P('final/all.ndjson')
+res=subprocess.run(['cmp','-l',a,b],stdout=subprocess.PIPE)
+assert res.returncode==1 and a.stat().st_size==b.stat().st_size
+xs=[int(r.split()[0])-1 for r in res.stdout.splitlines()]
+def changes(path):
+ with path.open('rb')as f:
+  m=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
+  out={}
+  for x in xs:
+   rec=json.loads(m[m.rfind(b'\n',0,x)+1:m.find(b'\n',x)])
+   assert set(rec)=={'in','num'} and set(rec['num'])=={'i','pre'}
+   pre=rec['num']['pre']
+   def get(i):
+    p=m.rfind(b'{"in":'+str(i).encode()+b',',0,x)
+    assert p>=0
+    return json.loads(m[p:m.find(b'\n',p)])
+   v=[]
+   while pre:
+    s=get(pre)
+    if 'str'in s:u=s['str'];v.append(u['str'])
+    else:u=s['num'];v.append(str(u['i']))
+    pre=u['pre']
+   assert v[0]=='_hyg',v
+   out[rec['in']]=('.'.join(reversed(v)),rec['num']['i'])
+  return out
+a1=changes(a);b1=changes(b)
+assert a1.keys()==b1.keys() and all(a1[i][0]==b1[i][0]for i in a1)
+o={'bytes':a.stat().st_size,'differences':len(xs),'fields':[{'export_name_index':i,'prefix':v[0],'previous':v[1],'pruned':b1[i][1]} for i,v in a1.items()]}
+print(o,flush=True);P('final/hygiene.json').write_text(json.dumps(o,indent=2))

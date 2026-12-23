@@ -1,0 +1,7 @@
+# The second challenge includes every integer Fermat base from 2 through 43.
+[fermat_larger]
+test = "fermat"
+args = ["21..43"]
+yes = {prime = 1}
+no = {composite = 1}
+exclude_no = ["prime"]

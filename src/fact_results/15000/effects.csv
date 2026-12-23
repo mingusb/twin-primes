@@ -1,0 +1,8 @@
+fact,yes,no,skip,distinct_alone,newly_distinct,unresolved,prime_distinct_alone,newly_distinct_prime,unresolved_prime,same_outcomes_as
+cutoff,202,266,0,53732,53732,11176,51870,51870,1365,
+base2,198,270,0,52978,1672,9504,52650,1365,0,
+square,5,463,0,2303,262,9242,975,0,0,
+small_divisor,138,330,0,33508,5294,3948,26910,0,0,
+first_remainder,94,44,330,37644,3948,0,26910,0,0,
+second_remainder,3,1,464,1739,0,0,780,0,0,
+cube,1,467,0,425,0,0,195,0,0,

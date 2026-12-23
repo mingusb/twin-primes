@@ -1,0 +1,27 @@
+# In this run a researcher adds one measurement and then 23 more.
+# The first window is for fitting. Later windows are held fixed.
+version = 1
+fact_files = ["facts.toml", "base20.toml", "through43.toml"]
+windows = [10000000, 20000000, 40000000]
+anchor_search = 250000
+
+# Search q = d+1, r = 2d+1, n = q*r with prime start n-2.
+# The wheel is a sampling restriction. Its failures are never counted as
+# negatives. Only a successful Lean replay turns hits into proof.
+[[challenge]]
+label = "initial"
+family = "linked"
+modulus = [8,3,5,7,11,13,17,19,29]
+limit = 1000000
+highest_base = 20
+splitting = []
+residues = []
+
+[[challenge]]
+label = "expanded"
+family = "linked"
+modulus = [8,3,5,7,11,13]
+limit = 12000000
+highest_base = 43
+splitting = [29]
+residues = [17,19,23,31,37,41,43]

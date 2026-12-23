@@ -1,0 +1,610 @@
+{
+  "scope": "Main Lean library including the pinned PaperLib module. Independent applications are documented separately.",
+  "manifest_sha256": "2d087d8ccb702fb456f3b193d948b7d59ef4d4fcbb93d263c36cbda729d7f43c",
+  "replay": "leanchecker and Lean4Lean, original batch and incremental replays on identical dependencies. No third-party review is claimed.",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": 507,
+  "declarations": 11371,
+  "theorems": 8223,
+  "batches": [
+    {
+      "added_modules": 207,
+      "added_declarations": 4564,
+      "added_theorems": 3247,
+      "sha256_log": "60d99b6be82b098b2567f82b440652447a68c940e19c93cd16cb74c6fab1a470",
+      "modules": "all modules except the later additions"
+    },
+    {
+      "added_modules": 3,
+      "added_declarations": 50,
+      "added_theorems": 39,
+      "sha256_log": "7172d9b5d522d02f8bec63220885518d529dfec4afdbc4396d750f618efe1e55",
+      "modules": [
+        "Gap156",
+        "GapPrice",
+        "GapCredit"
+      ]
+    },
+    {
+      "added_modules": 17,
+      "added_declarations": 217,
+      "added_theorems": 140,
+      "sha256_log": "084d176fa02080a69ded8f8e3558048f7c127d701d3b9e0e1a117e04d3234f32",
+      "modules": [
+        "GapSigned",
+        "GapCounts",
+        "GapScreens",
+        "GapDisjoint",
+        "GapScore",
+        "GapWheel",
+        "GapNetwork",
+        "GapBand",
+        "GapAgreement",
+        "GapDecay",
+        "GapFactors",
+        "GapMargin",
+        "GapInsertion",
+        "GapLimit",
+        "GapRounding",
+        "PairProjection",
+        "PairFloor"
+      ]
+    },
+    {
+      "added_modules": 3,
+      "added_declarations": 64,
+      "added_theorems": 37,
+      "sha256_log": "db62c0730219dd5ea934907f0f67c54c567de4433d5f73b1fad99e1ab2da0627",
+      "modules": [
+        "StripTransfer",
+        "StripNumbers",
+        "TwinBins"
+      ]
+    },
+    {
+      "added_modules": 1,
+      "added_declarations": 8,
+      "added_theorems": 5,
+      "sha256_log": "620d318fc6a64755d0454befc10ecd26b59f1112077ee565da7f14edae3405e0",
+      "modules": [
+        "TwinCap"
+      ]
+    },
+    {
+      "added_modules": 6,
+      "added_declarations": 111,
+      "added_theorems": 59,
+      "sha256_log": "f3047521865bdb621bd65c70113f5aed6d9e1ceb5eff3e3cc616fa631ce0f783",
+      "modules": [
+        "BrunWidth",
+        "RosserSplit",
+        "FourthGroups",
+        "PairBand",
+        "PairIntegral",
+        "PairLedger"
+      ]
+    },
+    {
+      "added_modules": 4,
+      "added_declarations": 129,
+      "added_theorems": 64,
+      "sha256_log": "7ed00e58cd8f2d099a0b357316d3ad8c33c80a67dc9d2764ce8516636ce98a8b",
+      "modules": [
+        "PairJoint",
+        "JointNetwork",
+        "Route",
+        "TailCancel"
+      ]
+    },
+    {
+      "added_modules": 5,
+      "added_declarations": 83,
+      "added_theorems": 63,
+      "sha256_log": "9be724d2d4837ecc901c13150dbdad12cb7651073f21aa50afc17181f1e67fb9",
+      "modules": [
+        "GapPacked",
+        "PairSplit",
+        "PairSource",
+        "PrimeTickets",
+        "Ticket4096"
+      ]
+    },
+    {
+      "added_modules": 5,
+      "added_declarations": 156,
+      "added_theorems": 98,
+      "sha256_log": "5e86504ac0980b67a64ea7e62094d6fa6f83970e366ddaee9cca39e1cd007bfc",
+      "modules": [
+        "TriplePrice",
+        "TableInputs",
+        "WheelMoments",
+        "WheelTail",
+        "Wheel4096"
+      ]
+    },
+    {
+      "added_modules": 2,
+      "added_declarations": 45,
+      "added_theorems": 41,
+      "sha256_log": "f9574e18c5c603d1abe78350a83eeed7141e46f4b4dd937d11beca35df710989",
+      "modules": [
+        "BrunScreen",
+        "WindowBarrier"
+      ]
+    },
+    {
+      "added_modules": 14,
+      "added_declarations": 181,
+      "added_theorems": 148,
+      "sha256_log": "6515ea763865e21412f675df14c4b62a8abadcd9ce84fbd6711dd1eef941b6e0",
+      "modules": [
+        "WideRange",
+        "GapClip",
+        "GapReserve",
+        "Shared4096",
+        "AcrossWindows",
+        "PartnerFive",
+        "FiveCredit",
+        "GapNoTwin",
+        "WideMass",
+        "WideBase",
+        "WideReal",
+        "WideJoint",
+        "GapRelay",
+        "WidePacked"
+      ]
+    },
+    {
+      "added_modules": 6,
+      "added_declarations": 110,
+      "added_theorems": 94,
+      "sha256_log": "6c417b2ca89fc2b05646ad34829cf1213194864c45d0492aa208c28e1ee67fbc",
+      "modules": [
+        "PrimeShell",
+        "SmoothCost",
+        "SixtyFour",
+        "Shared64",
+        "GapTransfer64",
+        "ScreenCredit"
+      ]
+    },
+    {
+      "added_modules": 4,
+      "added_declarations": 118,
+      "added_theorems": 76,
+      "sha256_log": "f4d4a785e5f9811bda168d96ff8b4f723e7f0493fb1d4733fcbe140d8d7cdd04",
+      "modules": [
+        "FirstMultiplier",
+        "GapMinimum",
+        "GapReweight",
+        "SieveReprice"
+      ]
+    },
+    {
+      "added_modules": 7,
+      "added_declarations": 234,
+      "added_theorems": 196,
+      "sha256_log": "aedfe005c4f3fdc19262548453faa34744f08cb3267bc6946e80723a14b9d35a",
+      "modules": [
+        "GapSpectrum",
+        "GapFive",
+        "GapCascade",
+        "GapSix",
+        "GapStair",
+        "GapShared",
+        "GapMany"
+      ]
+    },
+    {
+      "added_modules": 10,
+      "added_declarations": 141,
+      "added_theorems": 106,
+      "sha256_log": "6a63ddc5cb350133a674f611ea0ce6b5db562cfe6d19e59d5b8c180c21e620c8",
+      "modules": [
+        "PartnerGrid",
+        "PairDistance",
+        "PairAverage",
+        "PairQuota",
+        "CubicSum",
+        "CubicCover",
+        "PartnerDense",
+        "PartnerQuarter",
+        "ProductTests",
+        "QuarterCredit"
+      ]
+    },
+    {
+      "added_modules": 13,
+      "added_declarations": 229,
+      "added_theorems": 133,
+      "sha256_log": "77082b3cb49d38288bf482deb2d58749730945065036b2e43ef4bccb5eb55b2f",
+      "modules": [
+        "GapResidue",
+        "GapFour",
+        "GapLocalScore",
+        "GapClasses",
+        "GapAllClasses",
+        "GapClassBudget",
+        "GapClassMass",
+        "GapPriceTable",
+        "GapProjection",
+        "GapPriceLines",
+        "GapDeletion",
+        "GapTotals",
+        "GapProjectedScore"
+      ]
+    },
+    {
+      "added_modules": 12,
+      "added_declarations": 235,
+      "added_theorems": 208,
+      "sha256_log": "254c4a47c01eb225022aa1825bc940bd1361441fdd9dcf67c86002bae93b9784",
+      "modules": [
+        "GapPresieve",
+        "GapTaggedPair",
+        "GapExtension",
+        "GapCover",
+        "GapCoverRows",
+        "GapEveryBlock",
+        "GapObserved",
+        "GapIntervals",
+        "GapJoint",
+        "GapJointCost",
+        "GapJointScore",
+        "GapNarrow"
+      ]
+    },
+    {
+      "added_modules": 25,
+      "added_declarations": 456,
+      "added_theorems": 239,
+      "sha256_log": "03dfd4202e58d42f76c174450ec6ce0e4bbc587273bdeb58ffc3cc15fdcc1e17",
+      "modules": [
+        "GapBare",
+        "GapBarePrices",
+        "GapBareTail",
+        "GapEnergy154",
+        "GapBareLedger",
+        "GapEndpointPrice",
+        "GapEndpointMass",
+        "GapEndpoint154",
+        "GapEndpointAll",
+        "GapExactScope",
+        "GapSmooth",
+        "GapSmallFactors",
+        "GapFolded",
+        "GapRoughCap",
+        "GapLive",
+        "GapHarmonic",
+        "GapRemainder",
+        "GapLoss",
+        "GapPacket",
+        "GapRate",
+        "GapTailProduct",
+        "GapShiftCount",
+        "GapPresieveDensity",
+        "GapRate156",
+        "GapUnmasked"
+      ]
+    },
+    {
+      "added_modules": 21,
+      "added_declarations": 1227,
+      "added_theorems": 1128,
+      "sha256_log": "484c8a2ec7fa3b327bd8e4be3e14fbf2baa92067a1102dbf972c60d3e7d21d4a",
+      "modules": [
+        "GapJointCRT",
+        "GapCRTCounts",
+        "GapTagSum",
+        "GapRoster",
+        "GapTag73",
+        "GapTwoCover",
+        "GapStencil",
+        "GapMesh",
+        "GapStencils",
+        "GapPlacements",
+        "GapBundles",
+        "GapPhases",
+        "GapClimb",
+        "GapBlockCount",
+        "GapLedger",
+        "GapLedger154",
+        "GapAssembly",
+        "GapLongPairs",
+        "GapTraceFloor",
+        "GapTraceCost",
+        "GapTraceFamily"
+      ]
+    },
+    {
+      "added_modules": 5,
+      "added_declarations": 76,
+      "added_theorems": 38,
+      "sha256_log": "4f2e8bb9c55e2d850ede15123d4e049fff709757aca469d07fefca9c2ea8d7c0",
+      "modules": [
+        "GapFlexible154",
+        "GapPartition",
+        "GapSplitScore",
+        "GapSplit154",
+        "GapLossEnvelope"
+      ]
+    },
+    {
+      "added_modules": 6,
+      "added_declarations": 122,
+      "added_theorems": 64,
+      "sha256_log": "ae750637c70dacedb257ad939aa000f4249e3e753e50716a4dafc0c40cfaf9a7",
+      "modules": [
+        "GapKnots",
+        "GapKnotTable",
+        "GapKnotBridge",
+        "GapKnotSums",
+        "GapKnotTarget",
+        "GapKnotFlow"
+      ]
+    },
+    {
+      "added_modules": 1,
+      "added_declarations": 15,
+      "added_theorems": 11,
+      "sha256_log": "4e4c7065ecd63878d6bede87b329ab7bdb11b4a42c754253ca2629ac5a47e834",
+      "modules": [
+        "GapOriginalLedger"
+      ]
+    },
+    {
+      "added_modules": 28,
+      "added_declarations": 609,
+      "added_theorems": 371,
+      "sha256_log": "bad67ded1bad348fecee01ccaedf252bd5517fafe74ec440b8ea91d101da08ea",
+      "modules": [
+        "GapTablePass",
+        "GapSmoothPairs",
+        "GapFriable31",
+        "GapFriable47",
+        "GapFriable73",
+        "GapClaims",
+        "GapJointPrice",
+        "GapAllRows",
+        "GapSumKernel",
+        "GapSumGrid",
+        "GapRatioOrder",
+        "GapRationalShape",
+        "GapRoundSample",
+        "GapGridCuts",
+        "GapAreaCells",
+        "GapRenewal",
+        "GapRenewalCharge",
+        "GapTilt",
+        "GapExponentialCells",
+        "GapAtomBudget",
+        "GapContinuousCharge",
+        "GapOneCoordinate",
+        "GapSystem154",
+        "GapPaperInputs",
+        "GapSumPart0",
+        "GapSumPart1",
+        "GapSumPart2",
+        "GapSumPart3"
+      ]
+    },
+    {
+      "added_modules": 14,
+      "added_declarations": 293,
+      "added_theorems": 229,
+      "sha256_log": "0ecf08fee15413559f38d45cd939a3932e204e3677e625281cf5d961fb3315d6",
+      "modules": [
+        "GapResidueLimit",
+        "GapSmoothTriangle",
+        "GapRenewalSums",
+        "GapRenewalBudget",
+        "GapTrianglePrice",
+        "GapAssigned",
+        "GapRightEnds",
+        "GapEndCount",
+        "GapEndAssembly",
+        "GapCostTransfer",
+        "GapCoordinateRoot",
+        "GapLowColumns",
+        "GapLowTransfer",
+        "GapBandPrice"
+      ]
+    },
+    {
+      "added_modules": 9,
+      "added_declarations": 192,
+      "added_theorems": 171,
+      "sha256_log": "e064a4743ff3c3df410778fb4667f865dc07281c993e9105e16dad9112568ba1",
+      "modules": [
+        "GapOmit",
+        "GapSelect",
+        "GapExtract34",
+        "GapDelta",
+        "GapScale",
+        "GapPreceded",
+        "GapLocale",
+        "GapIsolation",
+        "GapSixWidth"
+      ]
+    },
+    {
+      "added_modules": 9,
+      "added_declarations": 212,
+      "added_theorems": 170,
+      "sha256_log": "48de7209bd000ac75bb9e2acd02d9727fee373dcb1459cd70f673535f8e1e761",
+      "modules": [
+        "GapFortyOne",
+        "SieveGamma",
+        "SieveLog",
+        "SieveArea",
+        "SieveLeft",
+        "SieveRight",
+        "SieveUnrounded",
+        "SieveSavings",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "added_modules": 10,
+      "added_declarations": 268,
+      "added_theorems": 193,
+      "sha256_log": "7931accb50efcdf8aff18e7a2679b6f7a78324ea8d9d50ebc3d007d7b8e33f71",
+      "modules": [
+        "GapArray",
+        "GapFreeRows",
+        "GapBlockRoster",
+        "GapIndexCost",
+        "GapIndexSieve",
+        "GapRightTickets",
+        "GapOccupied",
+        "GapCharging",
+        "GapMatched",
+        "GapRightFlow"
+      ]
+    },
+    {
+      "added_modules": 3,
+      "added_declarations": 30,
+      "added_theorems": 22,
+      "sha256_log": "67647a03cbe27fb76e5a8164a02e2e7c427d2d8ad1c8e006550d1f8335ff946b",
+      "modules": [
+        "GapBlockLabels",
+        "GapMissing",
+        "GapRightPrior"
+      ]
+    },
+    {
+      "added_modules": 8,
+      "added_declarations": 83,
+      "added_theorems": 61,
+      "sha256_log": "a0edb08222590f3b257c300e91aa5607e7b3308c86a2c33bf5f60aef052566e5",
+      "modules": [
+        "ShiftWidths",
+        "ShiftSplit",
+        "ShiftIdentity",
+        "ShiftMask",
+        "ShiftRough",
+        "ShiftTrim",
+        "ShiftSlack",
+        "ShiftMarks"
+      ]
+    },
+    {
+      "added_modules": 6,
+      "added_declarations": 145,
+      "added_theorems": 127,
+      "sha256_log": "791b5c229b16465267c36c60782d5cf05d3fae703e898c4c6292439fdb7d2528",
+      "modules": [
+        "MarkLog",
+        "MarkArea",
+        "MarkVariables",
+        "MarkTransfer",
+        "MarkSquarefree",
+        "MarkSupply"
+      ]
+    },
+    {
+      "added_modules": 10,
+      "added_declarations": 257,
+      "added_theorems": 135,
+      "sha256_log": "03d41e820f3322812d2ab42ad8267a06e65681302bd2e528c41ef41aabab6cd5",
+      "modules": [
+        "GapOutwardRows",
+        "GapOutward",
+        "GapTiltColumns",
+        "GapOmitted",
+        "GapSchur",
+        "GapBorder",
+        "GapScoreClosure",
+        "GapResolved",
+        "GapRetainedLoss",
+        "GapScoreInputs"
+      ]
+    },
+    {
+      "added_modules": 5,
+      "added_declarations": 174,
+      "added_theorems": 86,
+      "sha256_log": "d46b3c850d548f03c7b0604d438174941ac6711dd35ae57e659ee5020cb61cc0",
+      "modules": [
+        "RegionCheck",
+        "RegionData",
+        "RegionSupport",
+        "RegionTransfer",
+        "RegionCompare"
+      ]
+    },
+    {
+      "added_modules": 14,
+      "added_declarations": 240,
+      "added_theorems": 173,
+      "sha256_log": "1a8b1c561351eb3632d25534f36bb1f9d3a8f4b44f72e9b173cf1cfde7d947cc",
+      "modules": [
+        "GapOutside",
+        "GapMeanFee",
+        "GapFlankMean",
+        "GapGuard",
+        "GapGuardSquare",
+        "GapGuardMass",
+        "GapGuardSite",
+        "GapGuardEuler",
+        "GapGuardWindow",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapFlankJoint"
+      ]
+    },
+    {
+      "added_modules": 2,
+      "added_declarations": 23,
+      "added_theorems": 19,
+      "sha256_log": "f146babe7b35ba9d4450875d120cdb9b7897ed67ecbe67dbc86879de650c5fa3",
+      "modules": [
+        "GapGuardClear",
+        "GapMarkedJoint"
+      ]
+    },
+    {
+      "added_modules": 6,
+      "added_declarations": 80,
+      "added_theorems": 74,
+      "sha256_log": "1b70a9b50bd9bc1182986bf58ad505310b76550a2092677eb03cdebca6f86df6",
+      "modules": [
+        "GapLabelRate",
+        "GapLabelTotal",
+        "GapLabelSlices",
+        "GapLabelCopies",
+        "GapLabelFlow",
+        "GapLabelJoint"
+      ]
+    },
+    {
+      "added_modules": 4,
+      "added_declarations": 158,
+      "added_theorems": 143,
+      "sha256_log": "0afac6c24f115f7faf8718ccbc797f458e175ea5d9bf922111ded8c5ff3a0314",
+      "modules": [
+        "GapResidueCap",
+        "GapWheel34",
+        "GapWheelPrice",
+        "GapWheelJoint"
+      ]
+    },
+    {
+      "added_modules": 2,
+      "added_declarations": 36,
+      "added_theorems": 15,
+      "sha256_log": "6da213c0aecdf3553092216470e595137f8dfb09cda2ba4d94c3517ea56b1054",
+      "modules": [
+        "GapSmoothBill",
+        "GapSlotLimit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1719 @@
+{
+  "coverage": [
+    {
+      "id": "E1",
+      "label": "Lower bound on $B$~\\refid{1}",
+      "result": "\\go{brun/BrunResult}{$1.84180169704896$}",
+      "proof": "brun/BrunResult",
+      "links": [
+        [
+          "shares",
+          "E4"
+        ]
+      ],
+      "calculation": "reciprocal sums / counts",
+      "modules": [
+        "brun/BrunResult",
+        "BrunWidth",
+        "brun/FineResult",
+        "BrunExchange",
+        "TailCancel",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E2",
+      "label": "Upper bound on $B$~\\refid{2}",
+      "result": "\\go{brun/FineResult}{$2.0760116452$}",
+      "proof": "brun/FineResult",
+      "links": [
+        [
+          "uses",
+          "E3"
+        ]
+      ],
+      "calculation": "reciprocal sums / counts",
+      "modules": [
+        "brun/FineResult",
+        "BrunWidth",
+        "BrunExchange",
+        "TailCancel",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E3",
+      "label": "Uncovered sum~\\refid{2}",
+      "result": "\\go{brun/FineResult}{$1.84155896844$}",
+      "proof": "brun/FineResult",
+      "links": [
+        [
+          "feeds",
+          "E2"
+        ]
+      ],
+      "calculation": "reciprocal sums / counts",
+      "modules": [
+        "brun/FineResult",
+        "BrunWidth",
+        "BrunExchange",
+        "TailCancel",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E4",
+      "label": "Width at $10^{19}$~\\refid{3}",
+      "result": "\\go{BrunWidth}{$3.15349\\cdot10^{-8}$}",
+      "proof": "BrunWidth",
+      "links": [
+        [
+          "shares",
+          "E1"
+        ],
+        [
+          "shares",
+          "E3"
+        ]
+      ],
+      "calculation": "reciprocal sums / counts",
+      "modules": [
+        "BrunWidth",
+        "brun/FineResult",
+        "BrunExchange",
+        "TailCancel",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E5",
+      "label": "Pairs to $10^{19}$~\\refid{4}",
+      "result": "\\go{BrunSources}{$7237518093734545$}",
+      "proof": "BrunSources",
+      "links": [
+        [
+          "shares",
+          "E4"
+        ]
+      ],
+      "calculation": "reciprocal sums / counts",
+      "modules": [
+        "BrunSources",
+        "BrunWidth",
+        "brun/FineResult",
+        "BrunExchange",
+        "TailCancel",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E6",
+      "label": "$\\liminf g_n$~\\refid{5}",
+      "result": "\\go{Gap156}{$\\le156$}",
+      "proof": "Gap156",
+      "links": [
+        [
+          "uses",
+          "E17"
+        ]
+      ],
+      "calculation": "tuple input",
+      "modules": [
+        "Gap156"
+      ]
+    },
+    {
+      "id": "E7",
+      "label": "List size~\\refid{6}",
+      "result": "\\go{GapExtract34}{$181$ integers}",
+      "proof": "GapExtract34",
+      "links": [
+        [
+          "feeds",
+          "E8"
+        ]
+      ],
+      "calculation": "frequent large preceding gaps",
+      "modules": [
+        "GapExtract34",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapOmit",
+        "GapSelect",
+        "GapDelta",
+        "GapScale",
+        "GapPreceded",
+        "GapSixWidth"
+      ]
+    },
+    {
+      "id": "E8",
+      "label": "Sizes through $10^6$~\\refid{6}",
+      "result": "\\go{GapFrequentRows}{$\\ge5{,}555$}",
+      "proof": "GapFrequentRows",
+      "links": [
+        [
+          "uses",
+          "E7"
+        ]
+      ],
+      "calculation": "frequent large preceding gaps",
+      "modules": [
+        "GapFrequentRows",
+        "GapFrequent",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapOmit",
+        "GapSelect",
+        "GapExtract34",
+        "GapDelta",
+        "GapScale",
+        "GapPreceded",
+        "GapSixWidth"
+      ]
+    },
+    {
+      "id": "E9",
+      "label": "Multiple of $6a$~\\refid{6}",
+      "result": "\\go{GapSixWidth}{$d\\le324a$}",
+      "proof": "GapSixWidth",
+      "links": [
+        [
+          "uses",
+          "E10"
+        ]
+      ],
+      "calculation": "frequent large preceding gaps",
+      "modules": [
+        "GapSixWidth",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapOmit",
+        "GapSelect",
+        "GapExtract34",
+        "GapDelta",
+        "GapScale",
+        "GapPreceded"
+      ]
+    },
+    {
+      "id": "E10",
+      "label": "Preceding gap~\\refid{6}",
+      "result": "\\go{GapFrequentRows}{$>c\\log x$}",
+      "proof": "GapFrequentRows",
+      "links": [
+        [
+          "feeds",
+          "E7"
+        ],
+        [
+          "feeds",
+          "E9"
+        ]
+      ],
+      "calculation": "frequent large preceding gaps",
+      "modules": [
+        "GapFrequentRows",
+        "GapFrequent",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapOmit",
+        "GapSelect",
+        "GapExtract34",
+        "GapDelta",
+        "GapScale",
+        "GapPreceded",
+        "GapSixWidth"
+      ]
+    },
+    {
+      "id": "E11",
+      "label": "31-smooth $d$~\\refid{7}",
+      "result": "\\go{GapFriable31}{$d\\le2{,}880$}",
+      "proof": "GapFriable31",
+      "links": [
+        [
+          "conditional",
+          "I4"
+        ]
+      ],
+      "calculation": "smooth differences",
+      "modules": [
+        "GapFriable31",
+        "GapFrequentRows",
+        "GapSmoothPairs",
+        "GapFriable47",
+        "GapFortyOne",
+        "GapClaims",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E12",
+      "label": "37-smooth $d$~\\refid{7}",
+      "result": "\\go{GapFriable31}{$d\\le1{,}320$}",
+      "proof": "GapFriable31",
+      "links": [
+        [
+          "conditional",
+          "I4"
+        ]
+      ],
+      "calculation": "smooth differences",
+      "modules": [
+        "GapFriable31",
+        "GapFrequentRows",
+        "GapSmoothPairs",
+        "GapFriable47",
+        "GapFortyOne",
+        "GapClaims",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E13",
+      "label": "41-smooth $d$~\\refid{7}",
+      "result": "\\go{GapFortyOne}{$d\\le1{,}080$}",
+      "proof": "GapFortyOne",
+      "links": [
+        [
+          "conditional",
+          "I4"
+        ]
+      ],
+      "calculation": "smooth differences",
+      "modules": [
+        "GapFortyOne",
+        "GapFrequentRows",
+        "GapSmoothPairs",
+        "GapFriable31",
+        "GapFriable47",
+        "GapClaims",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E14",
+      "label": "43-smooth $d$~\\refid{7}",
+      "result": "\\go{GapFriable31}{$d\\le456$}",
+      "proof": "GapFriable31",
+      "links": [
+        [
+          "conditional",
+          "I4"
+        ]
+      ],
+      "calculation": "smooth differences",
+      "modules": [
+        "GapFriable31",
+        "GapFrequentRows",
+        "GapSmoothPairs",
+        "GapFriable47",
+        "GapFortyOne",
+        "GapClaims",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E15",
+      "label": "47-smooth $d$~\\refid{7}",
+      "result": "\\go{GapFriable47}{$d\\le336$}",
+      "proof": "GapFriable47",
+      "links": [
+        [
+          "conditional",
+          "I4"
+        ]
+      ],
+      "calculation": "smooth differences",
+      "modules": [
+        "GapFriable47",
+        "GapFrequentRows",
+        "GapSmoothPairs",
+        "GapFriable31",
+        "GapFortyOne",
+        "GapClaims",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E16",
+      "label": "Original weights~\\refid{5}",
+      "result": "\\go{GapResolved}{$26.01456$ ppm}",
+      "proof": "GapResolved",
+      "links": [
+        [
+          "feeds",
+          "E18"
+        ]
+      ],
+      "calculation": "original matrix",
+      "modules": [
+        "GapResolved",
+        "GapOriginalLedger",
+        "GapRenewalBudget",
+        "GapOutwardRows",
+        "GapOutward",
+        "GapTiltColumns",
+        "GapOmitted",
+        "GapScoreClosure"
+      ]
+    },
+    {
+      "id": "E17",
+      "label": "Adjusted weights~\\refid{5}",
+      "result": "\\go{GapScoreClosure}{$26.05109$ ppm}",
+      "proof": "GapScoreClosure",
+      "links": [
+        [
+          "feeds",
+          "I10"
+        ],
+        [
+          "feeds",
+          "E6"
+        ]
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "modules": [
+        "GapScoreClosure",
+        "GapOutside",
+        "GapMeanFee",
+        "GapFlankMean",
+        "GapGuard",
+        "GapGuardSquare",
+        "GapGuardMass",
+        "GapGuardSite",
+        "GapGuardEuler",
+        "GapGuardWindow",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapFlankJoint",
+        "GapKnotTarget",
+        "GapLowTransfer",
+        "GapRenewalBudget",
+        "GapBandPrice",
+        "GapSchur",
+        "GapBorder",
+        "GapResolved",
+        "GapRetainedLoss",
+        "GapScoreInputs"
+      ]
+    },
+    {
+      "id": "E18",
+      "label": "Loss fraction~\\refid{5}",
+      "result": "\\go{GapRetainedLoss}{$<0.999968087$}",
+      "proof": "GapRetainedLoss",
+      "links": [
+        [
+          "uses",
+          "E16"
+        ]
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "modules": [
+        "GapRetainedLoss",
+        "GapOutside",
+        "GapMeanFee",
+        "GapFlankMean",
+        "GapGuard",
+        "GapGuardSquare",
+        "GapGuardMass",
+        "GapGuardSite",
+        "GapGuardEuler",
+        "GapGuardWindow",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapFlankJoint",
+        "GapKnotTarget",
+        "GapLowTransfer",
+        "GapRenewalBudget",
+        "GapBandPrice",
+        "GapSchur",
+        "GapBorder",
+        "GapScoreClosure",
+        "GapResolved",
+        "GapScoreInputs"
+      ]
+    },
+    {
+      "id": "E19",
+      "label": "Marked factors~\\refid{8}",
+      "result": "\\go{ShiftMarks}{odd $d\\le2x^{2/7}$}",
+      "proof": "ShiftMarks",
+      "links": [
+        [
+          "feeds",
+          "E21"
+        ]
+      ],
+      "calculation": "marked progressions",
+      "modules": [
+        "ShiftMarks",
+        "ShiftWidths",
+        "ShiftSplit",
+        "ShiftIdentity",
+        "ShiftMask",
+        "ShiftRough",
+        "ShiftTrim",
+        "ShiftSlack"
+      ]
+    },
+    {
+      "id": "E20",
+      "label": "Twin count $T$~\\refid{9}",
+      "result": "\\go{RegionTransfer}{$\\le3.1858547324$}",
+      "proof": "RegionTransfer",
+      "links": [
+        [
+          "feeds",
+          "I14"
+        ]
+      ],
+      "calculation": "population and cutoffs",
+      "modules": [
+        "RegionTransfer",
+        "MarkLog",
+        "MarkArea",
+        "MarkVariables",
+        "MarkTransfer",
+        "MarkSquarefree",
+        "MarkSupply",
+        "RegionCheck",
+        "RegionData",
+        "RegionSupport",
+        "RegionCompare",
+        "PairBand",
+        "PairIntegral",
+        "SieveUnrounded",
+        "SieveGamma",
+        "SieveLog",
+        "SieveArea",
+        "SieveLeft",
+        "SieveRight",
+        "SieveSavings",
+        "FirstMultiplier",
+        "GapTablePass",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E21",
+      "label": "$\\le2$ factors $L$~\\refid{10}",
+      "result": "\\go{RegionTransfer}{$\\ge1.2881656798$}",
+      "proof": "RegionTransfer",
+      "links": [
+        [
+          "feeds",
+          "E22"
+        ],
+        [
+          "feeds",
+          "E23"
+        ]
+      ],
+      "calculation": "population and cutoffs",
+      "modules": [
+        "RegionTransfer",
+        "MarkLog",
+        "MarkArea",
+        "MarkVariables",
+        "MarkTransfer",
+        "MarkSquarefree",
+        "MarkSupply",
+        "RegionCheck",
+        "RegionData",
+        "RegionSupport",
+        "RegionCompare",
+        "PairBand",
+        "PairIntegral",
+        "SieveUnrounded",
+        "SieveGamma",
+        "SieveLog",
+        "SieveArea",
+        "SieveLeft",
+        "SieveRight",
+        "SieveSavings",
+        "FirstMultiplier",
+        "GapTablePass",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E22",
+      "label": "$r^4\\le q^3$~\\refid{10}",
+      "result": "\\go{RegionCompare}{$\\ge0.353001359$}",
+      "proof": "RegionCompare",
+      "links": [
+        [
+          "feeds",
+          "I14"
+        ]
+      ],
+      "calculation": "population and cutoffs",
+      "modules": [
+        "RegionCompare",
+        "MarkLog",
+        "MarkArea",
+        "MarkVariables",
+        "MarkTransfer",
+        "MarkSquarefree",
+        "MarkSupply",
+        "RegionCheck",
+        "RegionData",
+        "RegionSupport",
+        "RegionTransfer",
+        "PairBand",
+        "PairIntegral",
+        "SieveUnrounded",
+        "SieveGamma",
+        "SieveLog",
+        "SieveArea",
+        "SieveLeft",
+        "SieveRight",
+        "SieveSavings",
+        "FirstMultiplier",
+        "GapTablePass",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E23",
+      "label": "$r\\le q^{.6744}$~\\refid{10}",
+      "result": "\\go{RegionCompare}{$\\ge0.007616538$}",
+      "proof": "RegionCompare",
+      "links": [
+        [
+          "uses",
+          "E21"
+        ]
+      ],
+      "calculation": "population and cutoffs",
+      "modules": [
+        "RegionCompare",
+        "MarkLog",
+        "MarkArea",
+        "MarkVariables",
+        "MarkTransfer",
+        "MarkSquarefree",
+        "MarkSupply",
+        "RegionCheck",
+        "RegionData",
+        "RegionSupport",
+        "RegionTransfer",
+        "PairBand",
+        "PairIntegral",
+        "SieveUnrounded",
+        "SieveGamma",
+        "SieveLog",
+        "SieveArea",
+        "SieveLeft",
+        "SieveRight",
+        "SieveSavings",
+        "FirstMultiplier",
+        "GapTablePass",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "E24",
+      "label": "Errors at 2, 3~\\refid{11}",
+      "result": "\\go{PartnerPower}{$O(N^{13/21}/\\log N)$}",
+      "proof": "PartnerPower",
+      "links": [
+        [
+          "conditional",
+          "E25"
+        ]
+      ],
+      "calculation": "restricted products",
+      "modules": [
+        "PartnerPower",
+        "PartnerQuarter",
+        "ProductTests"
+      ]
+    },
+    {
+      "id": "E25",
+      "label": "Twin gap~\\refid{12}",
+      "result": "\\go{TwinClosure}{Open}",
+      "proof": "TwinClosure",
+      "links": [
+        [
+          "shares",
+          "I14"
+        ]
+      ],
+      "calculation": "terminal conjecture",
+      "modules": [
+        "TwinClosure"
+      ]
+    },
+    {
+      "id": "E26",
+      "label": "Base 2 errors~\\refid{13}",
+      "result": "\\go{WideReal}{$<x^{1-s/(2u)}/25$}",
+      "proof": "WideReal",
+      "links": [
+        [
+          "conditional",
+          "E25"
+        ]
+      ],
+      "calculation": "uniform errors",
+      "modules": [
+        "WideReal",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E27",
+      "label": "Allowed bases~\\refid{14}",
+      "result": "\\go{WideReal}{$2\\le A\\le e^{(Y/256)^2}$}",
+      "proof": "WideReal",
+      "links": [
+        [
+          "shares",
+          "E26"
+        ]
+      ],
+      "calculation": "uniform errors",
+      "modules": [
+        "WideReal",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "E28",
+      "label": "Base 2 growth~\\refid{15}",
+      "result": "\\go{CarmichaelGate}{$P_2(x)=x^{1-o(1)}$}",
+      "proof": "CarmichaelGate",
+      "links": [
+        [
+          "shares",
+          "E26"
+        ]
+      ],
+      "calculation": "obstruction for unrestricted errors",
+      "modules": [
+        "CarmichaelGate"
+      ]
+    },
+    {
+      "id": "I1",
+      "label": "Mark pairs equal mod 31",
+      "result": "\\go{GapResidueLimit}{$\\ge4$ of 561}",
+      "proof": "GapResidueLimit",
+      "links": [
+        [
+          "shares",
+          "E11"
+        ]
+      ],
+      "calculation": "residue obstruction",
+      "modules": [
+        "GapResidueLimit",
+        "GapSmoothTriangle",
+        "GapTrianglePrice"
+      ]
+    },
+    {
+      "id": "I2",
+      "label": "Recurring gap sizes to 208",
+      "result": "\\go{GapSix}{$\\ge6$}",
+      "proof": "GapSix",
+      "links": [
+        [
+          "feeds",
+          "I4"
+        ]
+      ],
+      "calculation": "gap sizes and residues",
+      "modules": [
+        "GapSix",
+        "GapAllClasses",
+        "GapBlockCount",
+        "GapTag73",
+        "GapAssembly",
+        "GapEndAssembly",
+        "GapCostTransfer",
+        "GapBandPrice"
+      ]
+    },
+    {
+      "id": "I3",
+      "label": "Starts of 156 modulo 73",
+      "result": "\\go{GapAllClasses}{all 71 classes}",
+      "proof": "GapAllClasses",
+      "links": [
+        [
+          "shares",
+          "I5"
+        ]
+      ],
+      "calculation": "gap sizes and residues",
+      "modules": [
+        "GapAllClasses",
+        "GapSix",
+        "GapBlockCount",
+        "GapTag73",
+        "GapAssembly",
+        "GapEndAssembly",
+        "GapCostTransfer",
+        "GapBandPrice"
+      ]
+    },
+    {
+      "id": "I4",
+      "label": "Recurring gap sizes to $10^6$",
+      "result": "\\go{GapBlockCount}{$\\ge14{,}286$}",
+      "proof": "GapBlockCount",
+      "links": [
+        [
+          "uses",
+          "I2"
+        ]
+      ],
+      "calculation": "gap sizes and residues",
+      "modules": [
+        "GapBlockCount",
+        "GapSix",
+        "GapAllClasses",
+        "GapTag73",
+        "GapAssembly",
+        "GapEndAssembly",
+        "GapCostTransfer",
+        "GapBandPrice"
+      ]
+    },
+    {
+      "id": "I5",
+      "label": "Starts of 156 by residue",
+      "result": "\\go{GapEndAssembly}{$75{,}276$ mod $Q$}",
+      "proof": "GapEndAssembly",
+      "links": [
+        [
+          "feeds",
+          "I7"
+        ]
+      ],
+      "calculation": "gap sizes and residues",
+      "modules": [
+        "GapEndAssembly",
+        "GapSix",
+        "GapAllClasses",
+        "GapBlockCount",
+        "GapTag73",
+        "GapAssembly",
+        "GapCostTransfer",
+        "GapBandPrice"
+      ]
+    },
+    {
+      "id": "I6",
+      "label": "Block and residue labels",
+      "result": "\\go{GapBlockLabels}{$\\ge591{,}387{,}840$}",
+      "proof": "GapBlockLabels",
+      "links": [
+        [
+          "feeds",
+          "I7"
+        ],
+        [
+          "feeds",
+          "I8"
+        ]
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "modules": [
+        "GapBlockLabels",
+        "GapRightPrior",
+        "GapMissing",
+        "GapArray",
+        "GapBlockRoster",
+        "GapFreeRows",
+        "GapIndexCost",
+        "GapIndexSieve",
+        "GapRightTickets",
+        "GapOccupied",
+        "GapCharging",
+        "GapMatched",
+        "GapEndAssembly",
+        "GapIsolation",
+        "GapRightFlow"
+      ]
+    },
+    {
+      "id": "I7",
+      "label": "Starts with $g_n\\le10^6$",
+      "result": "\\go{GapMatched}{$\\ge591{,}463{,}116$}",
+      "proof": "GapMatched",
+      "links": [
+        [
+          "feeds",
+          "I9"
+        ]
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "modules": [
+        "GapMatched",
+        "GapRightPrior",
+        "GapMissing",
+        "GapBlockLabels",
+        "GapArray",
+        "GapBlockRoster",
+        "GapFreeRows",
+        "GapIndexCost",
+        "GapIndexSieve",
+        "GapRightTickets",
+        "GapOccupied",
+        "GapCharging",
+        "GapEndAssembly",
+        "GapIsolation",
+        "GapRightFlow"
+      ]
+    },
+    {
+      "id": "I8",
+      "label": "Starts with $g_n>10^6$",
+      "result": "\\go{GapMatched}{$\\ge591{,}387{,}840$}",
+      "proof": "GapMatched",
+      "links": [
+        [
+          "feeds",
+          "I9"
+        ]
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "modules": [
+        "GapMatched",
+        "GapRightPrior",
+        "GapMissing",
+        "GapBlockLabels",
+        "GapArray",
+        "GapBlockRoster",
+        "GapFreeRows",
+        "GapIndexCost",
+        "GapIndexSieve",
+        "GapRightTickets",
+        "GapOccupied",
+        "GapCharging",
+        "GapEndAssembly",
+        "GapIsolation",
+        "GapRightFlow"
+      ]
+    },
+    {
+      "id": "I9",
+      "label": "Excluded starts per class",
+      "result": "\\go{GapRightFlow}{$1{,}182{,}850{,}955$}",
+      "proof": "GapRightFlow",
+      "links": [
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "calculation": "start labels and isolated predecessors",
+      "modules": [
+        "GapRightFlow",
+        "GapRightPrior",
+        "GapMissing",
+        "GapBlockLabels",
+        "GapArray",
+        "GapBlockRoster",
+        "GapFreeRows",
+        "GapIndexCost",
+        "GapIndexSieve",
+        "GapRightTickets",
+        "GapOccupied",
+        "GapCharging",
+        "GapMatched",
+        "GapEndAssembly",
+        "GapIsolation"
+      ]
+    },
+    {
+      "id": "I10",
+      "label": "Required pair weight in ppm",
+      "result": "\\go{GapFlankJoint}{$>24.559608$}",
+      "proof": "GapFlankJoint",
+      "links": [
+        [
+          "feeds",
+          "I12"
+        ],
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "modules": [
+        "GapFlankJoint",
+        "GapOutside",
+        "GapMeanFee",
+        "GapFlankMean",
+        "GapGuard",
+        "GapGuardSquare",
+        "GapGuardMass",
+        "GapGuardSite",
+        "GapGuardEuler",
+        "GapGuardWindow",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapKnotTarget",
+        "GapLowTransfer",
+        "GapRenewalBudget",
+        "GapBandPrice",
+        "GapSchur",
+        "GapBorder",
+        "GapScoreClosure",
+        "GapResolved",
+        "GapRetainedLoss",
+        "GapScoreInputs"
+      ]
+    },
+    {
+      "id": "I11",
+      "label": "Isolated starts, $R\\ge156$",
+      "result": "\\go{GapFlankJoint}{$\\le 1+\\lfloor\\frac{x-1}{157+R}\\rfloor$}",
+      "proof": "GapFlankJoint",
+      "links": [
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "calculation": "shifted score and endpoint mass",
+      "modules": [
+        "GapFlankJoint",
+        "GapOutside",
+        "GapMeanFee",
+        "GapFlankMean",
+        "GapGuard",
+        "GapGuardSquare",
+        "GapGuardMass",
+        "GapGuardSite",
+        "GapGuardEuler",
+        "GapGuardWindow",
+        "GapFlankTransfer",
+        "GapGuardWidth",
+        "GapFrequent",
+        "GapFrequentRows",
+        "GapKnotTarget",
+        "GapLowTransfer",
+        "GapRenewalBudget",
+        "GapBandPrice",
+        "GapSchur",
+        "GapBorder",
+        "GapScoreClosure",
+        "GapResolved",
+        "GapRetainedLoss",
+        "GapScoreInputs"
+      ]
+    },
+    {
+      "id": "I12",
+      "label": "Auxiliary square in ppm~\\refid{16}",
+      "result": "\\go{GapTraceCost}{cost $>5{,}502.96253$}",
+      "proof": "GapTraceCost",
+      "links": [
+        [
+          "uses",
+          "I10"
+        ]
+      ],
+      "calculation": "obstruction for one comparison",
+      "modules": [
+        "GapTraceCost"
+      ]
+    },
+    {
+      "id": "I13",
+      "label": "Sifted starts in one class",
+      "result": "\\go{GapMarkedJoint}{$O(x/\\log^{34}x)$}",
+      "proof": "GapMarkedJoint",
+      "links": [
+        [
+          "feeds",
+          "I21"
+        ]
+      ],
+      "calculation": "one class after sieving the marked positions",
+      "modules": [
+        "GapMarkedJoint",
+        "GapGuardClear",
+        "GapFlankJoint"
+      ]
+    },
+    {
+      "id": "I14",
+      "label": "First possible multiplier of $y$",
+      "result": "\\go{RegionTransfer}{$10$}",
+      "proof": "RegionTransfer",
+      "links": [
+        [
+          "uses",
+          "E20"
+        ],
+        [
+          "uses",
+          "E22"
+        ]
+      ],
+      "calculation": "population and cutoffs",
+      "modules": [
+        "RegionTransfer",
+        "MarkLog",
+        "MarkArea",
+        "MarkVariables",
+        "MarkTransfer",
+        "MarkSquarefree",
+        "MarkSupply",
+        "RegionCheck",
+        "RegionData",
+        "RegionSupport",
+        "RegionCompare",
+        "PairBand",
+        "PairIntegral",
+        "SieveUnrounded",
+        "SieveGamma",
+        "SieveLog",
+        "SieveArea",
+        "SieveLeft",
+        "SieveRight",
+        "SieveSavings",
+        "FirstMultiplier",
+        "GapTablePass",
+        "GapSieveLoop"
+      ]
+    },
+    {
+      "id": "I15",
+      "label": "Two-base error bound",
+      "result": "\\go{PartnerQuarter}{$5\\cdot2^{13j}/(16j)$}",
+      "proof": "PartnerQuarter",
+      "links": [
+        [
+          "feeds",
+          "E24"
+        ]
+      ],
+      "calculation": "test menus",
+      "modules": [
+        "PartnerQuarter",
+        "PartnerDense",
+        "ProductTests"
+      ]
+    },
+    {
+      "id": "I16",
+      "label": "First $7\\lceil(\\log_2 N)/7\\rceil$ primes",
+      "result": "\\go{PartnerDense}{$O(N^{3/7}\\log\\log N)$}",
+      "proof": "PartnerDense",
+      "links": [
+        [
+          "conditional",
+          "E25"
+        ]
+      ],
+      "calculation": "test menus",
+      "modules": [
+        "PartnerDense",
+        "PartnerQuarter",
+        "ProductTests"
+      ]
+    },
+    {
+      "id": "I17",
+      "label": "Error rate at $N=2^{4096}$",
+      "result": "\\go{GapTransfer64}{$4/(5\\cdot2^{64})$}",
+      "proof": "GapTransfer64",
+      "links": [
+        [
+          "conditional",
+          "I10"
+        ]
+      ],
+      "calculation": "finite errors",
+      "modules": [
+        "GapTransfer64",
+        "GapPacked",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "I18",
+      "label": "Error cost in disjoint windows",
+      "result": "\\go{GapPacked}{$ED$}",
+      "proof": "GapPacked",
+      "links": [
+        [
+          "conditional",
+          "I10"
+        ]
+      ],
+      "calculation": "finite errors",
+      "modules": [
+        "GapPacked",
+        "GapTransfer64",
+        "GapPaperInputs"
+      ]
+    },
+    {
+      "id": "I19",
+      "label": "Copies of each label",
+      "result": "\\go{GapLabelCopies}{any fixed $K\\ge1$}",
+      "proof": "GapLabelCopies",
+      "links": [
+        [
+          "feeds",
+          "I7"
+        ],
+        [
+          "feeds",
+          "I8"
+        ]
+      ],
+      "calculation": "repeated occupancy",
+      "modules": [
+        "GapLabelCopies",
+        "GapLabelSlices",
+        "GapLabelRate",
+        "GapLabelTotal",
+        "GapLabelFlow",
+        "GapLabelJoint"
+      ]
+    },
+    {
+      "id": "I20",
+      "label": "Leading term in I13",
+      "result": "\\go{GapWheelJoint}{$<1/1{,}150{,}392$}",
+      "proof": "GapWheelJoint",
+      "links": [
+        [
+          "feeds",
+          "I13"
+        ]
+      ],
+      "calculation": "small-prime wheel",
+      "modules": [
+        "GapWheelJoint",
+        "GapResidueCap",
+        "GapWheel34",
+        "GapWheelPrice"
+      ]
+    },
+    {
+      "id": "I21",
+      "label": "Price times count, ppm",
+      "result": "\\go{GapSlotLimit}{$\\le24.55698565$ suffices}",
+      "proof": "GapSlotLimit",
+      "links": [
+        [
+          "uses",
+          "I9"
+        ],
+        [
+          "uses",
+          "I11"
+        ],
+        [
+          "uses",
+          "I13"
+        ]
+      ],
+      "calculation": "combined smooth price",
+      "modules": [
+        "GapSlotLimit",
+        "GapSmoothBill",
+        "GapWheelJoint",
+        "GapLabelFlow"
+      ]
+    }
+  ],
+  "isolated": {
+    "per_loss": "7/100000000000000",
+    "lower_before": "248878883897/10133666590000000",
+    "lower_after": "1244394398204300161/50668332950000000000000",
+    "margin_after_six_losses": "2938816561/50668332950000000000000",
+    "allowance_millionths": "24.559608",
+    "subset": "consecutive endpoints, all 34 marks rough, flanking gaps > R",
+    "maximum_starts": "1 + floor((x-1)/(157+R)) when R >= 156",
+    "same_class": "also 2*(1+floor((x-1)/Q))*prod(1-1/p)^34 + 4*M^4 for 156<p<=Z and M>=Z^280",
+    "recurrence": "arbitrarily large intervals, constants depend on the pattern",
+    "coverage": {
+      "list": 181,
+      "through_million": 5555,
+      "six_dilation": 324
+    },
+    "missing": "upper estimate on that same restricted square"
+  },
+  "reciprocal": {
+    "left_endpoint": "1.841801697048966723398140312167",
+    "right_endpoint": "1.841801728583884083884851725930",
+    "width": "0.000000031534917360486711413763",
+    "width_ratio": "475.68002",
+    "overlap_subtracted": "0.000242760150994948303494529781",
+    "complete_with_external_tail": "2.0760116452",
+    "common_constant_width_cancelled": "0.468419896167844",
+    "gain_in_gap_cost_from_constant_alone": 0
+  },
+  "pattern_test": {
+    "original": 24,
+    "added": 12,
+    "old_witness": [
+      156,
+      158,
+      160,
+      162,
+      164,
+      190
+    ],
+    "with_patterns": [
+      156,
+      158,
+      160,
+      162,
+      164,
+      190
+    ],
+    "new_alone": [
+      156,
+      162
+    ],
+    "extra_triangle_tests": 3,
+    "all_tests": [
+      156,
+      158,
+      160,
+      162,
+      168,
+      180
+    ],
+    "joined_counts": {
+      "isolation": {
+        "selection": [
+          181,
+          91,
+          61
+        ],
+        "greedy": [
+          187,
+          94,
+          63
+        ],
+        "comparison": [
+          295,
+          148,
+          99
+        ],
+        "source": "Ahmad, 2612.03963v1, Theorems 1\u20133",
+        "denominators": [
+          180,
+          90,
+          60
+        ],
+        "former_denominators": [
+          294,
+          147,
+          98
+        ],
+        "threshold": 1000000,
+        "guaranteed": 5555,
+        "former": 3401,
+        "six_width": 324,
+        "former_width": 510,
+        "scale_six": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          9,
+          10,
+          12,
+          15,
+          17,
+          18,
+          19,
+          22,
+          23,
+          24,
+          28,
+          29,
+          30,
+          32,
+          33,
+          35,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44,
+          45,
+          49,
+          50,
+          52,
+          53,
+          54
+        ],
+        "premise": "For recurrent ordinary differences use DHL 34. For a long preceding gap use LocalScores."
+      },
+      "total_prime_exclusions": 330785,
+      "total_prime_to_near_cap": 255510,
+      "first_non_156": 4,
+      "width": 156,
+      "blocks": 6409,
+      "prime": 73,
+      "minimum_endings": 39,
+      "required_longer_starts": 249955,
+      "joint_classes": {
+        "modulus": 14640915779490,
+        "classes": 75276,
+        "contributions": [
+          4920,
+          4920,
+          2050,
+          1968,
+          3936,
+          6560,
+          5904,
+          2460,
+          2460,
+          2460,
+          2460,
+          2460,
+          2460,
+          5904,
+          6560,
+          3936,
+          1968,
+          2050,
+          4920,
+          4920
+        ]
+      },
+      "reference": 16121,
+      "fixed_modulus_starts": 251791,
+      "fixed_modulus_price_units_saved": 235670,
+      "larger_modulus_starts": 325231,
+      "other_starts_if_one_class": 325230,
+      "applies": "One common late interval, progression estimate, no recurring gap through 154."
+    },
+    "simultaneous_blocks": {
+      "modulus": 14640915779490,
+      "clusters": 44,
+      "translations": {
+        "19": 480,
+        "29": 2880,
+        "2263": 6150,
+        "2267": 7560,
+        "2269": 7380,
+        "5767": 4100,
+        "5771": 2520,
+        "5773": 2296,
+        "6613": 1120,
+        "6949": 1230,
+        "9157": 4592,
+        "9161": 5040,
+        "9169": 4592,
+        "10453": 8200,
+        "10457": 8064,
+        "10459": 8856,
+        "11233": 2296,
+        "11509": 2952,
+        "14737": 6560,
+        "14741": 4032,
+        "14743": 2460,
+        "14747": 2520,
+        "15131": 2520,
+        "15133": 2460,
+        "15137": 4032,
+        "15139": 6560,
+        "18367": 2952,
+        "18643": 2296,
+        "19417": 8856,
+        "19421": 8064,
+        "19423": 8200,
+        "20707": 4592,
+        "20717": 5040,
+        "20719": 4592,
+        "22927": 1230,
+        "23263": 1120,
+        "24103": 2296,
+        "24107": 2520,
+        "24109": 4100,
+        "27607": 7380,
+        "27611": 7560,
+        "27613": 6150,
+        "29849": 2880,
+        "29857": 480
+      },
+      "classes": 191760,
+      "blocks": 6409,
+      "surviving_per_class": [
+        3084,
+        3199
+      ],
+      "old_labels": 249951,
+      "required_labels": 591387840,
+      "label_gain": 591137889,
+      "longer_starts": 591387840,
+      "all_starts": 591463116,
+      "outside_one_class": 591463115,
+      "preceding_starts": 591387840,
+      "exclusion_from_prime_total": 1182850955,
+      "gain_over_last_near_cap": 591137885,
+      "gain_over_last_prime_cap": 1182520170,
+      "assumptions": "LocalScores and only finitely many consecutive gaps through 154.",
+      "guaranteed_positive_gain_in_limiting_score": false
+    },
+    "priced_intervals": {
+      "diameter": 1000000,
+      "old_sizes": 6414,
+      "sizes": 14286,
+      "old_joint73": 6484,
+      "current_joint73": 14356,
+      "by_modulus": {
+        "30030": 14305,
+        "2192190": 15105,
+        "200560490130": 16121
+      }
+    },
+    "excluded_from_one_class": 16120,
+    "lower_count_gain": 0,
+    "conditions": "LocalScores and no arbitrarily late gap through 154"
+  },
+  "scores": {
+    "split": {
+      "original": {
+        "score_margin": "12.674277327",
+        "mass_margin": "11.948802754"
+      },
+      "modified": {
+        "linear_charge": "129.4477965680",
+        "quadratic_charge": "8.627213628796",
+        "debit": "354.251886725598",
+        "score_margin": "12.749172797",
+        "mass_margin": "12.019079867"
+      },
+      "new_weight_gain_millionths": "0.0702771",
+      "minimum_cost_multiple": "457.852"
+    },
+    "knots": {
+      "original": {
+        "score_margin": "14.476479055",
+        "mass_margin": "13.647827724"
+      },
+      "modified": {
+        "linear_charge": "129.1149507658",
+        "quadratic_charge": "8.560292398458",
+        "debit": "352.954067556976",
+        "score_margin": "14.526098952",
+        "mass_margin": "13.694230136"
+      },
+      "new_weight_gain_millionths": "0.0464024",
+      "minimum_cost_multiple": "401.845"
+    },
+    "renewal": {
+      "original": {
+        "score_margin": "17.561216680",
+        "mass_margin": "16.555951546"
+      },
+      "modified": {
+        "linear_charge": "128.5241784084",
+        "quadratic_charge": "8.492635000393",
+        "debit": "350.685576149416",
+        "score_margin": "17.589827307",
+        "mass_margin": "16.582468017"
+      },
+      "new_weight_gain_millionths": "0.0265164",
+      "minimum_cost_multiple": "331.854"
+    },
+    "omitted_coordinate": {
+      "original": {
+        "score_margin": "26.014560601",
+        "mass_margin": "24.525191464"
+      },
+      "modified": {
+        "score_margin": "26.051097826",
+        "mass_margin": "24.559608478"
+      },
+      "loss_share": "0.999968087",
+      "minimum_cost_multiple": "224.065"
+    }
+  },
+  "prices": {
+    "experimental_ppm": [
+      {
+        "x": 10000000,
+        "initial": 23.21572,
+        "saving_from_reserves": 4.0446,
+        "saving_from_measured_counts": 15.231012,
+        "final": 3.940108
+      },
+      {
+        "x": 20000000,
+        "initial": 26.728277,
+        "saving_from_reserves": 1.353844,
+        "saving_from_measured_counts": 20.055249,
+        "final": 5.319184
+      },
+      {
+        "x": 40000000,
+        "initial": 20.421104,
+        "saving_from_reserves": 1.57616,
+        "saving_from_measured_counts": 1.298565,
+        "final": 17.54638
+      }
+    ],
+    "dyadic_coefficient_ratio": "104/5",
+    "finite_price_ratio": 31457280,
+    "finite_range": "2^4095 <= N and N+154 <= 2^4097",
+    "assumption": "The observed count in a finite band is not a limiting bound."
+  },
+  "marked": {
+    "mark": "2/7",
+    "old_level": "11/20",
+    "level": "79/140",
+    "gain": "1/70",
+    "old_residual": "37/140",
+    "residual": "39/140",
+    "epsilon": "1/140",
+    "slacks": [
+      "21999/140000",
+      "1999/140000",
+      "1989/70000",
+      "1489/70000"
+    ],
+    "attribution": "Zhu Lemma 6.1, independent derivation BA-BF",
+    "scope": "All odd marks, absolute sum after one common residual average",
+    "use": "The exponent feeds compatible marked rows only. No two-endpoint weight price follows."
+  },
+  "changed_rows": {
+    "earlier_rows": "1.280735",
+    "upper_first": "377431101391502897959177576673/1022447470877610301945615194000",
+    "upper_last": "225873963/250000000",
+    "exact_lower_discount": "1034513924640203077851130180926839/127805933859701287743201899250000000",
+    "projected_lower_limit": "1311431777333944559731527243541036718048467/1022447470877610301945615194000000000000000",
+    "full": "1.2826397587",
+    "supply": {
+      "0.75": "0.347475438",
+      "0.6744": "0.00209061691",
+      "0.673966413": "0.00000000478"
+    },
+    "analytic_inputs": [
+      "Ibarra sec. 7 unaffected rows and disjoint corrections",
+      "marked level and linear sieve BA-BI",
+      "Wei strip at the stated ratio"
+    ]
+  },
+  "sieve": [
+    {
+      "status": "cited",
+      "all_candidates": "1.2806",
+      "exclusion_price": "3.250687",
+      "kept": ".345435",
+      "ceiling": "3.18703",
+      "first_multiple": 10
+    },
+    {
+      "status": "retained digits",
+      "all_candidates": "1.28061615562",
+      "exclusion_price": "3929839217556685433665497/1208925819614629174706176",
+      "kept": ".345451835",
+      "ceiling": "3.187025929",
+      "first_multiple": 10
+    },
+    {
+      "status": "integrated",
+      "all_candidates": "1.28061615562",
+      "exclusion_price": "3929839217556685433665497/1208925819614629174706176",
+      "kept": ".345451835",
+      "ceiling": "3.1870248585",
+      "first_multiple": 10
+    },
+    {
+      "status": "marked",
+      "all_candidates": "1.2826397587",
+      "exclusion_price": "3929839217556685433665497/1208925819614629174706176",
+      "kept": "0.347475438",
+      "ceiling": "3.1870248585",
+      "first_multiple": 10
+    },
+    {
+      "status": "joint",
+      "all_candidates": "1.2881656798",
+      "exclusion_price": "3929839217556685433665497/1208925819614629174706176",
+      "kept": "0.353001359",
+      "ceiling": "3.1858547324",
+      "first_multiple": 10
+    },
+    {
+      "status": "unused alternative",
+      "all_candidates": "1.287779",
+      "exclusion_price": "3.246034",
+      "kept": "0.353953",
+      "ceiling": "3.176883",
+      "first_multiple": 9
+    }
+  ],
+  "joint_update": {
+    "K": "3929839217556685433665497/1208925819614629174706176",
+    "multiplicity_credit": "33854895001/3125000000000",
+    "triple_credit": "424966628341/50000000000000",
+    "extra_pair_credit": "50543199/34556000000",
+    "full": "1.2881656798",
+    "ceiling": "3.1858547324",
+    "full_rational": "99328158311114499995884311666944280165413/77108216642240427942792396800000000000000",
+    "ceiling_rational": "7407653960669461577537012287586604034251636440587/2325170035370995399561066244808376320000000000000",
+    "supply": {
+      "0.75": "0.353001359",
+      "0.6744": ".007616538",
+      "0.672822": ".000001481"
+    },
+    "assumptions": [
+      "Ibarra unaffected rows, Li (48) before integration",
+      "Wei density and Pascadi distribution extended in BT",
+      "Common mark estimate, twofold rectangle, listed mass inputs"
+    ],
+    "propagation": "Improves the rejection allowance. Does not price the endpoint square at distance 156."
+  },
+  "integrated_saving": {
+    "segments": [
+      {
+        "degree": 18,
+        "lower": "11800059/1000000000",
+        "section": "Left"
+      },
+      {
+        "degree": 12,
+        "lower": "133162769/5000000000",
+        "section": "Right"
+      }
+    ],
+    "lower": "24020383/625000000",
+    "saving_over_rectangles": "13379/12500000000",
+    "price_upper_rational": "56763220613723554087/17810724150000000000",
+    "ceiling": "3.1870248585",
+    "first_multiple": 10,
+    "hypotheses": "Ibarra, proof of Theorem D with the integral in (10.1) left unrounded.",
+    "application": "Updates the twin-count cap. Zero remains compatible with it."
+  },
+  "conclusion": "An upper price for the same square meeting the gap criterion in GapMissing, or proof of a missing required label arbitrarily far out, would suffice. Neither is established."
+}

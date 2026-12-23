@@ -1,0 +1,34 @@
+{
+  "source": "https://hexagonmath.org/pdf/2612.03065",
+  "sha256": "3b63319e1be55cb39dedd54f00bed8d746ea7407eb48270a195aec107638fcd8",
+  "interpretation": "Conditional score margin, not a new recurring gap bound.",
+  "safety_factor": "1.25",
+  "coefficient_inputs": {
+    "nonzero_prices": 889,
+    "inserted_zero": 3190,
+    "dominant_rows": [
+      3180,
+      3477
+    ],
+    "price_per_length": [
+      "0.106504068465",
+      "0.212758089648"
+    ],
+    "theta": "587/1000",
+    "projection": "707/1000",
+    "charged_multipliers": [
+      "0.159527465836",
+      "1.239656165527",
+      "2.463934988767"
+    ],
+    "old_quadratic": "0.000010546590764363",
+    "new_quadratic": "0.000008627213628782"
+  },
+  "ordinary_upper": "0.955004324912873",
+  "numerator_lower": "0.95537236774172",
+  "denominator_upper": "0.955360496295106",
+  "margin_ppm": "12.426143492",
+  "previous_ppm": "10.367242453",
+  "sufficient_net_price_ppm": "12.4261",
+  "missing": "An arbitrarily late upper bound on the cost of true consecutive endpoints minus the empty-start credit."
+}
